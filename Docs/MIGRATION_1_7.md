@@ -13,7 +13,7 @@ Atualizado em 26/out/2026, jogo 1.7.4985 rev1269. **Testado em jogo pelo usuári
 - **`JitPatchableAssemblies = Assembly-CSharp`.** Hipótese: métodos pequenos de **outros** assemblies (CE) podem ser inlinados e escapar de patches Harmony. Os nossos alvos no CE hoje são virtuais ou grandes.
 - **Harmony 1.7 = Harmony 3** (`2009463077/1.7/Assemblies/0Harmony.dll`). Ele checa tipo e nome de `__instance`/`__result`/parâmetros.
 - **Dubs Rimatomics** já tem pasta `1.7`. O Strategic usa dele, por nome: os defs `FissionWarhead`, `Mote_NukeCloud` (campo `AtomicScale`), `nuclearBlastInMap`, `NuclearFallout`/`RadioactiveFallout`, `FatalRad`, e os métodos `DubUtils.applyRads` e `GameCondition_NuclearFallout.GameConditionTick`/`DoCellSteadyEffects` (patches).
-- **Combat Extended** instalado (16.7.4) declara só 1.6. Não há build 1.7 oficial (o CE tem um branch `1.7-Test`; existe um port não oficial no Workshop, com packageId desconhecido).
+- **Combat Extended**: desde 25/dez/2026 a Oficina entrega o **17.8.0.0, só 1.7**, com o mesmo packageId `CETeam.CombatExtended` (o `IfModActive` continua valendo). O CE da 1.6 (16.7.4) só existe no GitHub.
 
 ## Layout (os dois mods)
 - **Conteúdo comum** continua em `1.6/` e é carregado pelas duas versões: Defs, Textures, Languages, Patches, `1.6/CE` e `1.6/Rimatomics`.
@@ -30,7 +30,7 @@ Atualizado em 26/out/2026, jogo 1.7.4985 rev1269. **Testado em jogo pelo usuári
   - `TargetFrameworks`: `net472` = 1.6 e `net10.0` = 1.7.
   - Jogo: NuGet `Krafs.Rimworld.Ref` `1.6.4871` e `1.7.4985-unstable`.
   - Harmony (`2009463077/<versão>`) e CE (`2890901044`): da pasta do Workshop, sem cópia para a saída.
-- **1.7 contra o CE 1.6:** as fachadas `UnityEngine.*` → `UnityStubs` (`tools/unity_facades.ps1`) entram só nos projetos com CE e só no alvo `net10.0`. Ver a seção abaixo.
+- **CE:** cada versão compila contra o seu (ver a seção "CE 1.7" abaixo).
 - **Verificado em 25/out** (dump de metadados com System.Reflection.Metadata, no scratch):
   - **DLLs de 1.6 do Mounted Arms recompiladas = as testadas.** Os tipos, métodos, campos e member refs escritos à mão são os mesmos, e a referência é a mesma `Assembly-CSharp 1.6.9676.17735` (o `Krafs 1.6.4871` é o build do jogo 1.6 do usuário).
     - Diferenças: código gerado pelo compilador (iteradores) e atributos de assembly.
@@ -55,24 +55,16 @@ A checagem foi feita por metadados (System.Reflection.Metadata contra o `Assembl
 
 **Sem mudança:** `tools/check.py` e `check_ce.py` continuam lendo `1.6/`, que segue sendo a pasta de conteúdo.
 
-**Pendente de CE 1.7 (RISCO):**
-- **Camada CE do Mounted Arms:** todos os alvos dentro do CE (`ProjectileCE.Launch`, `Building_TurretGunCE.GetGizmos`, `Command_ArtilleryTarget`).
-- **Strategic inteiro:** `HostilitySheller.TryStartShelling`, `ProjectileCE_CIWS.Tick`, `ProjectileCE.DrawRotation`, `AmmoThing.TryDetonate`, `Verb_ShootMortarCE`, `LerpedTrajectoryWorker`, `CompExplosiveCE` e os presets de shelling.
-- **Quando sair um CE 1.7:** `build.ps1 -CE17 <CombatExtended.dll do CE 1.7>`. Isso compila a 1.7 contra ele sem as fachadas, e a 1.6 continua com o CE do Workshop. Para deixar isso permanente:
-  - mude, no `Directory.Build.props` dos dois mods, o padrão de `CombatExtended17` para a DLL nova e o de `CEFacades` para `false`;
-  - tire do `build.ps1` o passo das fachadas (hoje ele só pula esse passo com `-CE17`);
-  - confira se o `IfModActive`/packageId do CE 1.7 é o mesmo.
-- **`PatchAll()` sem try/catch:** `MountedArmsCE.cs:18` e Strategic `Settings.cs:33`. Se um alvo do CE mudar no 1.7, os patches seguintes não são aplicados. Agora dá para recompilar; falta decidir se corrigimos já.
+**CE 1.7 (17.8.0.0), conferido em 28/dez/2026:**
+- As duas DLLs que usam CE compilam contra ele sem erro.
+- Os alvos por nome (Harmony e reflexão) existem com a mesma assinatura no 16.7.4 e no 17.8: `ProjectileCE.Launch`/`DrawRotation`, `ProjectileCE_CIWS.Tick`, `AmmoThing.TryDetonate`, `BaseTrajectoryWorker.TryFindShotAngle`, `HostilitySheller.TryStartShelling`, `Building_TurretGunCE.GetGizmos`/`burstCooldownTicksLeft`. Falta o teste em jogo.
+- **`PatchAll()` sem try/catch:** `MountedArmsCE.cs:18` e Strategic `Settings.cs:33`. Se um alvo do CE mudar no 1.7, os patches seguintes não são aplicados. Hoje todos existem; falta decidir se corrigimos.
 - **`Thing __instance`:** `MountedArms.cs:30` declara a classe base. O Harmony 3 deve aceitar, mas não foi provado.
-- **Port não oficial do CE:** se o packageId dele não for `CETeam.CombatExtended`, o `IfModActive` e a dependência do Strategic não o reconhecem.
 
-## Compilar contra o CE 1.6 na 1.7
-- **Causa do erro:** o CS0012/CS0508 vem dos nomes `UnityEngine.CoreModule`/`IMGUIModule`/`TextRenderingModule`/`InputLegacyModule`/`UI` que o CE referencia. O jogo só os redireciona para `UnityStubs` em tempo de execução.
-- **Solução:** assemblies de fachada com esses nomes, contendo só `[assembly: TypeForwardedTo(...)]` para cada tipo público `UnityEngine*`/`Unity.Mathematics` do `UnityStubs`.
-  - A lista de tipos é lida com o Mono.Cecil do Harmony 1.6.
-  - Script: `tools/unity_facades.ps1`, uma cópia em cada mod (mesmo conteúdo; manter em sincronia). Ele lê o `UnityStubs.dll` do jogo 1.7 e grava em `obj/facades`; o `build.ps1` o chama antes de compilar a 1.7.
-- **Avisos silenciados no `Directory.Build.props`:** CS1701/CS1702 (versões de CoreLib e de `Assembly-CSharp` pedidas pelo CE e pelas fachadas) e CS1684 (`Unity.Collections.NativeArray`, não usado).
-- **A DLL resultante roda só na 1.7**, porque referencia `UnityStubs` e o `Assembly-CSharp` 1.7. Por isso cada versão tem a sua pasta `Bin/<versão>`.
+## CE 1.7
+- De 25/out a 28/dez/2026 a DLL da 1.7 compilava contra o CE 1.6 com fachadas `UnityEngine.*` → `UnityStubs` (`tools/unity_facades.ps1`, removido; está no histórico do git).
+- Hoje: 1.7 contra a DLL da Oficina; 1.6 contra `_dev/_refs/CombatExtended_1.6`.
+- A DLL resultante roda só na versão dela (a da 1.7 referencia `UnityStubs`), por isso cada versão tem a sua pasta `Bin/<versão>`.
 
 ## Teste (usuário, 26/out/2026: os três primeiros itens confirmados)
 1. ✅ **1.7 sem CE**, com Harmony e Mounted Arms: deve carregar sem erros, e as torretas devem atirar, aquecer e girar. O Strategic exige CE e deve só acusar a dependência faltando.

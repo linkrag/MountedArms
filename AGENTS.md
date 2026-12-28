@@ -26,7 +26,7 @@ SourceCE/                C# só-CE (botão Descarregar, efeitos de lançamento n
 SourceFx/                C# (efeitos de lançamento, LaunchFxExtension; MountedArmsFx.csproj), carregada com e sem CE
 build.ps1, Directory.Build.props   build das duas versões (SDK .NET 10; ver Docs/TOOLING.md)
 Docs/                    regras, decisões, notas CE, status, ferramentas
-tools/                   geração de textura, checagem de XML, unity_facades.ps1 (build da 1.7 contra o CE 1.6)
+tools/                   geração de textura, checagem de XML
 tools/deploy.ps1         publica a cópia limpa em RimWorld/Mods/<mod> (build.ps1 chama)
 tools/gen_preview.py     gera About/Preview.png (thumb da Oficina e do menu de mods)
 Docs/WORKSHOP_DESCRIPTION.txt   descrição da Oficina (BBCode, inglês)

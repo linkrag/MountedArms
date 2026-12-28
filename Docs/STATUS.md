@@ -2,11 +2,12 @@
 
 > Só o que está **aberto**. Confirmou no jogo: mova a entrada para o fim de `Docs/archive/STATUS_2026.md` (regra "Docs enxutos" do `CLAUDE.md` do workspace). Limite: 10 KB.
 
-Versão atual: **1.0.1** (13/nov/2026), 1.6 e 1.7. O usuário testa na 1.7 com o CE 16.7.4; a 1.7 sem CE também já foi confirmada (26/out).
+Versão atual: **1.0.1** (13/nov/2026), 1.6 e 1.7. O usuário testa na 1.7 (CE 17.8.0.0 desde 25/dez; as confirmações abaixo foram com o CE 16.7.4); a 1.7 sem CE também já foi confirmada (26/out).
 
 Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE), interceptação do Phalanx (CE), botão Descarregar e nomes reais. O resultado e os números de cada teste estão no arquivo.
 
 ## Pendente de teste no jogo
+0. **DLL compilada contra o CE 17.8** (28/dez): Descarregar e efeitos de lançamento continuam funcionando no CE.
 1. **Aba "Militar"** do Architect (`MA_Military`, 2/nov): todas as torretas nela, inclusive o M252 e os prédios do Strategic.
 2. **Munição do Stinger** (13/nov): "Até X" anda de 4 em 4 mesmo sem o Colony Organizer.
 3. **Torretas não confirmadas:**

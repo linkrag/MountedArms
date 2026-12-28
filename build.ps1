@@ -4,16 +4,14 @@
 # Then tools/deploy.ps1 mirrors the public part (About, LoadFolders.xml, 1.6, Bin) into the game's Mods folder
 # (skipped with -Out or -NoDeploy). This folder (_dev/src) is the source; Mods/<mod> is only the shipped copy.
 # Close the game first (it locks the DLLs). -Out <folder>: build there instead of Bin/ (just to check the compile).
-# The 1.7 CE layer needs the 1.7 game folder (-RW) for the UnityEngine.* -> UnityStubs facades.
-# -CE17 <CombatExtended.dll>: once a CE 1.7 exists, build 1.7 against it (no facades; 1.6 keeps the workshop CE).
+# CE per version: 1.6 = _dev/_refs/CombatExtended_1.6, 1.7 = the Workshop one (-CE17 <CombatExtended.dll> to override).
 # -Workshop <folder>: Steam workshop content folder of RimWorld (294100), for Harmony and CE.
-# usage: powershell -File build.ps1 [-Version all|1.6|1.7] [-Out <folder>] [-NoDeploy] [-RW <RimWorld 1.7 folder>] [-CE17 <dll>]
+# usage: powershell -File build.ps1 [-Version all|1.6|1.7] [-Out <folder>] [-NoDeploy] [-CE17 <dll>]
 #        [-Workshop <folder>]
 param(
     [ValidateSet("all", "1.6", "1.7")][string]$Version = "all",
     [string]$Out = "",
     [switch]$NoDeploy,
-    [string]$RW = "F:\Steam\steamapps\common\RimWorld",
     [string]$CE17 = "",
     [string]$Workshop = "F:\Steam\steamapps\workshop\content\294100"
 )
@@ -23,18 +21,9 @@ $frameworks = @{ "1.6" = "net472"; "1.7" = "net10.0" }
 $versions = if ($Version -eq "all") { @("1.6", "1.7") } else { @($Version) }
 # MSBuild would resolve a relative path against each project folder
 if ($Out) { $Out = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Out) }
-if ($versions -contains "1.7" -and -not $CE17) {
-    if (-not (Test-Path "$RW\UnityStubs.dll")) {
-        throw "$RW is not a RimWorld 1.7 folder (no UnityStubs.dll), needed for the 1.7 facades: pass -RW <1.7 folder>, or -Version 1.6"
-    }
-    # Mono.Cecil from the Harmony 1.6 build reads the UnityStubs type list
-    & powershell -NoProfile -ExecutionPolicy Bypass -File "$root\tools\unity_facades.ps1" -RW $RW -Out "$root\obj\facades" `
-        -Cecil "$Workshop\2009463077\1.6\Assemblies\0Harmony.dll"
-    if ($LASTEXITCODE -ne 0) { throw "facades failed ($LASTEXITCODE)" }
-}
 $props = @("-p:Workshop=$Workshop")
 if ($Out) { $props += "-p:ModBin=$Out" }
-if ($CE17) { $props += "-p:CombatExtended17=$CE17"; $props += "-p:CEFacades=false" }
+if ($CE17) { $props += "-p:CombatExtended17=$CE17" }
 foreach ($v in $versions) {
     # MountedArmsCE builds MountedArmsFx through its ProjectReference
     foreach ($p in @("Source\MountedArms.csproj", "SourceCE\MountedArmsCE.csproj")) {

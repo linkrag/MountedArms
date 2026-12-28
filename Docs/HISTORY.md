@@ -56,3 +56,5 @@
 13. Erro meu (lote 4): `MA_Turret_ZU23`, `MA_Gun_ZU23`, `MA_Ammo_FIM92`, `MA_Bullet_FIM92` (e `MAS_*_M777` no Strategic) terminavam em dígito → config error no carregamento. Renomeados para `_ZU23_AA`, `_FIM92_Stinger`, `_M777_Howitzer`; criado `tools/check_defnames.py`.
 12. Erro meu: replace-all trocou o burst do Mk19 (4→6) em vez da bateria; corrigido por sed por linha.
 - 13/nov/2026: o Stinger (x4) herdava o passo 20 de "Até X" do `AmmoRecipeBase` do CE; declarado `targetCountAdjustment` 4. Lição: toda receita sobre o `AmmoRecipeBase` do CE precisa declarar o passo igual ao lote.
+- 28/dez/2026: o build da 1.6 quebrou sozinho (CS0012, `Vector3` em `UnityStubs`) porque a Oficina trocou o CE pelo 17.8, só 1.7. Lição: a DLL de terceiros da Oficina muda sem aviso; a referência de uma versão que o jogo local não roda fica congelada em `_dev/_refs`.
+- 28/dez/2026 (Strategic): o texto da ogiva EMP dizia "Harmless to flesh", mas no CE a EMP dá 25% de dano elétrico em carne. Lição: conferir no DamageDef do CE antes de prometer efeito na descrição.
