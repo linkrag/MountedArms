@@ -50,3 +50,12 @@
 - Publicar no Workshop: só `About`, `LoadFolders.xml`, `1.6/` e `Bin/`; nada de `obj/`, `Source*/`, `tools/` ou `Docs/`.
 - Em sessões na nuvem, deletar arquivos na máquina do usuário exige permissão; o git pode deixar `.lock`.
 - Commits terminam com os trailers `Co-Authored-By`/`Claude-Session` indicados pelo ambiente.
+
+## Limite da descrição da Oficina (verificado em 28/dez/2026)
+- `Steamworks.Constants.k_cchPublishedDocumentDescriptionMax = 8000` (nota de alteração também 8000; título 129 com o terminador), lido com `ilspycmd` na `RimWorld\com.rlabrecque.steamworks.net.dll` que vem com o jogo.
+- A conta é do texto cru, com as tags BBCode, em bytes UTF-8 (acento e travessão valem 2 a 3). Ao colar na página, o navegador manda cada quebra de linha como CRLF (2 bytes) e a Steam pode escapar `"`, `'`, `&`, `<`, `>` em HTML (`&quot;` = 6 bytes). Em 28/dez, 7.922 bytes com LF viraram 8.025 com CRLF e a Steam recusou. Por isso o limite de trabalho é **7.800 no pior caso** (CRLF + escape), medido pelo `check_docs.py`.
+- Passou: (1) encurte as entradas **antigas** do Changelog da Oficina (um bullet por versão) e depois junte as mais antigas numa linha de resumo (`[b]1.0.0 - 1.2.0[/b] (datas): ...`); (2) nunca corte a descrição dos recursos nem a entrada nova. O log completo fica só no `Docs/CHANGELOG.md`.
+
+## Scripts do workspace (`_dev/_tools`, fora do git)
+- `python _tools/log.py [filtro] [--prev] [--all] [--info]`: ERROR/WARN do `Player.log`, sem repetição e com contagem; padrão = só o que cita os nossos mods.
+- `python _tools/check_docs.py`: limites de tamanho dos docs, entradas já confirmadas que ficaram no STATUS e tamanho da descrição da Oficina.

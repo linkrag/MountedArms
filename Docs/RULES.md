@@ -4,7 +4,7 @@ Documento de referência para criar novas torretas sem quebrar o que já foi ace
 packageId: `linkrag.mountedarms` · RimWorld 1.6 e 1.7 · Depende de Harmony · CE opcional.
 
 ## 0. Documentação
-- **Depois de toda implementação ou modificação, atualize os MDs afetados** (STATUS, TURRETS, DECISIONS, CE_NOTES, HISTORY, TOOLING, MIGRATION_1_7, README, AGENTS e o CLAUDE.md quando o fluxo mudar) no mesmo commit. Pedido do usuário: os docs são a memória do projeto entre sessões. Vale também para o Mounted Arms Strategic e o Bill Organizer, e a regra está escrita nos `CLAUDE.md` (lidos por padrão) de `Mods/` e de cada mod.
+- Os docs são a memória do projeto entre sessões (pedido do usuário): atualize os afetados no mesmo commit. O que atualizar, onde e em que formato: tabela e regra "Docs enxutos" do `CLAUDE.md` do workspace (`_dev/src`).
 
 ## 1. Estrutura
 - `About/About.xml`, `LoadFolders.xml` (1.6 e 1.7: conteúdo em `1.6/`, DLLs em `Bin/<versão>`; `1.6/CE` e `Bin/<versão>/CE` só carregam com `CETeam.CombatExtended`).

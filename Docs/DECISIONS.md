@@ -1,6 +1,7 @@
 # Decisões do projeto (e por quê)
 
 ## Do usuário (Felipe) — não reverter sem perguntar
+- **Docs enxutos** (28/dez/2026, pedido do usuário para economizar contexto): `STATUS.md` só com o que está aberto; o confirmado vai para `Docs/archive/STATUS_<ano>.md`, consultado só por busca; estado não se repete em `AGENTS.md`/`CLAUDE.md`. Motivo: o histórico era lido em toda sessão e as cópias se contradiziam. Limites conferidos por `_tools/check_docs.py`.
 - **Fonte fora de `Mods`** (7/nov/2026, escolha do usuário entre as opções): o fonte e os docs ficam em `RimWorld/_dev/src/<mod>`; `Mods/<mod>` é cópia gerada pelo deploy (só About, LoadFolders.xml, 1.6, Bin), e o upload continua pelo botão do jogo. Alternativa recusada: manter tudo e publicar pelo SteamCMD a partir de uma cópia limpa (exige login no SteamCMD e proíbe o botão do jogo).
 - **RimWorld 1.6 e 1.7** (25/out/2026): manter as duas versões. O SDK .NET 10 foi instalado na máquina para compilar ("pode instalar o sdk").
 - **Texturas** são geradas por mim (script `tools/gen_tex.py`); ele não edita sprites.
