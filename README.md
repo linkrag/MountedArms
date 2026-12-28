@@ -24,6 +24,9 @@ Mod de RimWorld 1.6 e 1.7 que adiciona **torretas baseadas em armas montadas mod
 | Avenger (Stinger) | automática | vanilla: mísseis leves contra o chão; CE: só abate drop pods |
 | Goalkeeper 30 mm | automática | CIWS pesado de 7 canos; no CE intercepta projéteis |
 | Sistema laser | automática (2000 W) | sem munição; no CE intercepta projéteis |
+| Railgun leve (ATLA 40 mm) | automática (200 W + 60 Wd por tiro) | dardo de alcance e perfuração extremos; exige baterias |
+| Railgun média (GA 10 MJ) | automática (300 W + 120 Wd por tiro) | atravessa até 4 alvos em linha, inclusive aliados |
+| Emissor de micro-ondas Leonidas | automática (800 W + bateria por pulso) | pulso EMP em cone: atordoa mecanoides e torretas, derruba escudos, poupa pessoas |
 | Bofors 40 mm duplo / quádruplo | tripulada, 360° | antiaéreo naval L/60; no CE intercepta projéteis e drop pods |
 
 Detalhes e números: `Docs/TURRETS.md`.
@@ -32,6 +35,8 @@ Detalhes e números: `Docs/TURRETS.md`.
 - Superaquecimento do cano, velocidade de giro (slew) e dispersão por calor/rajada (vanilla); no CE usa os sistemas do próprio CE.
 - Projétil e clarão saem do cano (patch Harmony).
 - Vanilla: o cano consome aço. CE: munição do CE (7,62x51, .50 BMG, 40x53, 30x173, BGM-71, 80 mm S-8, 20x102, 81 mm...).
+- Railguns e micro-ondas gastam bateria por disparo, nunca abaixo de 10% da carga; os trilhos da railgun se desgastam.
+- CE: munição iônica de 30 mm para o Mk44 e o Goalkeeper.
 - Explosão ao tomar dano (`CompProperties_Explosive`).
 
 ## Instalação / desenvolvimento

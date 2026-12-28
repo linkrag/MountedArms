@@ -9,5 +9,6 @@
   <ItemGroup>
     <!-- Private=false: MountedArmsFx.dll ships once, in Bin/<version>/Assemblies -->
     <ProjectReference Include="..\SourceFx\MountedArmsFx.csproj" Private="false" />
+    <ProjectReference Include="..\Source\MountedArms.csproj" Private="false" />
   </ItemGroup>
 </Project>

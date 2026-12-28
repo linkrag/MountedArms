@@ -404,7 +404,7 @@
 		<AmmoUser>
 			<magazineSize>60</magazineSize>
 			<reloadTime>9.5</reloadTime>
-			<ammoSet>AmmoSet_30x173mmNATO</ammoSet>
+			<ammoSet>MA_AmmoSet_30x173mm_NATO</ammoSet>
 		</AmmoUser>
 		<FireModes>
 			<aiUseBurstMode>FALSE</aiUseBurstMode>
@@ -1569,7 +1569,7 @@
 		<AmmoUser>
 			<magazineSize>600</magazineSize>
 			<reloadTime>12</reloadTime>
-			<ammoSet>AmmoSet_30x173mmNATO</ammoSet>
+			<ammoSet>MA_AmmoSet_30x173mm_NATO</ammoSet>
 		</AmmoUser>
 		<FireModes>
 			<aiUseBurstMode>FALSE</aiUseBurstMode>
@@ -1782,6 +1782,160 @@
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="MA_Turret_LaserCIWS"]/description</xpath>
 		<value><description>A powered high-energy laser turret. It shoots down incoming artillery shells and missiles and burns ground targets at long range. Needs no ammunition at all, but draws a huge amount of power and must pause when its optics overheat. May explode when damaged.</description></value>
+	</Operation>
+
+
+	<!-- ================================================================= -->
+	<!--  Railguns (CE): capacitor comp works on both turret classes.      -->
+	<!--  Range under 119 (CE's radial pattern); needs line of sight.      -->
+	<!-- ================================================================= -->
+	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+		<defName>MA_Gun_RailgunLight</defName>
+		<statBases>
+			<RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+			<SightsEfficiency>1.5</SightsEfficiency>
+			<ShotSpread>0.01</ShotSpread>
+			<SwayFactor>0.5</SwayFactor>
+			<Bulk>80</Bulk>
+		</statBases>
+		<Properties>
+			<recoilAmount>2.0</recoilAmount>
+			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<defaultProjectile>MA_Bullet_RailSabot_Light</defaultProjectile>
+			<warmupTime>1.0</warmupTime>
+			<range>90</range>
+			<minRange>16</minRange>
+			<burstShotCount>1</burstShotCount>
+			<soundCast>ChargeLance_Fire</soundCast>
+			<soundCastTail>GunTail_Heavy</soundCastTail>
+			<muzzleFlashScale>14</muzzleFlashScale>
+			<recoilPattern>Mounted</recoilPattern>
+		</Properties>
+		<AmmoUser>
+			<magazineSize>20</magazineSize>
+			<reloadTime>9</reloadTime>
+			<ammoSet>MA_AmmoSet_RailLight</ammoSet>
+		</AmmoUser>
+		<FireModes>
+			<aiAimMode>AimedShot</aiAimMode>
+		</FireModes>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="MA_Gun_RailgunLight"]</xpath>
+		<value>
+			<li Class="CombatExtended.MultiBarrelExtension">
+				<offsets>
+					<li>(0,1.3)</li>
+				</offsets>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/ThingDef[defName="MA_Turret_RailgunLight"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="MA_Turret_RailgunLight"]/statBases</xpath>
+		<value>
+			<AimingAccuracy>1.0</AimingAccuracy>
+			<Bulk>250</Bulk>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="MA_Turret_RailgunLight"]</xpath>
+		<value>
+			<li Class="CombatExtended.NonSnapTurretExtension">
+				<speed>0.58</speed>
+				<angleWeightMultiplier>2</angleWeightMultiplier>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+		<defName>MA_Gun_RailgunMedium</defName>
+		<statBases>
+			<RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+			<SightsEfficiency>1.5</SightsEfficiency>
+			<ShotSpread>0.01</ShotSpread>
+			<SwayFactor>0.5</SwayFactor>
+			<Bulk>80</Bulk>
+		</statBases>
+		<Properties>
+			<recoilAmount>2.0</recoilAmount>
+			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<defaultProjectile>MA_Bullet_RailSabot_Medium</defaultProjectile>
+			<warmupTime>1.0</warmupTime>
+			<range>110</range>
+			<minRange>16</minRange>
+			<burstShotCount>1</burstShotCount>
+			<soundCast>ChargeLance_Fire</soundCast>
+			<soundCastTail>GunTail_Heavy</soundCastTail>
+			<muzzleFlashScale>14</muzzleFlashScale>
+			<recoilPattern>Mounted</recoilPattern>
+		</Properties>
+		<AmmoUser>
+			<magazineSize>10</magazineSize>
+			<reloadTime>10</reloadTime>
+			<ammoSet>MA_AmmoSet_RailMedium</ammoSet>
+		</AmmoUser>
+		<FireModes>
+			<aiAimMode>AimedShot</aiAimMode>
+		</FireModes>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="MA_Gun_RailgunMedium"]</xpath>
+		<value>
+			<li Class="CombatExtended.MultiBarrelExtension">
+				<offsets>
+					<li>(0,1.9)</li>
+				</offsets>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/ThingDef[defName="MA_Turret_RailgunMedium"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="MA_Turret_RailgunMedium"]/statBases</xpath>
+		<value>
+			<AimingAccuracy>1.0</AimingAccuracy>
+			<Bulk>500</Bulk>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="MA_Turret_RailgunMedium"]</xpath>
+		<value>
+			<li Class="CombatExtended.NonSnapTurretExtension">
+				<speed>0.33</speed>
+				<angleWeightMultiplier>2</angleWeightMultiplier>
+			</li>
+		</value>
+	</Operation>
+
+	<!-- ================================================================= -->
+	<!--  Microwave emitter (CE): stays a vanilla Building_TurretGun (see   -->
+	<!--  Buildings.xml); no ammo, no CE verb. EMP also burns mechanoids    -->
+	<!--  for the same amount in CE, so the pulse is weaker and faster.     -->
+	<!-- ================================================================= -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="MA_Gun_Microwave"]/verbs/li[@Class="MountedArms.VerbProperties_MicrowaveCone"]/range</xpath>
+		<value><range>45</range></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="MA_Gun_Microwave"]/verbs/li[@Class="MountedArms.VerbProperties_MicrowaveCone"]/coneAngle</xpath>
+		<value><coneAngle>45</coneAngle></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="MA_Gun_Microwave"]/verbs/li[@Class="MountedArms.VerbProperties_MicrowaveCone"]/empDamage</xpath>
+		<value><empDamage>20</empDamage></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="MA_Turret_Microwave"]/building/turretBurstCooldownTime</xpath>
+		<value><turretBurstCooldownTime>18</turretBurstCooldownTime></value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="MA_Turret_Microwave"]/comps/li[@Class="MountedArms.CompProperties_PulseEnergy"]/energyPerPulse</xpath>
+		<value><energyPerPulse>15</energyPerPulse></value>
 	</Operation>
 
 </Patch>

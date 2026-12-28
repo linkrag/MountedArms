@@ -6,4 +6,8 @@
 	<MA_OutOfArc>O alvo está fora do campo de tiro desta torreta.</MA_OutOfArc>
 	<MA_UnloadDesc>Retira toda a munição carregada e a deixa ao lado da torreta. Use para esvaziar a torreta ou, depois de escolher outro tipo de munição no menu de recarga, para trocar o que está carregado.</MA_UnloadDesc>
 	<MA_UnloadEmpty>Nada carregado.</MA_UnloadEmpty>
+	<MA_RailCharge>Capacitor: {0} ({1} Wd por tiro)</MA_RailCharge>
+	<MA_RailNoBattery>energia insuficiente nas baterias</MA_RailNoBattery>
+	<MA_RailWear>Desgaste dos trilhos: {0} / {1} tiros</MA_RailWear>
+	<MA_PulseEnergy>Energia por pulso: {0} Wd</MA_PulseEnergy>
 </LanguageData>

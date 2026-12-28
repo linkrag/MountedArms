@@ -162,4 +162,182 @@
 		</projectile>
 	</ThingDef>
 
+
+	<!-- ================================================================= -->
+	<!--  30x173mm ion round, for the Mk44 and the Goalkeeper only: own    -->
+	<!--  set, so other mods' 30 mm guns keep CE's four rounds.            -->
+	<!-- ================================================================= -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>MA_AmmoSet_30x173mm_NATO</defName>
+		<label>30x173mm NATO</label>
+		<ammoTypes>
+			<Ammo_30x173mmNATO_AP>Bullet_30x173mmNATO_AP</Ammo_30x173mmNATO_AP>
+			<Ammo_30x173mmNATO_Incendiary>Bullet_30x173mmNATO_Incendiary</Ammo_30x173mmNATO_Incendiary>
+			<Ammo_30x173mmNATO_HE>Bullet_30x173mmNATO_HE</Ammo_30x173mmNATO_HE>
+			<Ammo_30x173mmNATO_Sabot>Bullet_30x173mmNATO_Sabot</Ammo_30x173mmNATO_Sabot>
+			<MA_Ammo_30x173mm_Ion>MA_Bullet_30x173mm_Ion</MA_Ammo_30x173mm_Ion>
+		</ammoTypes>
+		<similarTo>AmmoSet_Autocannon</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo30x173mmNATOBase">
+		<defName>MA_Ammo_30x173mm_Ion</defName>
+		<label>30x173mm NATO (Ion)</label>
+		<description>Large caliber cartridge used by autocannons. The shell discharges an ion capacitor on impact: less damage than armor-piercing rounds, but it stuns mechanoids and breaks shields.</description>
+		<graphicData>
+			<texPath>Things/Ammo/Charged/LargeIon</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>Ionized</ammoClass>
+		<generateAllowChance>0.5</generateAllowChance>
+		<cookOffProjectile>MA_Bullet_30x173mm_Ion</cookOffProjectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base30x173mmNATOBullet">
+		<defName>MA_Bullet_30x173mm_Ion</defName>
+		<label>30x173mm NATO bullet (Ion)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>64</damageAmountBase>
+			<armorPenetrationSharp>52</armorPenetrationSharp>
+			<armorPenetrationBlunt>3849.480</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>EMP</def>
+					<amount>35</amount>
+				</li>
+			</secondaryDamage>
+			<empShieldBreakChance>1</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeMA_Ammo_30x173mm_Ion</defName>
+		<targetCountAdjustment>100</targetCountAdjustment>
+		<label>make 30x173mm NATO (Ion) cartridge x100</label>
+		<description>Craft 100 30x173mm NATO (Ion) cartridges.</description>
+		<jobString>Making 30x173mm NATO (Ion) cartridges.</jobString>
+		<ingredients>
+			<li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>168</count></li>
+			<li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>15</count></li>
+			<li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>6</count></li>
+		</ingredients>
+		<fixedIngredientFilter><thingDefs><li>Steel</li><li>Plasteel</li><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+		<products>
+			<MA_Ammo_30x173mm_Ion>100</MA_Ammo_30x173mm_Ion>
+		</products>
+		<workAmount>30800</workAmount>
+	</RecipeDef>
+
+	<!-- ================================================================= -->
+	<!--  Railgun darts: one item for both guns, a projectile per gun.     -->
+	<!--  Inert (no propellant): no detonateProjectile / cookOffProjectile -->
+	<!-- ================================================================= -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>MA_AmmoSet_RailLight</defName>
+		<label>40mm railgun darts</label>
+		<ammoTypes>
+			<MA_Ammo_RailSabot>MA_Bullet_RailSabot_Light</MA_Ammo_RailSabot>
+		</ammoTypes>
+	</CombatExtended.AmmoSetDef>
+
+	<CombatExtended.AmmoSetDef>
+		<defName>MA_AmmoSet_RailMedium</defName>
+		<label>medium railgun darts</label>
+		<ammoTypes>
+			<MA_Ammo_RailSabot>MA_Bullet_RailSabot_Medium</MA_Ammo_RailSabot>
+		</ammoTypes>
+	</CombatExtended.AmmoSetDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerMediumAmmoBase">
+		<defName>MA_Ammo_RailSabot</defName>
+		<label>railgun dart</label>
+		<description>A finned tungsten and uranium dart in a discarding sabot, for turret railguns. It has no propellant and no explosive, so it is safe to store.</description>
+		<graphicData>
+			<texPath>Things/Ammo/Railgun/HighCaliber</texPath>
+			<graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
+		</graphicData>
+		<statBases>
+			<Mass>0.6</Mass>
+			<Bulk>0.9</Bulk>
+			<MarketValue>18</MarketValue>
+		</statBases>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_TableMachining</li>
+			<li>CE_AutoEnableCrafting_FabricationBench</li>
+		</tradeTags>
+		<thingCategories>
+			<li>AmmoAdvanced</li>
+		</thingCategories>
+		<stackLimit>75</stackLimit>
+		<ammoClass>RailgunSabot</ammoClass>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBulletCE">
+		<defName>MA_Bullet_RailSabot_Light</defName>
+		<label>40mm railgun dart</label>
+		<thingClass>MountedArms.CE.ProjectileCE_Railgun</thingClass>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>170</damageAmountBase>
+			<armorPenetrationSharp>180</armorPenetrationSharp>
+			<armorPenetrationBlunt>9500</armorPenetrationBlunt>
+			<speed>500</speed>
+			<dropsCasings>false</dropsCasings>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBulletCE">
+		<defName>MA_Bullet_RailSabot_Medium</defName>
+		<label>medium railgun dart</label>
+		<thingClass>MountedArms.CE.ProjectileCE_Railgun</thingClass>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>240</damageAmountBase>
+			<armorPenetrationSharp>260</armorPenetrationSharp>
+			<armorPenetrationBlunt>14000</armorPenetrationBlunt>
+			<speed>500</speed>
+			<dropsCasings>false</dropsCasings>
+		</projectile>
+		<modExtensions>
+			<li Class="MountedArms.RailPierceExtension">
+				<maxTargets>4</maxTargets>
+				<lossPerBodySize>15</lossPerBodySize>
+				<minPenetration>25</minPenetration>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeMA_Ammo_RailSabot</defName>
+		<targetCountAdjustment>10</targetCountAdjustment>
+		<label>make railgun darts x10</label>
+		<description>Machine ten railgun darts.</description>
+		<jobString>Machining railgun darts.</jobString>
+		<researchPrerequisite>MA_Research_RailgunLight</researchPrerequisite>
+		<workAmount>4000</workAmount>
+		<skillRequirements>
+			<Crafting>6</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>30</count></li>
+			<li><filter><thingDefs><li>Uranium</li></thingDefs></filter><count>10</count></li>
+			<li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>5</count></li>
+		</ingredients>
+		<fixedIngredientFilter><thingDefs><li>Steel</li><li>Uranium</li><li>Plasteel</li></thingDefs></fixedIngredientFilter>
+		<products>
+			<MA_Ammo_RailSabot>10</MA_Ammo_RailSabot>
+		</products>
+	</RecipeDef>
+
 </Defs>

@@ -323,4 +323,63 @@
     <researchViewY>2.00</researchViewY>
   </ResearchProjectDef>
 
+  <ResearchProjectDef>
+    <defName>MA_Research_Microwave</defName>
+    <label>microwave weapons</label>
+    <description>High-power microwave turrets that stun machines in a wide cone and leave people unharmed. Unlocks the Leonidas microwave emitter.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>MA_Tab</tab>
+    <prerequisites>
+      <li>MA_Research_CIWS</li>
+      <li>ChargedShot</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <hideWhen>
+      <turretsDisabled>true</turretsDisabled>
+    </hideWhen>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>1.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MA_Research_RailgunLight</defName>
+    <label>railguns</label>
+    <description>Electromagnetic guns that fire kinetic darts with energy taken from batteries. Unlocks the 40mm railgun turret.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>MA_Tab</tab>
+    <prerequisites>
+      <li>MA_Research_Autocannon</li>
+      <li>ChargedShot</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <hideWhen>
+      <turretsDisabled>true</turretsDisabled>
+    </hideWhen>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MA_Research_RailgunMedium</defName>
+    <label>medium railguns</label>
+    <description>Larger railguns whose darts go through several targets in a line. Unlocks the medium railgun turret.</description>
+    <baseCost>8000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>MA_Tab</tab>
+    <prerequisites>
+      <li>MA_Research_RailgunLight</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <hideWhen>
+      <turretsDisabled>true</turretsDisabled>
+    </hideWhen>
+    <researchViewX>6.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+  </ResearchProjectDef>
+
 </Defs>

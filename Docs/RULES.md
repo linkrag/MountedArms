@@ -53,7 +53,7 @@ packageId: `linkrag.mountedarms` · RimWorld 1.6 e 1.7 · Depende de Harmony · 
 | M134 | 62 | Gun_Minigun |
 | Mk19 | 62 (min 8) | Gun_AGSThirty |
 | M2 | 75 | Gun_KPV |
-| Mk44 | 78 | Gun_AutocannonTurret (AmmoSet_30x173mmNATO) |
+| Mk44 | 78 | Gun_AutocannonTurret (MA_AmmoSet_30x173mm_NATO: as do CE + iônica) |
 | TOW | 100 (min 24) | acima do Gun_SniperTurret (86), míssil guiado de longo alcance; AmmoSet_BGM71 |
 | Foguetes 80mm | 62 (min 12) | AmmoSet_80mmRocket_direct (o APKWS 70mm do CE é projétil aéreo e demora muito) |
 | CIWS 20mm | 68 | AmmoSet_20x102mmNATO |
@@ -117,7 +117,7 @@ O M252 só faz sentido se for realmente móvel: é um prédio minifiável (empac
 
 ## Limites de raio do jogo
 - Vanilla: `AvoidGrid` das torretas usa `range + ~4`; `GenRadial` só tem células até raio ~79,8, então o range vanilla de uma torreta (Building_TurretGun) deve ficar **abaixo de ~75** (exceto morteiros).
-- `DrawRadiusRing` (colocação) falha com raio 120; manter range CE ≤ ~100 para torretas não-morteiro.
+- `DrawRadiusRing` (colocação) falha com raio 120; manter o range CE **abaixo de 119** em torretas não-morteiro (a railgun média usa 110).
 - CE: toda arma com burst 1 também precisa de `<FireModes><aiAimMode>AimedShot</aiAimMode></FireModes>` (sem isso o padrão é snapshot e a torreta mira mas não dispara, como no Mk19 e TOW). Exceção: arma de fogo contínuo em tiro único (Gatling) usa `SuppressFire` sem `noSnapshot`, porque em torreta o `AimedShot` soma `Lerp(30, 240, dist/100)` ticks de mira a **cada** rajada (`Verb_ShootCE.WarmupComplete`); as torretas do próprio CE (`Gun_M240B`, `Gun_AGSThirty`) usam SuppressFire.
 
 ## Bateria de foguetes guiados (fogo indireto, estilo morteiro)

@@ -31,7 +31,7 @@ print(f"{n} operations checked, {bad} problem(s)")
 
 # 2) referenced defs exist in vanilla (all DLC) + CE
 pool = set()
-for p in glob.glob(os.path.join(rw, "Data/*/Defs/**/*.xml"), recursive=True) + glob.glob(ce + "/Defs/**/*.xml", recursive=True):
+for p in glob.glob(os.path.join(rw, "Data/*/Defs/**/*.xml"), recursive=True) + glob.glob(ce + "/Defs/**/*.xml", recursive=True) + glob.glob(mod + "/CE/Defs/*.xml"):
     try:
         for e in etree.parse(p).getroot().iter():
             dn = e.find("defName") if isinstance(e.tag, str) else None

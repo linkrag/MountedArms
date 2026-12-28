@@ -58,3 +58,12 @@
 - 13/nov/2026: o Stinger (x4) herdava o passo 20 de "Até X" do `AmmoRecipeBase` do CE; declarado `targetCountAdjustment` 4. Lição: toda receita sobre o `AmmoRecipeBase` do CE precisa declarar o passo igual ao lote.
 - 28/dez/2026: o build da 1.6 quebrou sozinho (CS0012, `Vector3` em `UnityStubs`) porque a Oficina trocou o CE pelo 17.8, só 1.7. Lição: a DLL de terceiros da Oficina muda sem aviso; a referência de uma versão que o jogo local não roda fica congelada em `_dev/_refs`.
 - 28/dez/2026 (Strategic): o texto da ogiva EMP dizia "Harmless to flesh", mas no CE a EMP dá 25% de dano elétrico em carne. Lição: conferir no DamageDef do CE antes de prometer efeito na descrição.
+- 28/dez/2026 (railguns e micro-ondas, achados por revisão antes do teste):
+  - `AverageSharpArmor` do CE dá NRE em pawn sem `apparel` (todo animal) e ignora a blindagem natural (mecanoides): some `ArmorRating_Sharp` e leia o do CE só com `apparel`.
+  - Percentual de saúde não serve para saber se o tiro feriu: parte sólida destruída (membro de mecanoide) não o reduz. Conte também `Hediff_MissingPart`.
+  - No `Impact` de um projétil interceptado, `ExactPosition` já é o fim do passo (até 30 células fora da tela): use a posição do alvo.
+  - "Qualquer EMP derruba o escudo pessoal" só vale no vanilla; no CE a energia cai em proporção ao valor.
+  - Para aplicar efeito em quem o verbo pode mirar, use a regra do próprio verbo (`TryFindShootLineFromTo`), que conta quem se inclina na quina.
+- 28/dez/2026 (Strategic, railgun pesada, achados por revisão antes do teste):
+  - no `Impact`, `ExactPosition` fica na face do prédio e, voando para oeste ou sul, cai na célula vizinha: aplique o dano no `hitThing`.
+  - campo de XML que só existe no CE da 1.7 (`cannotLaunchThroughRoof`) dá erro vermelho na 1.6: vai em `1.6/Only17/Patches`.

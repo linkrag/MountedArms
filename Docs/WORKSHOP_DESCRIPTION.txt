@@ -1,5 +1,5 @@
 [h1]Mounted Arms[/h1]
-[b]Real-world mounted weapons for your colony's defenses.[/b] From a hand-cranked Gatling gun to the Goalkeeper CIWS and the Iron Beam laser, Mounted Arms adds 17 turrets with their own research tab, a [b]Military[/b] tab in the Architect menu and vanilla-friendly balance. Add Combat Extended and your air-defense guns start shooting incoming shells out of the sky.
+[b]Real-world mounted weapons for your colony's defenses.[/b] From a hand-cranked Gatling gun to the Goalkeeper CIWS and the Iron Beam laser, Mounted Arms adds 20 turrets with their own research tab, a [b]Military[/b] tab in the Architect menu and vanilla-friendly balance. Add Combat Extended and your air-defense guns start shooting incoming shells out of the sky.
 
 [h2]The arsenal[/h2]
 [b]Automatic (powered)[/b]
@@ -10,6 +10,8 @@
 [*]Mk 15 Phalanx CIWS and Goalkeeper CIWS
 [*]AN/TWQ-1 Avenger with Stinger missiles
 [*]Iron Beam laser: no ammunition, but a 2000 W power draw
+[*][b]Light and medium railguns[/b]: extreme range and penetration, fed by your batteries (60 and 120 Wd per shot). The medium one goes through up to four targets in a line, your own people included
+[*][b]Leonidas microwave emitter[/b]: a wide electromagnetic pulse that stuns mechanoids and turrets and collapses shields, but never harms people
 [*]APKWS rocket battery: long-range indirect fire, like a mortar
 [/list]
 [b]Manned (no power needed)[/b]
@@ -33,6 +35,7 @@
 [list]
 [*]Real CE ammunition (7.62x51mm, .50 BMG, 40mm grenades, 30x173mm, BGM-71, 81mm shells and more), CE ranges and aiming.
 [*]With CE's "Enable CIWS" option on, the Phalanx, Goalkeeper, Iron Beam, Bofors, ZU-23-2 and Avenger intercept incoming shells and missiles; the last three also shoot down drop pods, and the Avenger becomes pure air defense. Manned guns need an operator.
+[*]Ion rounds for the 30 mm guns, made to disable mechanoids.
 [*]Unload button to empty a turret or swap ammunition types.
 [/list]
 
@@ -41,13 +44,21 @@
 [*][b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]. No DLC needed.
 [*][b]Optional:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]Combat Extended[/url].
 [*][b]Versions:[/b] RimWorld 1.6 and 1.7.
-[*][b]Mod version:[/b] 1.0.1 (2026-11-13), see the changelog below.
+[*][b]Mod version:[/b] 1.1.0 (2026-12-28), see the changelog below.
 [*][b]Load order:[/b] after Harmony, the DLCs and Combat Extended.
 [*][b]Languages:[/b] English; Portuguese (Brazil) for the interface only.
 [*][b]Companion:[/b] Mounted Arms: Strategic (Combat Extended only) shares the Military tab.
+[*][b]Credit:[/b] the idea of rounds that keep flying after a hit comes from Combat Effects for CE by CalaveraLoca. The code here is original.
 [/list]
 
 [h2]Changelog[/h2]
+[b]1.1.0[/b] (2026-12-28)
+[list]
+[*]Light and medium railgun turrets, powered by batteries.
+[*]Leonidas microwave emitter against mechanoids.
+[*]Combat Extended: 30 mm ion rounds for the Mk44 and the Goalkeeper.
+[*]Built for Combat Extended 17.8 on RimWorld 1.7.
+[/list]
 [b]1.0.1[/b] (2026-11-13)
 [list]
 [*]Combat Extended: the Stinger missile recipe's "Until X" now steps by 4, one craft's output, instead of 20.

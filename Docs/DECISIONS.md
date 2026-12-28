@@ -47,3 +47,13 @@
 - Pedido do usuário: changelog e versão nas descrições da Oficina.
 - SemVer. 1.0.0 = 1ª publicação na Oficina (7/nov/2026). MINOR = recurso novo, PATCH = só correção ou ajuste. Uma versão por dia com mudança visível (não sabemos quais dias foram enviados à Oficina; a próxima subida leva tudo).
 - Fonte da verdade: `Docs/CHANGELOG.md` (inglês, texto de jogador, sem nomes internos nem "não testado"). Antes de cada "Atualizar na Oficina": subir `<modVersion>` no `About.xml`, o `CHANGELOG.md` e a seção Changelog da `WORKSHOP_DESCRIPTION.txt` juntos, à mão. A descrição precisa ficar abaixo de 8000 caracteres.
+
+## Armas antieletrônicas e railguns (28/dez/2026)
+- Pedido do usuário: armas de efeito eletrônico, principalmente contra mecanoides, e railguns baseadas em protótipos reais, com energia por disparo. Escolheu as três railguns: a leve e a média ficam aqui, a pesada no Strategic (só faz sentido com o tiro no mapa-mundo do CE).
+- Energia real: 1 Wd = 86,4 kJ. ATLA 40 mm: 5 MJ armazenados = 60 Wd. General Atomics 10 MJ: 120 Wd, supondo que os 10 MJ sejam energia armazenada.
+- A energia vem **só das baterias** e nunca passa de 10% da carga delas: esvaziar a bateria desligaria a colônia e a própria torreta.
+- Alcance: o real (dezenas de km) não cabe no mapa. Tiro direto fica no teto de cada mundo: ~75 no vanilla e 119 no CE (anel e grade do jogo quebram acima). O Mk44 continua com mais dano por segundo; a railgun vale por alcance, velocidade e perfuração.
+- Perfuração só na média, até 4 alvos, atingindo quem estiver atrás (inclusive colonos), com aviso na descrição. Referência indicada pelo usuário: **Combat Effects for CE** (CalaveraLoca, MIT); mesmo princípio (seguir voando depois do `Impact`, parar se a blindagem desviar), código nosso e regra determinística (RHA restante).
+- Micro-ondas (Leonidas): cone de EMP que poupa pessoas e nunca as escolhe como alvo. No vanilla o ciclo (37 s) fica logo acima dos 36,7 s de adaptação do mecanoide à EMP. No CE é mais curto e mais fraco, porque lá a EMP também causa dano elétrico.
+- O micro-ondas continua `Building_TurretGun` com o CE: a classe do CE lê o projétil da arma e daria exceção numa arma sem projétil.
+- 30 mm iônica num `AmmoSet` próprio (`MA_AmmoSet_30x173mm_NATO`), sem alterar o do CE: outros mods usam o dele.

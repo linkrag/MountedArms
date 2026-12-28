@@ -20,7 +20,7 @@ def need(kind, v, pool):
     global bad
     if v not in pool: print("MISSING", kind, v); bad += 1
 
-refs = {"turretGunDef","defaultProjectile","damageDef","soundCast","soundCastTail","manWorkType","tab","requiredResearchBuilding"}
+refs = {"turretGunDef","defaultProjectile","damageDef","soundCast","soundCastTail","manWorkType","tab","requiredResearchBuilding","meleeDamageDef"}
 for p in glob.glob(mod + "/Defs/*.xml"):
     r = ET.parse(p).getroot()
     for e in r.iter():

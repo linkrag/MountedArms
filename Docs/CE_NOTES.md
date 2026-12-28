@@ -14,7 +14,7 @@ Fonte local do CE: `F:\Steam\steamapps\workshop\content\294100\2890901044` (defs
 ## Armadilhas
 1. **FireModes**: sempre `aiAimMode AimedShot`. Sem isso: snapshot → "mira e não dispara" (Mk19, TOW). Exceção: arma de fogo contínuo em tiro único (Gatling) usa `SuppressFire` sem `noSnapshot`, porque em torreta o `AimedShot` soma `Lerp(30, 240, dist/100)` ticks de mira a **cada** rajada (`Verb_ShootCE.WarmupComplete`); as torretas do próprio CE (`Gun_M240B`, `Gun_AGSThirty`) usam SuppressFire. `noSnapshot` remove Snapshot **e** SuppressFire (`CompFireModes`). Mk19 funcionou com `aiUseBurstMode FALSE`, `aiAimMode AimedShot`, `noSingleShot true`.
 2. **aimedBurstShotCount ≥ burst**: só gera warning do CE ("burst fire shot count is same or higher than auto fire") e desliga o modo rajada; omita.
-3. **Alcance e anel de colocação**: `PlaceWorker_ShowTurretRadius` quebra em raio 120 (log: "Cannot draw radius ring of radius 120"); mantenha ≤ ~100 em torretas não-morteiro.
+3. **Alcance e anel de colocação**: `PlaceWorker_ShowTurretRadius` quebra em raio 120 (log: "Cannot draw radius ring of radius 120"); mantenha abaixo de 119 em torretas não-morteiro.
 4. **Munição APKWS 70 mm** (`AmmoSet_70mmAPKWS`/`Bullet_70mmAPKWS_HEAT`): projétil `flyOverhead` com speed 173 → só funciona como artilharia (`Verb_ShootMortarCE` + `CompProperties_Charges`). Usado direto em `Verb_ShootCE`, o voo dura mais de um minuto e não acerta.
 5. **Foguete direto utilizável**: `AmmoSet_80mmRocket_direct` (S-8; HE/HEAT/Thermobaric; speed ~123–130). Outros diretos: 57 mm S5 (`AmmoSet_57mmRocket_direct`).
 6. **Gizmo de ataque ao mundo**: `Command_ArtilleryTarget` aparece em `Building_TurretGunCE` quando `IsMortar`, ativo e a munição tem `shellingProps`. Escondemos via `NoWorldStrikeExtension`.
@@ -45,6 +45,16 @@ M240B 62 · Minigun 62 · AGS-30 62 (min 8) · KPV 75 · Autocannon 78 · Sniper
 
 ## Munições usadas (AmmoSetDef)
 AmmoSet_762x51mmNATO · AmmoSet_50BMG · AmmoSet_40x53mmGrenade · AmmoSet_30x173mmNATO (AP) · AmmoSet_BGM71 (Bullet_BGM71_HEAT, speed 55, dano 286, não é flyOverhead) · AmmoSet_80mmRocket_direct · AmmoSet_20x102mmNATO (AP) · AmmoSet_81mmMortarShell (HE) · AmmoSet_70mmAPKWS.
+Nossos conjuntos: `MA_AmmoSet_30x173mm_NATO` (as quatro do CE + `MA_Ammo_30x173mm_Ion`; Mk44 e Goalkeeper), `MA_AmmoSet_RailLight` e `MA_AmmoSet_RailMedium` (`MA_Ammo_RailSabot`).
+
+## Projétil que atravessa (`SourceCE/RailgunCE.cs`)
+- O CE põe `landed = true` no ponto do acerto e chama `Impact`; se o `Impact` não destruir o projétil e devolver `landed = false`, o próximo `Tick` continua o voo. Ignore em `CanCollideWith` quem já foi atingido.
+- `CE_StatDefOf.AverageSharpArmor` cobre só roupa e **dá NRE em pawn sem `apparel`** (animais). Blindagem natural: `StatDefOf.ArmorRating_Sharp` (mm RHA no CE).
+
+## EMP e escudos no CE
+- EMP causa dano elétrico igual ao valor em mecanoide e 25% em carne.
+- Escudo pessoal: o CE troca o `PostPreApplyDamage` do `CompShield`; a EMP tira `valor × 2,5 × 0,033` de energia, não quebra com qualquer valor.
+- `Building_TurretGunCE` lê o projétil da arma: arma sem projétil (micro-ondas) fica em `Building_TurretGun`, com o `thingClass` declarado no próprio prédio, porque o patch troca o da base. O CE também desliga o filtro "EMP só mira mecanoide" do jogo (o nosso está em `SlewArc.cs`).
 
 ## Como o dano/alcance é "balanceado" no CE
 O CE não usa um número fixo: dano vem da munição; limites práticos são cadência, tamanho do carregador, tempo de recarga, `ShotSpread`/`SwayFactor`/`SightsEfficiency` e `Bulk`. Para calibrar uma arma nova, copie o patch do análogo CE mais próximo.

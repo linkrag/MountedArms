@@ -16,13 +16,13 @@ Mod de RimWorld **1.6 e 1.7** (conteúdo comum em `1.6/`, DLLs por versão em `B
 About/About.xml          metadados (precisa de Harmony)
 LoadFolders.xml          v1.6/v1.7: 1.6 (conteúdo) + Bin/<versão> (DLLs); 1.6/CE e Bin/<versão>/CE só com CETeam.CombatExtended
 1.6/Defs/                Research.xml, Weapons.xml, Buildings.xml (vanilla), DesignationCategories.xml (aba "Militar" do Architect: MA_Military, order 310)
-1.6/CE/Patches/MountedArms_CE.xml   toda a camada CE
+1.6/CE/Patches/MountedArms_CE.xml   toda a camada CE (munições próprias em 1.6/CE/Defs)
 Bin/<versão>/Assemblies/      MountedArms.dll, MountedArmsFx.dll (NÃO versionadas; build.ps1)
 Bin/<versão>/CE/Assemblies/   MountedArmsCE.dll (NÃO versionada)
 1.6/Languages/{English,PortugueseBrazilian}/Keyed/MountedArms.xml   (+ PortugueseBrazilian/DefInjected/DesignationCategoryDef para o rótulo da aba "Militar")
 1.6/Textures/MountedArms/<Nome>_{Base,Top,Icon}.png
-Source/                  C# (MountedArms.cs, BarrelHeat.cs, SlewArc.cs; MountedArms.csproj) — NÃO referencia CE
-SourceCE/                C# só-CE (botão Descarregar, efeitos de lançamento no CE; MountedArmsCE.csproj)
+Source/                  C# (MountedArms.cs, BarrelHeat.cs, SlewArc.cs, Railgun.cs: baterias, capacitor e dardo; Microwave.cs: cone de EMP; MountedArms.csproj) — NÃO referencia CE
+SourceCE/                C# só-CE (botão Descarregar, efeitos de lançamento no CE, RailgunCE.cs: dardo que atravessa; referencia o MountedArms.csproj; MountedArmsCE.csproj)
 SourceFx/                C# (efeitos de lançamento, LaunchFxExtension; MountedArmsFx.csproj), carregada com e sem CE
 build.ps1, Directory.Build.props   build das duas versões (SDK .NET 10; ver Docs/TOOLING.md)
 Docs/                    regras, decisões, notas CE, status, ferramentas
@@ -44,10 +44,11 @@ Docs/WORKSHOP_DESCRIPTION.txt   descrição da Oficina (BBCode, inglês)
    - O tempo de mira vem de `warmupTime` do **verbo**; o CE ignora `turretBurstWarmupTime`.
    - Toda arma precisa de `FireModes` com `aiAimMode` AimedShot (sem isso: snapshot → "mira mas não dispara", bug do Mk19 e do TOW). Exceção: arma de fogo contínuo em tiro único (Gatling) usa `SuppressFire` sem `noSnapshot`, porque em torreta o `AimedShot` soma `Lerp(30, 240, dist/100)` ticks de mira a **cada** rajada (`Verb_ShootCE.WarmupComplete`); as torretas do próprio CE (`Gun_M240B`, `Gun_AGSThirty`) usam SuppressFire.
    - **Nunca** `aimedBurstShotCount` ≥ burst (só gera aviso e desliga o modo rajada; omita o campo).
+   - Exceção: arma sem projétil (micro-ondas) fica em `Building_TurretGun` também no CE; declare o `thingClass` no próprio prédio, senão o patch da base o troca e dá NRE.
    - Remover o comp `CompProperties_Refuelable` no patch (munição vem do CE).
    - Alcance: use os análogos do CE (`Docs/CE_NOTES.md`). Artilharia em CE: `Verb_ShootMortarCE` + `CompProperties_Charges`, **sem** `NonSnapTurretExtension`.
 7. Arma de artilharia vanilla (`isMortar`) precisa de `<building><fixedStorageSettings>/<defaultStorageSettings>` na **gun** (senão NRE em `CompChangeableProjectile` no CE).
-8. `CompProperties_BarrelHeat`, `CompProperties_TurretSlew` e as Harmony patches de arco/giro só afetam `Building_TurretGun` (vanilla); em CE (`Building_TurretGunCE` não herda dele) são inertes — o CE tem seus próprios sistemas (`NonSnapTurretExtension`, `CompFireArc`).
+8. `CompProperties_BarrelHeat`, `CompProperties_TurretSlew` e as Harmony patches de arco/giro só afetam `Building_TurretGun` (vanilla); em CE (`Building_TurretGunCE` não herda dele) são inertes — o CE tem seus próprios sistemas (`NonSnapTurretExtension`, `CompFireArc`). O micro-ondas é vanilla nos dois casos, então valem para ele.
 9. Botão "atacar tile do mundo" do CE em artilharia: escondido com `MountedArms.NoWorldStrikeExtension` (Harmony em `Building_TurretGunCE.GetGizmos`).
 10. **Docs e versão:** siga a tabela e a regra "Docs enxutos" do `CLAUDE.md` do workspace. Neste mod, também `TURRETS` e `CE_NOTES` quando mudarem. O que afeta o Strategic atualiza os docs dele.
 11. **Edição de arquivos com replace em massa:** confira que o padrão casou na linha certa (já trocamos o `burstShotCount` do Mk19 em vez do da bateria). Depois de editar, valide o XML e releia o trecho.

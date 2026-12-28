@@ -139,6 +139,10 @@ namespace MountedArms
             {
                 __result = false;
             }
+            if (__instance.AttackVerb is Verb_MicrowaveCone && !Verb_MicrowaveCone.WorthAiming(t))
+            {
+                __result = false;
+            }
         }
     }
 

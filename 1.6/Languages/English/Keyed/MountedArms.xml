@@ -6,4 +6,8 @@
 	<MA_OutOfArc>Target is outside this turret's fire arc.</MA_OutOfArc>
 	<MA_UnloadDesc>Remove all loaded ammunition and drop it next to the turret. Use it to empty the turret or, after picking another ammunition type in the reload menu, to swap what is loaded.</MA_UnloadDesc>
 	<MA_UnloadEmpty>Nothing loaded.</MA_UnloadEmpty>
+	<MA_RailCharge>Capacitor: {0} ({1} Wd per shot)</MA_RailCharge>
+	<MA_RailNoBattery>not enough battery power</MA_RailNoBattery>
+	<MA_RailWear>Rail wear: {0} / {1} shots</MA_RailWear>
+	<MA_PulseEnergy>Energy per pulse: {0} Wd</MA_PulseEnergy>
 </LanguageData>

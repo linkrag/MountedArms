@@ -32,9 +32,9 @@
 - **`MountedArmsFx.dll` separada da principal:** é histórico. Ela era C# 5 quando só havia o csc do .NET Framework, e a `MountedArmsCE.dll` a referencia (`ProjectReference`, sem cópia). Juntar as duas mudaria o carregamento sem ganho imediato.
 
 ## Validadores
-`python tools/check.py` e `python tools/check_ce.py` (env `RW_ROOT`, `CE_ROOT`). Falsos positivos conhecidos: `MISSING manWorkType Violent` e `XPATH MATCHES NOTHING` nos Conditionals de `comps` (bateria, Bofors, CIWS, ZU-23, Avenger, Goalkeeper, laser), e `MISSING` para `MA_AmmoSet_APKWS_Indirect`/`MA_Bullet_APKWS_Indirect_HE`/`MA_AmmoSet_FIM92`/`MA_Bullet_FIM92_Stinger`/`MA_Bullet_LaserPulse` (definidos em `1.6/CE/Defs`, que o script não lê). `check_ce.py` precisa de `lxml` (`pip install lxml`).
+`python tools/check.py` e `python tools/check_ce.py` (env `RW_ROOT`, `CE_ROOT`). Falsos positivos conhecidos: `MISSING manWorkType Violent` e `XPATH MATCHES NOTHING` nos Conditionals de `comps` (bateria, Bofors, CIWS, ZU-23, Avenger, Goalkeeper, laser). Os defs de `1.6/CE/Defs` são lidos junto. `check_ce.py` precisa de `lxml` (`pip install lxml`).
 `python tools/check_defnames.py`: falha se algum ThingDef termina em dígito (rodar SEMPRE antes de entregar).
-`python tools/gen_tex.py` gera texturas.
+`python tools/gen_tex.py 1.6/Textures/MountedArms <Nome> [<Nome>...]` gera texturas. **Sempre passe os nomes**: a rodada completa altera PNGs antigos. No Strategic o script gera tudo: use uma pasta temporária e copie só as novas.
 
 ## Armadilhas
 - Não faça grep/find recursivo em toda a pasta Steam (timeout).

@@ -2,6 +2,12 @@
 
 Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR = new feature, PATCH = fixes/tweaks. Before each Workshop upload, bump `<modVersion>` in `About/About.xml`, this file and the Changelog section of `Docs/WORKSHOP_DESCRIPTION.txt` together (player-facing text, English).
 
+## 1.1.0 (2026-12-28)
+- Two railgun turrets based on real prototypes: a light one, and a medium one whose dart goes through several targets in a line. Every shot draws energy from the batteries of the power net and wears the rails.
+- Leonidas microwave emitter: an electromagnetic pulse over a wide cone that stuns hostile mechanoids and turrets and collapses shields, without harming people.
+- Combat Extended: 30 mm ion rounds for the Mk44 Bushmaster and the Goalkeeper, effective against mechanoids.
+- Built for the RimWorld 1.7 release of Combat Extended (17.8).
+
 ## 1.0.1 (2026-11-13)
 - Combat Extended: the Stinger missile recipe's "Until X" now steps by 4, one craft's output, instead of 20.
 

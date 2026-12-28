@@ -914,4 +914,146 @@
     </verbs>
   </ThingDef>
 
+
+  <!--=============== Electromagnetic weapons: railguns and microwave emitter ===============-->
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>MA_Bullet_RailLight</defName>
+    <label>40mm railgun dart</label>
+    <thingClass>MountedArms.Bullet_Railgun</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>70</damageAmountBase>
+      <armorPenetrationBase>1.2</armorPenetrationBase>
+      <speed>200</speed>
+      <stoppingPower>3</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>MA_Bullet_RailMedium</defName>
+    <label>medium railgun dart</label>
+    <thingClass>MountedArms.Bullet_Railgun</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>110</damageAmountBase>
+      <armorPenetrationBase>1.5</armorPenetrationBase>
+      <speed>200</speed>
+      <stoppingPower>3</stoppingPower>
+    </projectile>
+    <modExtensions>
+      <li Class="MountedArms.RailPierceExtension">
+        <maxTargets>4</maxTargets>
+        <falloff>0.75</falloff>
+        <extraRange>20</extraRange>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MA_Gun_RailgunLight</defName>
+    <label>40mm railgun</label>
+    <description>An electromagnetic launcher that throws a 320 gram finned dart at more than 2,000 m/s. Designed to attach to a turret.</description>
+    <graphicData>
+      <texPath>MountedArms/RailgunLight_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>90</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>MA_Bullet_RailLight</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>64.9</range>
+        <minRange>14.9</minRange>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MA_Gun_RailgunMedium</defName>
+    <label>medium railgun</label>
+    <description>An electromagnetic launcher that throws a heavy kinetic dart through several targets. Designed to attach to a turret.</description>
+    <graphicData>
+      <texPath>MountedArms/RailgunMedium_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>90</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>MA_Bullet_RailMedium</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>74.9</range>
+        <minRange>14.9</minRange>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MA_Gun_Microwave</defName>
+    <label>microwave emitter array</label>
+    <description>A flat array of high-power microwave amplifiers that burns out electronics in a wide cone. Designed to attach to a turret.</description>
+    <graphicData>
+      <texPath>MountedArms/Microwave_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <RangedWeapon_Cooldown>35</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>70</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li Class="MountedArms.VerbProperties_MicrowaveCone">
+        <verbClass>MountedArms.Verb_MicrowaveCone</verbClass>
+        <meleeDamageDef>EMP</meleeDamageDef>      <!-- vanilla target search: "EMP" weapons only aim at machines -->
+        <warmupTime>0</warmupTime>
+        <range>31.9</range>
+        <coneAngle>50</coneAngle>
+        <empDamage>40</empDamage>                 <!-- 20 s stun at the emitter, 10 s at the edge -->
+        <edgeFactor>0.5</edgeFactor>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Explosion_EMP</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+
 </Defs>

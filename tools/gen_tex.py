@@ -585,6 +585,61 @@ def top_gatling():
     rect(d, 120, 176, 136, 200, WOOD, r=3)                                        # cascabel / elevation screw
     return img
 
+# ------------------------------------------------------------------ electromagnetic weapons
+COPPER = (184, 112, 60, 255)
+NAVY_G = (128, 138, 146, 255)
+CYAN   = (90, 190, 225, 255)
+
+def base_microwave():
+    img = canvas(); d = ImageDraw.Draw(img)
+    rect(d, 28, 28, 228, 228, STEEL_D, r=14, hl=False)
+    rect(d, 38, 38, 218, 218, (150, 150, 128, 255), r=10, hl=False)
+    for y in (54, 178):                                                           # amplifier racks with cooling fins
+        for x in range(54, 200, 14):
+            rect(d, x, y, x + 9, y + 24, STEEL_D, r=1.5, hl=False)
+    circ(d, 128, 128, 44, STEEL_D); circ(d, 128, 128, 34, GUN)
+    return shadow(img)
+
+def top_microwave():
+    img = canvas(); d = ImageDraw.Draw(img)
+    rect(d, 112, 60, 144, 180, STEEL_D, r=5)                                      # mast
+    rect(d, 88, 120, 168, 176, (150, 150, 128, 255), r=6)                         # power electronics
+    rect(d, 36, 26, 220, 64, (196, 196, 170, 255), r=5)                           # flat array, facing forward
+    for x in range(46, 212, 14):
+        rect(d, x, 32, x + 9, 58, (92, 96, 84, 255), r=1, hl=False)
+    rect(d, 40, 22, 216, 28, CYAN, r=2, hl=False)
+    return img
+
+def base_railgun(medium=False):
+    img = canvas(); d = ImageDraw.Draw(img)
+    rect(d, 20, 20, 236, 236, STEEL_D, r=10, hl=False)
+    rect(d, 28, 28, 228, 228, NAVY_G, r=8, hl=False)
+    rivets(d, [(38, 38), (218, 38), (38, 218), (218, 218)])
+    for (x, y) in (((36, 60), (36, 132), (184, 60), (184, 132)) if medium else ((36, 96), (184, 96))):
+        rect(d, x, y, x + 36, y + 60, STEEL_D, r=4)                               # capacitor banks
+        for k in range(3):
+            rect(d, x + 6, y + 8 + k * 17, x + 30, y + 18 + k * 17, COPPER, r=2, hl=False)
+    for x in (92, 164):                                                           # cable trunks to the mount
+        line(d, (x, 210), (128, 150), 9, BLACK); line(d, (x, 210), (128, 150), 5, COPPER)
+    circ(d, 128, 128, 52, STEEL_D); circ(d, 128, 128, 42, GUN)
+    return shadow(img)
+
+def top_railgun(medium=False):
+    img = canvas(); d = ImageDraw.Draw(img)
+    w = 17 if medium else 13
+    rect(d, 128 - w, 12, 128 + w, 150, GUN, r=2)                                  # square barrel
+    rect(d, 128 - 3.5, 12, 128 + 3.5, 150, (20, 30, 38, 255), r=1, hl=False)      # bore between the rails
+    line(d, (128 - 6, 16), (128 - 6, 146), 2, COPPER); line(d, (128 + 6, 16), (128 + 6, 146), 2, COPPER)
+    for y in range(26, 140, 18 if medium else 24):                                # containment clamps
+        rect(d, 128 - w - 5, y, 128 + w + 5, y + 7, STEEL_L, r=1.5, hl=False)
+    body = [(92, 140), (164, 140), (180, 168), (180, 214), (164, 236), (92, 236), (76, 214), (76, 168)]
+    if not medium:
+        body = [(100, 140), (156, 140), (170, 164), (170, 206), (156, 222), (100, 222), (86, 206), (86, 164)]
+    poly(d, body, NAVY_G)                                                         # slab-sided gunhouse
+    rect(d, 112, 158, 144, 204, STEEL_D, r=4)
+    rect(d, 118, 164, 138, 170, CYAN, r=1.5, hl=False)
+    return img
+
 def icon(base, top, scale_top=1.0):
     a = base.copy()
     a.alpha_composite(top)
@@ -594,7 +649,7 @@ def icon(base, top, scale_top=1.0):
 F_FRONT = 0.62   # cells from pivot (projectile origin) to muzzle
 R_REAR  = 1.00   # cells from pivot to the rear of the gun
 
-def reposition(t):
+def reposition(t, F_FRONT=F_FRONT, R_REAR=R_REAR):
     """Move the muzzle close to the pivot, keep barrel axis on x=128. Returns (img, drawSize)."""
     bb = t.getbbox()
     top = bb[1] / S; bot = bb[3] / S; h = bot - top
@@ -620,14 +675,17 @@ items = {"M240": (base_m240, top_m240), "M2": (base_m2, top_m2), "Mk19": (base_m
          "BoforsTwin": (base_bofors, top_bofors_twin), "BoforsQuad": (lambda: base_bofors(True), top_bofors_quad),
          "ZU23": (base_zu23, top_zu23), "Avenger": (base_avenger, top_avenger),
          "Goalkeeper": (base_goalkeeper, top_goalkeeper), "LaserCIWS": (base_laser, top_laser),
-         "Gatling": (base_gatling, top_gatling)}
-BASE_CELLS = {"BoforsQuad": 3.0}       # buildings whose base texture is drawn at 3x3
+         "Gatling": (base_gatling, top_gatling), "Microwave": (base_microwave, top_microwave),
+         "RailgunLight": (base_railgun, top_railgun),
+         "RailgunMedium": (lambda: base_railgun(True), lambda: top_railgun(True))}
+MUZZLE = {"RailgunLight": (1.3, 0.5), "RailgunMedium": (1.9, 0.7)}   # long barrels: cells to the muzzle and to the rear
+BASE_CELLS = {"BoforsQuad": 3.0, "RailgunMedium": 3.0}       # buildings whose base texture is drawn at 3x3
 only = sys.argv[2:]
 if only: items = {k: v for k, v in items.items() if k in only}
 sizes = {}
 for name, (fb, ft) in items.items():
     b = fb()
-    t, ds = reposition(ft())
+    t, ds = reposition(ft(), *MUZZLE.get(name, (F_FRONT, R_REAR)))
     t = t.rotate(-90, resample=Image.BICUBIC)       # vanilla turret tops point EAST (right)
     sizes[name] = round(ds, 2)
     finish(b, os.path.join(OUT, f"{name}_Base.png"))
