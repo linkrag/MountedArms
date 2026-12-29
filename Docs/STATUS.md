@@ -18,11 +18,11 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
    - Goalkeeper e Iron Beam (CE): interceptam projéteis.
 4. **Efeitos de lançamento** (só visual): chama no bocal do APKWS indireto, ejeção e ignição do Stinger (inclusive em tiro íngreme no CE), TOW, B-8.
 5. **Railguns leve e média** (refeitas na 1.1.1; com e sem CE):
-   - CE: atiram por cima de sacos de areia e de outras torretas; alvo ordenado atrás de parede mostra "Sem linha de tiro" na inspeção;
-   - só ligam com cabo ou bateria encostada (isoladas, a inspeção mostra 0 Wd armazenados); torreta de save antigo em cima de um cabo: reconstruir;
-   - sprites novos (ATLA no JS Asuka; GA 10 MJ no reboque): tamanho, giro e ponta do cano;
+   - CE: alvo ordenado atrás de parede mostra "Sem linha de tiro" na inspeção;
+   - isoladas de cabo e bateria não ligam (a inspeção mostra 0 Wd armazenados); torreta de save antigo em cima de um cabo: reconstruir;
    - 60 / 120 Wd por tiro, nunca abaixo de 10% da bateria; carga e desgaste após salvar/carregar; pane aos 200 / 120 tiros;
-   - a média atravessa até 4 mecanoides em fila e para em parede.
+   - atravessam alvos em fila (leve 2, média 4), o risco luminoso segue atrás do primeiro e para em parede;
+   - dano novo no CE (leve 110, média 170; metade em humano sem armadura): tigre e centopeia não devem mais cair sempre com um tiro.
 
 Números e defNames: `Docs/TURRETS.md`.
 

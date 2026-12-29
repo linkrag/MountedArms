@@ -1351,7 +1351,7 @@
   <ThingDef ParentName="MA_AutoTurretBase">
     <defName>MA_Turret_RailgunLight</defName>
     <label>40mm railgun turret</label>
-    <description>A powered electromagnetic gun based on the Japanese ATLA 40 mm prototype. It throws a small kinetic dart that crosses very long distances almost instantly and goes through the heaviest armor, but hits a single target per shot and kills slower than an autocannon. It must touch a power conduit or battery: it does not connect by wire. Each shot drains 60 Wd from the batteries of its power net, never below 10% of their charge: without batteries it cannot fire. The rails wear out after 200 shots and the turret breaks down until repaired. Cannot fire at close targets. May explode when damaged.</description>
+    <description>A powered electromagnetic gun based on the Japanese ATLA 40 mm prototype. It throws a small kinetic dart that crosses very long distances almost instantly and goes through the heaviest armor and up to two targets in a line, your own people included, but kills slower than an autocannon. It must touch a power conduit or battery: it does not connect by wire. Each shot drains 60 Wd from the batteries of its power net, never below 10% of their charge: without batteries it cannot fire. The rails wear out after 200 shots and the turret breaks down until repaired. Cannot fire at close targets. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/RailgunLight_Base</texPath>
     </graphicData>

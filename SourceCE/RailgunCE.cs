@@ -10,6 +10,8 @@ namespace MountedArms.CE
     /// CE railgun dart. With RailPierceExtension it keeps flying through pawns: each one costs penetration (its sharp
     /// armor + 15 mm per body size) and damage falls in the same proportion. It stops on anything that is not a pawn,
     /// when the armor deflects it, below the minimum penetration or after maxTargets.
+    /// A dart that comes out the other side leaves only part of its damage: softDamage in a small unarmored body, all of
+    /// it from fullDamageLoss up. One that stops inside, or in a building, deals full damage.
     /// CE sets landed = true at the hit point before calling Impact; clearing it lets the next Tick go on from there.
     /// The idea of going on after Impact is the one used by Combat Effects for CE (CalaveraLoca, MIT); own code.
     /// </summary>
@@ -17,6 +19,7 @@ namespace MountedArms.CE
     {
         private List<Thing> pierced = new List<Thing>();
         private float lost;
+        private float deposit = 1f;     // share of the damage left in the current target, only during Impact
 
         private float BasePenetration => base.PenetrationAmount;
 
@@ -24,7 +27,7 @@ namespace MountedArms.CE
 
         public override float DamageAmount
         {
-            get => lost <= 0f ? base.DamageAmount : base.DamageAmount * PenetrationAmount / Mathf.Max(1f, BasePenetration);
+            get => deposit * (lost <= 0f ? base.DamageAmount : base.DamageAmount * PenetrationAmount / Mathf.Max(1f, BasePenetration));
             set => base.DamageAmount = value;
         }
 
@@ -74,20 +77,23 @@ namespace MountedArms.CE
         {
             RailPierceExtension ext = def.GetModExtension<RailPierceExtension>();
             Pawn pawn = hitThing as Pawn;
-            if (ext == null || pawn == null || pierced.Count + 1 >= ext.maxTargets)
+            if (ext == null || pawn == null)
             {
                 base.Impact(hitThing);
                 return;
             }
             // measured before the hit: a dead or stripped pawn has other values
             float loss = SharpArmor(pawn) + ext.lossPerBodySize * pawn.BodySize;
-            if (PenetrationAmount - loss < ext.minPenetration)
+            bool exits = PenetrationAmount - loss >= ext.minPenetration;
+            deposit = exits ? Mathf.Lerp(ext.softDamage, 1f, Mathf.InverseLerp(ext.lossPerBodySize, ext.fullDamageLoss, loss)) : 1f;
+            if (!exits || pierced.Count + 1 >= ext.maxTargets)
             {
                 base.Impact(hitThing);
                 return;
             }
 
             DamageInfo dinfo = DamageInfo;
+            deposit = 1f;
             dinfo.SetBodyRegion(new CollisionVertical(pawn).GetCollisionBodyHeight(ExactPosition.y));
             LogEntry_DamageResult log = null;
             if (launcher != null)

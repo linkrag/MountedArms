@@ -932,6 +932,13 @@
       <speed>200</speed>
       <stoppingPower>3</stoppingPower>
     </projectile>
+    <modExtensions>
+      <li Class="MountedArms.RailPierceExtension">
+        <maxTargets>2</maxTargets>
+        <falloff>0.75</falloff>
+        <extraRange>20</extraRange>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">

@@ -285,12 +285,21 @@
 		</graphicData>
 		<projectile Class="CombatExtended.ProjectilePropertiesCE">
 			<damageDef>Bullet</damageDef>
-			<damageAmountBase>170</damageAmountBase>
+			<damageAmountBase>110</damageAmountBase>
 			<armorPenetrationSharp>180</armorPenetrationSharp>
 			<armorPenetrationBlunt>9500</armorPenetrationBlunt>
 			<speed>500</speed>
 			<dropsCasings>false</dropsCasings>
 		</projectile>
+		<modExtensions>
+			<li Class="MountedArms.RailPierceExtension">
+				<maxTargets>2</maxTargets>
+				<lossPerBodySize>15</lossPerBodySize>
+				<minPenetration>25</minPenetration>
+				<softDamage>0.5</softDamage>
+				<fullDamageLoss>75</fullDamageLoss>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseBulletCE">
@@ -303,7 +312,7 @@
 		</graphicData>
 		<projectile Class="CombatExtended.ProjectilePropertiesCE">
 			<damageDef>Bullet</damageDef>
-			<damageAmountBase>240</damageAmountBase>
+			<damageAmountBase>170</damageAmountBase>
 			<armorPenetrationSharp>260</armorPenetrationSharp>
 			<armorPenetrationBlunt>14000</armorPenetrationBlunt>
 			<speed>500</speed>
@@ -314,6 +323,8 @@
 				<maxTargets>4</maxTargets>
 				<lossPerBodySize>15</lossPerBodySize>
 				<minPenetration>25</minPenetration>
+				<softDamage>0.5</softDamage>
+				<fullDamageLoss>75</fullDamageLoss>
 			</li>
 		</modExtensions>
 	</ThingDef>

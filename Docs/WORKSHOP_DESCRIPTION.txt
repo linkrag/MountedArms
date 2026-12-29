@@ -10,7 +10,7 @@
 [*]Mk 15 Phalanx CIWS and Goalkeeper CIWS
 [*]AN/TWQ-1 Avenger with Stinger missiles
 [*]Iron Beam laser: no ammunition, but a 2000 W power draw
-[*][b]Light and medium railguns[/b]: extreme range and penetration, fed by your batteries (60 and 120 Wd per shot) through a conduit touching the gun. The medium one goes through up to four targets in a line, your own people included
+[*][b]Light and medium railguns[/b]: extreme range and penetration, fed by your batteries (60 and 120 Wd per shot) through a conduit touching the gun. The dart goes through targets in a line (up to two for the light one, four for the medium one), your own people included
 [*][b]Leonidas microwave emitter[/b]: a wide electromagnetic pulse that stuns mechanoids and turrets and collapses shields, but never harms people
 [*]APKWS rocket battery: long-range indirect fire, like a mortar
 [/list]
@@ -57,6 +57,7 @@
 [*]Railguns no longer aim without firing under Combat Extended, and turn faster.
 [*]Railguns must touch a power conduit or battery.
 [*]New railgun sprites, modeled on the real prototypes.
+[*]The light railgun now goes through two targets. Under Combat Extended both deal less damage, least to small unarmored targets.
 [/list]
 [b]1.1.0[/b] (2026-12-28)
 [list]

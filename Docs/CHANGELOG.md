@@ -6,6 +6,8 @@ Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR
 - Light and medium railguns: fixed aiming without firing under Combat Extended. They now shoot from a higher mount, over sandbags and other turrets, and tell you when something blocks the shot.
 - Railguns must now touch a power conduit or battery; they no longer connect by wire from a distance.
 - Railguns turn faster and have new sprites, each modeled on its real prototype.
+- The light railgun's dart now goes through up to two targets in a line (the medium one still goes through four).
+- Combat Extended: light and medium railguns deal less damage, and a dart that comes out the other side of a small or unarmored target leaves only part of it there.
 
 ## 1.1.0 (2026-12-28)
 - Two railgun turrets based on real prototypes: a light one, and a medium one whose dart goes through several targets in a line. Every shot draws energy from the batteries of the power net and wears the rails.

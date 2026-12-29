@@ -75,3 +75,8 @@ Ambiente: RimWorld 1.6 ou 1.7 (o jogo local está no 1.7.4985 desde 25/out/2026)
 - Micro-ondas Leonidas: funciona, atordoa no cone, dois cones desenhados e "pode disparar em 17,9 s" na inspeção (print).
 - "Resto dos testes feitos também": 30 mm iônica e DLL compilada contra o CE 17.8. Itens anteriores à 1.1.0 continuam no STATUS (o relato não os cita).
 - Reprovado e refeito na 1.1.1: railguns (miravam sem atirar, sprites iguais entre si, ligação por fio).
+
+## Confirmado em 29/dez/2026 (1.1.1, 1.7 com CE 17.8; relato e quatro prints do usuário)
+- Railguns leve e média: atiram e acertam, inclusive de trás de sacos de areia e barricadas; a média matou um tigre com um tiro (239,9 no corpo) e arrancou um anel de centopeia.
+- Sprites da munição, do projétil e das armas: "ótimos". Ligadas por cabo encostado (print).
+- Dano achado alto demais ("qualquer ser morre com 1 acerto"): reduzido no mesmo dia, em teste.

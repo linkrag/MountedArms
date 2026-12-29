@@ -225,6 +225,10 @@ namespace MountedArms
         public float lossPerBodySize = 15f;
         /// <summary>CE: below this penetration (mm RHA) the dart stops.</summary>
         public float minPenetration = 25f;
+        /// <summary>CE: share of the damage left in a small unarmored body when the dart comes out the other side.</summary>
+        public float softDamage = 0.5f;
+        /// <summary>CE: penetration lost in one pawn (mm RHA) from which it takes the full damage.</summary>
+        public float fullDamageLoss = 75f;
     }
 
     /// <summary>Vanilla railgun dart: straight tracer and, with RailPierceExtension, a walk through the pawns behind the target.</summary>

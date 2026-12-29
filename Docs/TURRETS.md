@@ -22,8 +22,8 @@ Todas aparecem na aba **Militar** do Architect (`MA_Military`, desde 2/nov/2026,
 | MA_Turret_Goalkeeper / MA_Gun_Goalkeeper | auto 2x2 | 550/150/12/3 | 900 W | 34000 | MA_Research_Goalkeeper | 38,9 · – · 40 · 1 | 0,6 / 3,5 | NÃO confirmado |
 | MA_Turret_LaserCIWS / MA_Gun_LaserCIWS | auto 2x2 (+20 ouro) | 300/120/8/4 | 2000 W | 30000 | MA_Research_LaserCIWS | 44,9 · – · 3 · 10 | 1,5 / 2,0 | NÃO confirmado |
 | MA_Turret_APKWS_Battery / MA_Gun_APKWS_Battery | auto, fogo indireto (isMortar, projétil flyOverhead) | 380/60/8/1 | 250 W | 26000 | MA_Research_Missiles | 500 · 29,9 · 6 · 10 | 3,0 / 22,0 | NÃO confirmado |
-| MA_Turret_RailgunLight / MA_Gun_RailgunLight | auto 2x2 (+20 ouro) | 350/120/8/3 | 200 W + 60 Wd/tiro | 30000 | MA_Research_RailgunLight | 64,9 · 14,9 · 1 (dano 70, AP 1,2) | 2,0 / carga 4 s | NÃO confirmado |
-| MA_Turret_RailgunMedium / MA_Gun_RailgunMedium | auto 3x3 (+40 ouro) | 500/200/12/6 | 300 W + 120 Wd/tiro | 40000 | MA_Research_RailgunMedium | 74,9 · 14,9 · 1 (dano 110, AP 1,5, 4 alvos ×0,75) | 2,0 / carga 8 s | NÃO confirmado |
+| MA_Turret_RailgunLight / MA_Gun_RailgunLight | auto 2x2 (+20 ouro) | 350/120/8/3 | 200 W + 60 Wd/tiro | 30000 | MA_Research_RailgunLight | 64,9 · 14,9 · 1 (dano 70, AP 1,2, 2 alvos ×0,75) | 2,0 / carga 4 s | sprite e tiro (CE) confirmados 29/dez; resto no STATUS |
+| MA_Turret_RailgunMedium / MA_Gun_RailgunMedium | auto 3x3 (+40 ouro) | 500/200/12/6 | 300 W + 120 Wd/tiro | 40000 | MA_Research_RailgunMedium | 74,9 · 14,9 · 1 (dano 110, AP 1,5, 4 alvos ×0,75) | 2,0 / carga 8 s | sprite e tiro (CE) confirmados 29/dez; resto no STATUS |
 | MA_Turret_Microwave / MA_Gun_Microwave | auto 2x2 | 350/120/8/3 (+20 ouro) | 800 W + 25 Wd/pulso | 30000 | MA_Research_Microwave | 31,9, cone 50°, EMP 40→20 na borda | 2,0 / 35 | NÃO confirmado |
 
 Notas vanilla:
@@ -49,8 +49,8 @@ Notas vanilla:
 | Bofors duplo | AmmoSet_40x311mmR → Bullet_40x311mmR_HE | 86 | 1,6 | 4 × 15 | 16 / 6 | `Building_CIWS_CE`; CIWS projéteis 100, drop pods 125 |
 | Bofors quádruplo | AmmoSet_40x311mmR → Bullet_40x311mmR_HE | 86 | 1,8 | 8 × 8 | 32 / 8 | idem |
 | Bateria | MA_AmmoSet_APKWS_Indirect → MA_Bullet_APKWS_Indirect_HE (gravityFactor 5; item Ammo_70mmAPKWS_HEAT) | 700 (32) | 3,0 | 6 × 10 | 24 / 8 | Verb_ShootMortarCE; cargas 30/50/70/90; sem NonSnap |
-| Railgun leve | MA_AmmoSet_RailLight → MA_Bullet_RailSabot_Light (170 / 180 mm RHA) | 90 (16) | 1,0 | 1 | 20 / 9 | energia e desgaste iguais aos do vanilla (`CompRailCapacitor`) |
-| Railgun média | MA_AmmoSet_RailMedium → MA_Bullet_RailSabot_Medium (240 / 260 mm RHA) | 110 (16) | 1,0 | 1 | 10 / 10 | até 4 alvos; perde blindagem + 15 mm × tamanho por alvo |
+| Railgun leve | MA_AmmoSet_RailLight → MA_Bullet_RailSabot_Light (110 / 180 mm RHA) | 90 (16) | 1,0 | 1 | 20 / 9 | até 2 alvos; energia e desgaste iguais aos do vanilla (`CompRailCapacitor`) |
+| Railgun média | MA_AmmoSet_RailMedium → MA_Bullet_RailSabot_Medium (170 / 260 mm RHA) | 110 (16) | 1,0 | 1 | 10 / 10 | até 4 alvos; perda por alvo = blindagem + 15 mm × tamanho; dano 50% (perda 15) a 100% (perda 75 ou se parar no alvo), nas duas |
 | Micro-ondas | – (sem munição) | 45, cone 45° | – | 1 | – | EMP 20→10, ciclo 20 s, 15 Wd por pulso; classe vanilla mesmo no CE |
 
 Munição iônica de 30 mm (`MA_Ammo_30x173mm_Ion`: 64 de dano, 52 mm RHA, EMP 35) no conjunto `MA_AmmoSet_30x173mm_NATO`, usado pelo Mk44 e pelo Goalkeeper. As duas railguns usam a mesma `MA_Ammo_RailSabot`.

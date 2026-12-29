@@ -24,7 +24,7 @@ Mod de RimWorld 1.6 e 1.7 que adiciona **torretas baseadas em armas montadas mod
 | Avenger (Stinger) | automática | vanilla: mísseis leves contra o chão; CE: só abate drop pods |
 | Goalkeeper 30 mm | automática | CIWS pesado de 7 canos; no CE intercepta projéteis |
 | Sistema laser | automática (2000 W) | sem munição; no CE intercepta projéteis |
-| Railgun leve (ATLA 40 mm) | automática (200 W + 60 Wd por tiro) | dardo de alcance e perfuração extremos; exige baterias |
+| Railgun leve (ATLA 40 mm) | automática (200 W + 60 Wd por tiro) | dardo de alcance e perfuração extremos; atravessa até 2 alvos em linha, inclusive aliados |
 | Railgun média (GA 10 MJ) | automática (300 W + 120 Wd por tiro) | atravessa até 4 alvos em linha, inclusive aliados |
 | Emissor de micro-ondas Leonidas | automática (800 W + bateria por pulso) | pulso EMP em cone: atordoa mecanoides e torretas, derruba escudos, poupa pessoas |
 | Bofors 40 mm duplo / quádruplo | tripulada, 360° | antiaéreo naval L/60; no CE intercepta projéteis e drop pods |
