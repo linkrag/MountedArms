@@ -73,3 +73,7 @@
 - 29/dez/2026 (Strategic): projétil `flyOverhead` com `gravityFactor` 8 voa como obus. Trajetória reta pede um `trajectoryWorker` próprio, e a posição tem de ser limitada ao alvo: a 6,7 células por tick, o último tick arredondado passaria dele.
 - 29/dez/2026 (Strategic, achado por revisão): mudou a velocidade real do voo, mude também a antecipação do CE (`ShiftVecReport.shotSpeed`), senão o tiro cai células à frente do alvo andando. Tiro ao mundo não pode ser limitado ao `Destination`: precisa sair do mapa.
 - 29/dez/2026 (Strategic, railgun pesada, CE): aviso "has null verb, overriding AP" no log. O CE lê a penetração contundente em `dinfo.Weapon.projectile`: ao criar um `DamageInfo` de projétil, passe a **def do projétil** (não a da arma) e dê a ela `armorPenetrationBlunt`; `damageAmountBase` precisa ser o dano de referência.
+- 29/dez/2026 (railguns no CE, achados por revisão antes do teste): a 500 células/s cada tick anda 8,3 células.
+  - `ProjectileCE.Tick` destrói o projétil que sairia do mapa **antes** de checar colisão: quem está nas últimas células escapa. O `RailDirectTrajectoryWorker` para na borda primeiro.
+  - Projétil que atravessa com `ticksToImpact` < 0 pula a checagem do trecho: force ao menos 1 ao limpar `landed`.
+  - O CE ignora colisão nos primeiros 20% do caminho (`minCollisionDistance`) e mira por cima da cobertura (`GetTargetHeight`): os dois atrapalham um tiro que atravessa (corrigidos na pesada; na leve e na média os 20% ficam, protegem quem está ao lado da torreta automática).

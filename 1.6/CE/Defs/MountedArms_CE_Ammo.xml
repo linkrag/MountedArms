@@ -289,6 +289,7 @@
 			<armorPenetrationSharp>180</armorPenetrationSharp>
 			<armorPenetrationBlunt>9500</armorPenetrationBlunt>
 			<speed>500</speed>
+			<trajectoryWorker>MountedArms.CE.RailDirectTrajectoryWorker</trajectoryWorker>
 			<dropsCasings>false</dropsCasings>
 		</projectile>
 		<modExtensions>
@@ -316,6 +317,7 @@
 			<armorPenetrationSharp>260</armorPenetrationSharp>
 			<armorPenetrationBlunt>14000</armorPenetrationBlunt>
 			<speed>500</speed>
+			<trajectoryWorker>MountedArms.CE.RailDirectTrajectoryWorker</trajectoryWorker>
 			<dropsCasings>false</dropsCasings>
 		</projectile>
 		<modExtensions>

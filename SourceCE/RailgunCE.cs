@@ -7,6 +7,40 @@ using Verse;
 namespace MountedArms.CE
 {
     /// <summary>
+    /// Flat flight of the very fast rounds. CE's own worker lets the rounded-up last tick land cells past the target, and
+    /// a step that would leave the map is never checked for hits: whoever stood in the last cells was flown past.
+    /// </summary>
+    public class RailDirectTrajectoryWorker : LerpedTrajectoryWorker
+    {
+        private const float Edge = 0.05f;
+
+        public override Vector3 MoveForward(ProjectileCE p)
+        {
+            float ticks = Mathf.Min(p.FlightTicks, p.startingTicksToImpact);
+            float seconds = ticks / 60f;
+            Vector2 flat = Vector2.Lerp(p.origin, p.Destination, ticks / Mathf.Max(0.01f, p.startingTicksToImpact));
+            float height = p.shotHeight + p.shotSpeed * Mathf.Sin(p.shotAngle) * seconds - p.GravityPerWidth * seconds * seconds / 2f;
+            Vector3 next = new Vector3(flat.x, Mathf.Max(0f, height), flat.y);
+            Map map = p.Map;
+            if (map == null || next.InBounds(map))
+            {
+                return next;
+            }
+            // stop at the border first, so that this stretch is checked too; the next tick leaves the map
+            Vector3 from = p.ExactPosition;
+            float part = Mathf.Min(Part(from.x, next.x, map.Size.x), Part(from.z, next.z, map.Size.z));
+            Vector3 border = Vector3.Lerp(from, next, part);
+            return (border - from).sqrMagnitude > 0.04f && border.InBounds(map) ? border : next;
+        }
+
+        private static float Part(float from, float to, float size)
+        {
+            float limit = to < Edge ? Edge : to > size - Edge ? size - Edge : to;
+            return Mathf.Abs(to - from) < 0.001f ? 1f : Mathf.Clamp01((limit - from) / (to - from));
+        }
+    }
+
+    /// <summary>
     /// CE railgun dart. With RailPierceExtension it keeps flying through pawns: each one costs penetration (its sharp
     /// armor + 15 mm per body size) and damage falls in the same proportion. It stops on anything that is not a pawn,
     /// when the armor deflects it, below the minimum penetration or after maxTargets.
@@ -119,6 +153,7 @@ namespace MountedArms.CE
             pierced.Add(pawn);
             lost += loss;
             landed = false;
+            ticksToImpact = Mathf.Max(1, ticksToImpact);   // below 0 CE skips the rest of this stretch
         }
 
         public override void ExposeData()
