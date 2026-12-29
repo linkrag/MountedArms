@@ -1351,7 +1351,7 @@
   <ThingDef ParentName="MA_AutoTurretBase">
     <defName>MA_Turret_RailgunLight</defName>
     <label>40mm railgun turret</label>
-    <description>A powered electromagnetic gun based on the Japanese ATLA 40 mm prototype. It throws a small kinetic dart that crosses very long distances almost instantly and goes through the heaviest armor, but hits a single target per shot and kills slower than an autocannon. Each shot drains 60 Wd from the batteries of its power net, never below 10% of their charge: without batteries it cannot fire. The rails wear out after 200 shots and the turret breaks down until repaired. Cannot fire at close targets. May explode when damaged.</description>
+    <description>A powered electromagnetic gun based on the Japanese ATLA 40 mm prototype. It throws a small kinetic dart that crosses very long distances almost instantly and goes through the heaviest armor, but hits a single target per shot and kills slower than an autocannon. It must touch a power conduit or battery: it does not connect by wire. Each shot drains 60 Wd from the batteries of its power net, never below 10% of their charge: without batteries it cannot fire. The rails wear out after 200 shots and the turret breaks down until repaired. Cannot fire at close targets. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/RailgunLight_Base</texPath>
     </graphicData>
@@ -1374,6 +1374,7 @@
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
         <basePowerConsumption>200</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>      <!-- needs a conduit touching it, no wire from 6 cells away -->
       </li>
       <li Class="CompProperties_Explosive">
         <wickTicks>240</wickTicks>
@@ -1382,7 +1383,7 @@
         <chanceNeverExplodeFromDamage>0.5</chanceNeverExplodeFromDamage>
       </li>
       <li Class="MountedArms.CompProperties_TurretSlew">
-        <degreesPerSecond>35</degreesPerSecond>
+        <degreesPerSecond>45</degreesPerSecond>
         <aimTolerance>2</aimTolerance>
         <arcDegrees>0</arcDegrees>
       </li>
@@ -1411,11 +1412,11 @@
       <turretGunDef>MA_Gun_RailgunLight</turretGunDef>
       <turretBurstWarmupTime>2.0</turretBurstWarmupTime>
       <turretBurstCooldownTime>1.0</turretBurstCooldownTime>      <!-- the capacitor sets the real pace -->
-      <turretTopDrawSize>2.68</turretTopDrawSize>
+      <turretTopDrawSize>2.79</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>1.3</distance>
+        <distance>1.35</distance>
         <flashScale>14</flashScale>
       </li>
     </modExtensions>
@@ -1427,7 +1428,7 @@
   <ThingDef ParentName="MA_AutoTurretBase">
     <defName>MA_Turret_RailgunMedium</defName>
     <label>medium railgun turret</label>
-    <description>A large powered electromagnetic gun based on the General Atomics 10 MJ prototype. Its dart goes through up to four targets in a line, losing force at each one. It does not stop at your people: anyone standing behind the target can be hit. Each shot drains 120 Wd from the batteries of its power net, never below 10% of their charge: without batteries it cannot fire. The rails wear out after 120 shots and the turret breaks down until repaired. Slow to turn and cannot fire at close targets. May explode when damaged.</description>
+    <description>A large powered electromagnetic gun based on the General Atomics 10 MJ prototype. Its dart goes through up to four targets in a line, losing force at each one. It does not stop at your people: anyone standing behind the target can be hit. It must touch a power conduit or battery: it does not connect by wire. Each shot drains 120 Wd from the batteries of its power net, never below 10% of their charge: without batteries it cannot fire. The rails wear out after 120 shots and the turret breaks down until repaired. Slow to turn and cannot fire at close targets. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/RailgunMedium_Base</texPath>
       <drawSize>(3,3)</drawSize>
@@ -1452,6 +1453,7 @@
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
         <basePowerConsumption>300</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>      <!-- needs a conduit touching it, no wire from 6 cells away -->
       </li>
       <li Class="CompProperties_Explosive">
         <wickTicks>240</wickTicks>
@@ -1460,7 +1462,7 @@
         <chanceNeverExplodeFromDamage>0.5</chanceNeverExplodeFromDamage>
       </li>
       <li Class="MountedArms.CompProperties_TurretSlew">
-        <degreesPerSecond>20</degreesPerSecond>
+        <degreesPerSecond>30</degreesPerSecond>
         <aimTolerance>2</aimTolerance>
         <arcDegrees>0</arcDegrees>
       </li>
@@ -1489,11 +1491,11 @@
       <turretGunDef>MA_Gun_RailgunMedium</turretGunDef>
       <turretBurstWarmupTime>2.0</turretBurstWarmupTime>
       <turretBurstCooldownTime>1.0</turretBurstCooldownTime>      <!-- the capacitor sets the real pace -->
-      <turretTopDrawSize>3.92</turretTopDrawSize>
+      <turretTopDrawSize>4.34</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>1.9</distance>
+        <distance>2.1</distance>
         <flashScale>14</flashScale>
       </li>
     </modExtensions>

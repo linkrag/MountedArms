@@ -4,7 +4,7 @@ Troque `XXX` (nome), os números e os textos. Siga RULES.md.
 
 ## Checklist
 1. Escolher arma real + análogos: vanilla (alcance/cadência) e CE (Gun_* do CE em `Defs/ThingDefs_Misc/Weapons_Turrets.xml` e `Patches/Core/ThingDefs_Misc/Weapons_Guns.xml`).
-2. Texturas: `XXX_Base`, `XXX_Top` (aponta para leste), `XXX_Icon` (gen_tex.py).
+2. Texturas: `XXX_Base`, `XXX_Top` (aponta para leste), `XXX_Icon` (gen_tex.py). Desenho próprio, a partir de fotos da arma real; não copie a base nem o topo de outra (`Docs/RULES.md` §3).
 3. Weapons.xml: projétil `MA_Bullet_XXX` + gun `MA_Gun_XXX` (sem dígito no fim do defName).
 4. Buildings.xml: turret `MA_Turret_XXX` (filho de `MA_AutoTurretBase` ou `MA_MannedTurretBase`; a aba "Militar" do Architect vem de `MA_TurretBase`; se herdar de base vanilla, declare `<designationCategory>MA_Military</designationCategory>`).
 5. Research.xml: `MA_Research_XXX`.

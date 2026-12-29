@@ -2,6 +2,11 @@
 
 Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR = new feature, PATCH = fixes/tweaks. Before each Workshop upload, bump `<modVersion>` in `About/About.xml`, this file and the Changelog section of `Docs/WORKSHOP_DESCRIPTION.txt` together (player-facing text, English).
 
+## 1.1.1 (2026-12-29)
+- Light and medium railguns: fixed aiming without firing under Combat Extended. They now shoot from a higher mount, over sandbags and other turrets, and tell you when something blocks the shot.
+- Railguns must now touch a power conduit or battery; they no longer connect by wire from a distance.
+- Railguns turn faster and have new sprites, each modeled on its real prototype.
+
 ## 1.1.0 (2026-12-28)
 - Two railgun turrets based on real prototypes: a light one, and a medium one whose dart goes through several targets in a line. Every shot draws energy from the batteries of the power net and wears the rails.
 - Leonidas microwave emitter: an electromagnetic pulse over a wide cone that stuns hostile mechanoids and turrets and collapses shields, without harming people.

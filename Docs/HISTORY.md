@@ -67,3 +67,8 @@
 - 28/dez/2026 (Strategic, railgun pesada, achados por revisão antes do teste):
   - no `Impact`, `ExactPosition` fica na face do prédio e, voando para oeste ou sul, cai na célula vizinha: aplique o dano no `hitThing`.
   - campo de XML que só existe no CE da 1.7 (`cannotLaunchThroughRoof`) dá erro vermelho na 1.6: vai em `1.6/Only17/Patches`.
+- 29/dez/2026 (railguns leve e média, CE): miravam e não atiravam, mesmo com `AimedShot`. O save do usuário mostrou capacitor cheio, alvo forçado e rajadas iniciadas sem tiro; o único tiro acertou a Leonidas aliada na frente.
+  - No CE o tiro sai da altura do prédio (`fillPercent`). Com 0,5, saco de areia (0,55) ou outra torreta corta a linha; `TryCastShot` falha calado e a torreta segue mirando → 0,85.
+  - "Mira e não atira" tem mais de uma causa: veja primeiro `lastShotTick` x `lastAttackTargetTick` no save (alvo tentado sem tiro = linha de tiro).
+- 29/dez/2026 (Strategic): projétil `flyOverhead` com `gravityFactor` 8 voa como obus. Trajetória reta pede um `trajectoryWorker` próprio, e a posição tem de ser limitada ao alvo: a 6,7 células por tick, o último tick arredondado passaria dele.
+- 29/dez/2026 (Strategic, achado por revisão): mudou a velocidade real do voo, mude também a antecipação do CE (`ShiftVecReport.shotSpeed`), senão o tiro cai células à frente do alvo andando. Tiro ao mundo não pode ser limitado ao `Destination`: precisa sair do mapa.

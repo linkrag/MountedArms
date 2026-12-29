@@ -23,6 +23,7 @@ packageId: `linkrag.mountedarms` · RimWorld 1.6 e 1.7 · Depende de Harmony · 
 - Explosão ao tomar dano: `CompProperties_Explosive` (mantido também no CE).
 
 ## 3. Texturas
+- **Sem molde comum** (usuário, 29/dez/2026): cada arma é desenhada a partir de fotos da arma real, com silhueta, cor e base próprias. Duas armas não podem parecer a mesma.
 - Topo (`_Top`) aponta para **LESTE**; pivô = centro do canvas; cano ~0,6 célula à frente do pivô.
 - `turretTopDrawSize` ajustado por arma. Gerador: `gen_tex.py`.
 - Origem do projétil/flash: vanilla = Harmony (`MuzzleExtension` distance/flashScale, verbo com `muzzleFlashScale` 0); CE = `CombatExtended.MultiBarrelExtension` offset (0, 0.6) na gun.

@@ -35,6 +35,7 @@ Detalhes e números: `Docs/TURRETS.md`.
 - Superaquecimento do cano, velocidade de giro (slew) e dispersão por calor/rajada (vanilla); no CE usa os sistemas do próprio CE.
 - Projétil e clarão saem do cano (patch Harmony).
 - Vanilla: o cano consome aço. CE: munição do CE (7,62x51, .50 BMG, 40x53, 30x173, BGM-71, 80 mm S-8, 20x102, 81 mm...).
+- As railguns só ligam com um cabo de energia (ou bateria) encostado nelas.
 - Railguns e micro-ondas gastam bateria por disparo, nunca abaixo de 10% da carga; os trilhos da railgun se desgastam.
 - CE: munição iônica de 30 mm para o Mk44 e o Goalkeeper.
 - Explosão ao tomar dano (`CompProperties_Explosive`).

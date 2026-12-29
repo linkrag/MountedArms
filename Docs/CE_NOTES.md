@@ -58,3 +58,6 @@ Nossos conjuntos: `MA_AmmoSet_30x173mm_NATO` (as quatro do CE + `MA_Ammo_30x173m
 
 ## Como o dano/alcance é "balanceado" no CE
 O CE não usa um número fixo: dano vem da munição; limites práticos são cadência, tamanho do carregador, tempo de recarga, `ShotSpread`/`SwayFactor`/`SightsEfficiency` e `Bulk`. Para calibrar uma arma nova, copie o patch do análogo CE mais próximo.
+
+## Altura do tiro
+- O tiro sai da altura do prédio (`CollisionVertical` = `fillPercent`). Saco de areia tem 0,55 e as torretas do CE 0,85. Torreta a 0,5 atrás de cobertura mira e não atira, sem aviso.

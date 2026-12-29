@@ -57,3 +57,8 @@
 - Micro-ondas (Leonidas): cone de EMP que poupa pessoas e nunca as escolhe como alvo. No vanilla o ciclo (37 s) fica logo acima dos 36,7 s de adaptação do mecanoide à EMP. No CE é mais curto e mais fraco, porque lá a EMP também causa dano elétrico.
 - O micro-ondas continua `Building_TurretGun` com o CE: a classe do CE lê o projétil da arma e daria exceção numa arma sem projétil.
 - 30 mm iônica num `AmmoSet` próprio (`MA_AmmoSet_30x173mm_NATO`), sem alterar o do CE: outros mods usam o dele.
+
+## Railguns refeitas (29/dez/2026, pedidos do usuário)
+- **Fim do molde único de sprite**: arma nova é desenhada a partir de fotos do protótipo real, com silhueta, cor e base próprias. `gen_tex.py` segue como ferramenta; o que não se reaproveita é o desenho. Leve = torre facetada do JS Asuka com isolador azul; média = tubo bege da GA com disco na boca, em reboque.
+- **Cabo encostado na arma**: `transmitsPower` faz da torreta um transmissor, que só entra na rede por contato (cabo ou bateria), nunca por fio a 6 células.
+- Altura de tiro 0,85 no CE (a das torretas do próprio CE), só nas railguns; giro 45 e 30°/s.

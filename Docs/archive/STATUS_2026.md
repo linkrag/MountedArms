@@ -70,3 +70,8 @@ Ambiente: RimWorld 1.6 ou 1.7 (o jogo local está no 1.7.4985 desde 25/out/2026)
 ---
 
 # Entradas arquivadas depois de 28/dez/2026
+
+## Confirmado em 29/dez/2026 (1.1.0, 1.7 com CE 17.8; relato e prints do usuário, log sem erro nosso)
+- Micro-ondas Leonidas: funciona, atordoa no cone, dois cones desenhados e "pode disparar em 17,9 s" na inspeção (print).
+- "Resto dos testes feitos também": 30 mm iônica e DLL compilada contra o CE 17.8. Itens anteriores à 1.1.0 continuam no STATUS (o relato não os cita).
+- Reprovado e refeito na 1.1.1: railguns (miravam sem atirar, sprites iguais entre si, ligação por fio).

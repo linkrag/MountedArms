@@ -58,7 +58,8 @@ def shadow(img, offset=(5, 6), blur=7, alpha=120):
     return sh
 
 def finish(img, path):
-    img = img.resize((N, N), Image.LANCZOS)
+    n = 2 * N if "Railgun" in path else N          # long guns drawn large: twice the pixels
+    img = img.resize((n, n), Image.LANCZOS)
     img.save(path)
 
 def rivets(d, pts, r=2.6):
@@ -610,34 +611,121 @@ def top_microwave():
     rect(d, 40, 22, 216, 28, CYAN, r=2, hl=False)
     return img
 
-def base_railgun(medium=False):
+def shade(c, k):
+    return tuple(max(0, min(255, int(v * k))) for v in c[:3]) + (255,)
+
+def tube(d, cx, y0, y1, r0, r1, color, outline=BLACK, n=26):
+    """Lit cylinder lying on the ground, seen from above: radius r0 at y0 and r1 at y1."""
+    for i in range(n):
+        a, b = -1 + 2 * i / n, -1 + 2 * (i + 1) / n
+        m = (a + b) / 2 + 0.35                                                    # highlight left of the axis
+        k = 0.45 + 0.65 * math.sqrt(max(0.0, 1 - (m / 1.4) ** 2)) ** 1.5
+        d.polygon([tuple(sc(p)) for p in ((cx + a * r0, y0), (cx + b * r0 + .3, y0), (cx + b * r1 + .3, y1), (cx + a * r1, y1))], fill=shade(color, k))
+    pts = [(cx - r0, y0), (cx + r0, y0), (cx + r1, y1), (cx - r1, y1)]
+    d.line([tuple(sc(p)) for p in pts + [pts[0]]], fill=outline, width=LW, joint="curve")
+
+def cables(d, pts0, pts1, bend, width=3.2):
+    """Bundle of black power cables from pts0 to pts1, bowed sideways."""
+    for i, (p, q) in enumerate(zip(pts0, pts1)):
+        path = []
+        for k in range(21):
+            t = k / 20
+            path.append(tuple(sc((p[0] + (q[0] - p[0]) * t + bend * math.sin(math.pi * t), p[1] + (q[1] - p[1]) * t))))
+        d.line(path, fill=BLACK, width=int((width + 1.4) * S), joint="curve")
+        d.line(path, fill=(44, 46, 50, 255) if i % 2 else (62, 65, 70, 255), width=int((width - .6) * S), joint="curve")
+
+# Railguns: each one drawn from photos of its own prototype, with nothing shared on purpose.
+ATLA_G = (142, 148, 156, 255); ATLA_B = (36, 92, 214, 255)
+GA_TAN = (196, 180, 134, 255); GA_TAN_D = (150, 134, 94, 255)
+
+def base_railgun_light():
+    """ATLA 40 mm on the deck of JS Asuka: ship deck, bolted ring, white power cabinet with its cables."""
     img = canvas(); d = ImageDraw.Draw(img)
-    rect(d, 20, 20, 236, 236, STEEL_D, r=10, hl=False)
-    rect(d, 28, 28, 228, 228, NAVY_G, r=8, hl=False)
-    rivets(d, [(38, 38), (218, 38), (38, 218), (218, 218)])
-    for (x, y) in (((36, 60), (36, 132), (184, 60), (184, 132)) if medium else ((36, 96), (184, 96))):
-        rect(d, x, y, x + 36, y + 60, STEEL_D, r=4)                               # capacitor banks
-        for k in range(3):
-            rect(d, x + 6, y + 8 + k * 17, x + 30, y + 18 + k * 17, COPPER, r=2, hl=False)
-    for x in (92, 164):                                                           # cable trunks to the mount
-        line(d, (x, 210), (128, 150), 9, BLACK); line(d, (x, 210), (128, 150), 5, COPPER)
-    circ(d, 128, 128, 52, STEEL_D); circ(d, 128, 128, 42, GUN)
+    rect(d, 24, 24, 232, 232, (84, 90, 96, 255), r=4, hl=False)
+    for k in range(24, 232, 13):                                                  # non-skid deck
+        line(d, (k, 27), (k, 229), .8, (76, 81, 87, 255)); line(d, (27, k), (229, k), .8, (76, 81, 87, 255))
+    d.rounded_rectangle(sc((24, 24, 232, 232)), radius=4 * S, outline=BLACK, width=LW)
+    circ(d, 128, 122, 78, (66, 71, 77, 255)); circ(d, 128, 122, 66, (48, 52, 57, 255))
+    rivets(d, [(128 + 72 * math.cos(math.radians(a)), 122 + 72 * math.sin(math.radians(a))) for a in range(0, 360, 20)], 2.2)
+    cables(d, [(92 + i * 7, 206) for i in range(6)], [(104 + i * 5, 160) for i in range(6)], 6)
+    rect(d, 40, 200, 216, 228, (206, 209, 210, 255), r=2, hl=False)
+    for x in (84, 128, 172):
+        line(d, (x, 201), (x, 227), 1.4, (120, 124, 128, 255))
+    rect(d, 48, 207, 62, 214, ATLA_B, r=1, hl=False)
     return shadow(img)
 
-def top_railgun(medium=False):
+def top_railgun_light():
+    """Faceted naval turret with a deep front notch and a boxy barrel shroud ending in the blue insulator."""
     img = canvas(); d = ImageDraw.Draw(img)
-    w = 17 if medium else 13
-    rect(d, 128 - w, 12, 128 + w, 150, GUN, r=2)                                  # square barrel
-    rect(d, 128 - 3.5, 12, 128 + 3.5, 150, (20, 30, 38, 255), r=1, hl=False)      # bore between the rails
-    line(d, (128 - 6, 16), (128 - 6, 146), 2, COPPER); line(d, (128 + 6, 16), (128 + 6, 146), 2, COPPER)
-    for y in range(26, 140, 18 if medium else 24):                                # containment clamps
-        rect(d, 128 - w - 5, y, 128 + w + 5, y + 7, STEEL_L, r=1.5, hl=False)
-    body = [(92, 140), (164, 140), (180, 168), (180, 214), (164, 236), (92, 236), (76, 214), (76, 168)]
-    if not medium:
-        body = [(100, 140), (156, 140), (170, 164), (170, 206), (156, 222), (100, 222), (86, 206), (86, 164)]
-    poly(d, body, NAVY_G)                                                         # slab-sided gunhouse
-    rect(d, 112, 158, 144, 204, STEEL_D, r=4)
-    rect(d, 118, 164, 138, 170, CYAN, r=1.5, hl=False)
+    g = ATLA_G
+    # barrel shroud: flat top, chamfered sides
+    poly(d, [(106, 16), (116, 16), (116, 150), (106, 150)], shade(g, 1.12))
+    poly(d, [(140, 16), (150, 16), (150, 150), (140, 150)], shade(g, .62))
+    poly(d, [(116, 16), (140, 16), (140, 150), (116, 150)], shade(g, .95))
+    for y in (44, 74, 104):
+        line(d, (107, y), (149, y), 1.3, shade(g, .5))
+    rivets(d, [(x, y) for y in (30, 59, 89) for x in (120, 136)], 1.5)
+    for (y0, y1) in ((33, 56), (63, 86)):                                        # blue insulator strips
+        rect(d, 125, y0, 131, y1, ATLA_B, r=1, hl=False)
+    rect(d, 104, 12, 152, 22, (40, 43, 48, 255), r=2, hl=False)                   # clamp plate at the muzzle
+    rect(d, 117, 5, 139, 13, ATLA_B, r=2.5, hl=False)
+    rect(d, 124, 5, 132, 9, (16, 20, 30, 255), r=1, hl=False)
+    # gunhouse: two long cheeks reaching forward on both sides of the barrel
+    poly(d, [(58, 122), (74, 88), (102, 88), (102, 132), (154, 132), (154, 88), (182, 88), (198, 122), (198, 214), (180, 236), (76, 236), (58, 214)], g)
+    poly(d, [(58, 122), (74, 88), (82, 124), (82, 212), (76, 236), (58, 214)], shade(g, 1.2))        # lit left wall
+    poly(d, [(198, 122), (182, 88), (174, 124), (174, 212), (180, 236), (198, 214)], shade(g, .6))   # shaded right wall
+    poly(d, [(82, 212), (174, 212), (180, 236), (76, 236)], shade(g, .74))
+    poly(d, [(74, 88), (102, 88), (102, 124), (82, 124)], shade(g, 1.06)); poly(d, [(154, 88), (182, 88), (174, 124), (154, 124)], shade(g, .84))
+    line(d, (128, 134), (128, 211), 1.3, shade(g, .55)); line(d, (83, 172), (173, 172), 1.3, shade(g, .55))
+    rect(d, 94, 142, 118, 162, shade(g, .8), r=1.5, hl=False)                     # hatches
+    rect(d, 138, 182, 164, 202, shade(g, .8), r=1.5, hl=False)
+    rivets(d, [(x, y) for x in (88, 168) for y in (134, 152, 190, 206)], 1.6)
+    return img
+
+def base_railgun_medium():
+    """General Atomics 10 MJ on its trailer: tan flatbed, wheels, outriggers and the pulsed power container."""
+    img = canvas(); d = ImageDraw.Draw(img)
+    for x in (22, 212):                                                           # tires stick out of the bed
+        for y in (138, 172):
+            rect(d, x, y, x + 22, y + 30, (38, 39, 41, 255), r=5, hl=False)
+            for k in range(4):
+                line(d, (x + 3, y + 6 + k * 6), (x + 19, y + 6 + k * 6), 1.2, (70, 72, 74, 255))
+    for (x, y) in ((16, 34), (206, 34), (16, 214), (206, 214)):                   # outriggers
+        rect(d, x, y + 6, x + 34, y + 16, GA_TAN_D, r=2, hl=False)
+        rect(d, x if x < 128 else x + 14, y, (x if x < 128 else x + 14) + 20, y + 22, STEEL_D, r=3, hl=False)
+    rect(d, 40, 14, 216, 242, GA_TAN, r=4, hl=False)
+    for y in range(30, 236, 14):                                                  # deck planks
+        line(d, (42, y), (214, y), 1, shade(GA_TAN, .82))
+    rect(d, 52, 194, 204, 238, shade(GA_TAN, .92), r=2, hl=False)                 # container roof
+    for x in range(60, 202, 9):
+        line(d, (x, 197), (x, 235), 2.4, shade(GA_TAN, .74))
+    cables(d, [(76 + i * 6, 196) for i in range(7)], [(100 + i * 4, 140) for i in range(7)], -14)
+    cables(d, [(144 + i * 6, 196) for i in range(7)], [(132 + i * 4, 140) for i in range(7)], 14)
+    circ(d, 128, 122, 40, GA_TAN_D); circ(d, 128, 122, 31, shade(GA_TAN, .55))
+    for (x, y) in ((58, 24), (198, 24)):
+        circ(d, x, y, 4, RED)
+    return shadow(img)
+
+def top_railgun_medium():
+    """Long smooth tan tube with a wide disc at the muzzle, the bolted breech flange and cables on both sides."""
+    img = canvas(); d = ImageDraw.Draw(img)
+    rect(d, 92, 150, 164, 236, GA_TAN_D, r=4, hl=False)                           # elevating cradle
+    rect(d, 88, 156, 102, 226, GA_TAN, r=2); rect(d, 154, 156, 168, 226, shade(GA_TAN, .8), r=2, hl=False)
+    tube(d, 128, 20, 168, 13, 17, GA_TAN)                                         # barrel, thicker to the rear
+    line(d, (139, 36), (143, 160), 1.6, shade(GA_TAN, .45))                       # cable duct along the tube
+    for y in (60, 100):
+        circ(d, 122, y, 1.8, shade(GA_TAN, .6), w=S)
+    rect(d, 108, 144, 148, 156, shade(GA_TAN, .9), r=2)                           # trunnion collar
+    tube(d, 128, 12, 30, 24, 24, shade(GA_TAN, 1.05))                             # muzzle disc
+    line(d, (105, 24), (151, 24), 1.4, shade(GA_TAN, .5))
+    rect(d, 119, 9, 137, 16, (28, 28, 30, 255), r=1, hl=False)                    # bore slot
+    cables(d, [(100 - i * 5, 192) for i in range(6)], [(102 - i * 3, 236) for i in range(6)], -9)
+    cables(d, [(156 + i * 5, 192) for i in range(6)], [(154 + i * 3, 236) for i in range(6)], 9)
+    tube(d, 128, 178, 196, 34, 34, shade(GA_TAN, .95))                            # breech flange, bolted
+    for x in range(100, 160, 8):
+        circ(d, x, 187, 2.1, STEEL_L, w=int(1.1 * S))
+    tube(d, 128, 196, 222, 20, 18, STEEL)
+    rect(d, 120, 218, 136, 232, STEEL_D, r=2, hl=False)                           # breech ram
     return img
 
 def icon(base, top, scale_top=1.0):
@@ -662,6 +750,15 @@ def reposition(t, F_FRONT=F_FRONT, R_REAR=R_REAR):
     out = canvas(); out.paste(sc_img, (ox, oy), sc_img)
     return out, ds
 
+def icon_fit(base, top_east, base_cells, top_cells):
+    """Icon with the whole gun inside the frame (a long barrel is not cut at the base's edge)."""
+    big = Image.new("RGBA", (2 * W, 2 * W), (0, 0, 0, 0))
+    n = int(W * top_cells / base_cells)
+    t = top_east.resize((n, n), Image.LANCZOS)
+    big.alpha_composite(base, (W // 2, W // 2)); big.alpha_composite(t, (W - n // 2, W - n // 2))
+    x0, y0, x1, y1 = big.getbbox(); m = max(x1 - x0, y1 - y0); cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
+    return big.crop((cx - m // 2, cy - m // 2, cx - m // 2 + m, cy - m // 2 + m)).resize((W, W), Image.LANCZOS)
+
 def icon2(base, top_east, ds, base_cells=2.0):
     k = ds / base_cells                # base texture covers base_cells cells
     n = int(W * k)
@@ -676,9 +773,9 @@ items = {"M240": (base_m240, top_m240), "M2": (base_m2, top_m2), "Mk19": (base_m
          "ZU23": (base_zu23, top_zu23), "Avenger": (base_avenger, top_avenger),
          "Goalkeeper": (base_goalkeeper, top_goalkeeper), "LaserCIWS": (base_laser, top_laser),
          "Gatling": (base_gatling, top_gatling), "Microwave": (base_microwave, top_microwave),
-         "RailgunLight": (base_railgun, top_railgun),
-         "RailgunMedium": (lambda: base_railgun(True), lambda: top_railgun(True))}
-MUZZLE = {"RailgunLight": (1.3, 0.5), "RailgunMedium": (1.9, 0.7)}   # long barrels: cells to the muzzle and to the rear
+         "RailgunLight": (base_railgun_light, top_railgun_light),
+         "RailgunMedium": (base_railgun_medium, top_railgun_medium)}
+MUZZLE = {"RailgunLight": (1.35, 0.8), "RailgunMedium": (2.1, 1.0)}   # long barrels: cells to the muzzle and to the rear
 BASE_CELLS = {"BoforsQuad": 3.0, "RailgunMedium": 3.0}       # buildings whose base texture is drawn at 3x3
 only = sys.argv[2:]
 if only: items = {k: v for k, v in items.items() if k in only}
@@ -690,7 +787,7 @@ for name, (fb, ft) in items.items():
     sizes[name] = round(ds, 2)
     finish(b, os.path.join(OUT, f"{name}_Base.png"))
     finish(shadow(t, (2, 3), 4, 90), os.path.join(OUT, f"{name}_Top.png"))
-    finish(icon2(b, t, ds, BASE_CELLS.get(name, 2.0)), os.path.join(OUT, f"{name}_Icon.png"))
+    finish((icon_fit(b, t, BASE_CELLS.get(name, 2.0), ds) if "Railgun" in name else icon2(b, t, ds, BASE_CELLS.get(name, 2.0))), os.path.join(OUT, f"{name}_Icon.png"))
 if not only or "Stinger" in only:
     finish(stinger_item(), os.path.join(OUT, "Stinger_Item.png"))   # CE ammo item
 import json; print(json.dumps(sizes))

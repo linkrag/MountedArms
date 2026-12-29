@@ -8,6 +8,7 @@
 	<MA_UnloadEmpty>Nada carregado.</MA_UnloadEmpty>
 	<MA_RailCharge>Capacitor: {0} ({1} Wd por tiro)</MA_RailCharge>
 	<MA_RailNoBattery>energia insuficiente nas baterias</MA_RailNoBattery>
+	<MA_RailNoLine>Sem linha de tiro: algo na frente bloqueia o disparo neste alvo</MA_RailNoLine>
 	<MA_RailWear>Desgaste dos trilhos: {0} / {1} tiros</MA_RailWear>
 	<MA_PulseEnergy>Energia por pulso: {0} Wd</MA_PulseEnergy>
 </LanguageData>

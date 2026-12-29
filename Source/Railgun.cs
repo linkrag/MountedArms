@@ -103,6 +103,10 @@ namespace MountedArms
         {
             base.PostSpawnSetup(respawningAfterLoad);
             power = parent.GetComp<CompPowerTrader>();
+            if (power != null && power.Props.transmitsPower && power.connectParent != null)
+            {
+                PowerConnectionMaker.DisconnectFromPowerNet(power);   // wire kept by a save from before 1.1.1
+            }
             breakdown = parent.GetComp<CompBreakdownable>();
             Type t = parent.GetType();
             cooldownField = AccessTools.Field(t, "burstCooldownTicksLeft");
@@ -175,7 +179,27 @@ namespace MountedArms
             {
                 s += " (" + "MA_RailNoBattery".Translate() + ")";
             }
-            return s + "\n" + "MA_RailWear".Translate(railShots, Props.railLife);
+            s += "\n" + "MA_RailWear".Translate(railShots, Props.railLife);
+            // a forced target behind cover is aimed at forever without a word from the game
+            Building_Turret turret = parent as Building_Turret;
+            if (turret != null && Charged && InReach(turret) && !turret.AttackVerb.CanHitTarget(turret.CurrentTarget))
+            {
+                s += "\n" + "MA_RailNoLine".Translate();
+            }
+            return s;
+        }
+
+        /// <summary>A living target within range: if the verb still refuses it, something is in the way.</summary>
+        private bool InReach(Building_Turret turret)
+        {
+            LocalTargetInfo target = turret.CurrentTarget;
+            Verb verb = turret.AttackVerb;
+            if (verb == null || !target.IsValid || (target.HasThing && (!target.Thing.Spawned || target.Thing.Map != parent.Map)))
+            {
+                return false;
+            }
+            float distance = target.Cell.DistanceTo(parent.Position);
+            return distance >= verb.verbProps.minRange && distance <= verb.verbProps.range;
         }
 
         public override void PostExposeData()
