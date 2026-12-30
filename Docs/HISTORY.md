@@ -84,3 +84,6 @@
 - **Causa:** `MuzzleExtension` só age no projétil vanilla. No CE a origem é o centro da torreta mais o `MultiBarrelExtension` da gun (0,6 na maioria), e o clarão fica na célula do prédio. Com os canos em tamanho real, a boca passou desse ponto.
 - **Correção:** só visual (`SourceCE/MuzzleCE.cs`): esconde o projétil e a chama (`CompProjectileFleck`) até a boca e leva o clarão e a fumaça para lá. A origem real não muda, para não pular cobertura próxima.
 - **Lição:** a primeira versão somou o cano duas vezes, por ignorar o `MultiBarrelExtension`; a revisão pegou. Distância que falta = `MuzzleExtension.distance` - avanço do `MultiBarrelExtension`. Cano novo: mude só o `distance`.
+- **2ª rodada (30/dez):** esconder o projétil até a boca fez o tiro surgir 2 a 3 células adiante, porque a bala voa isso por tick e o CE nem desenha o 1º quadro de torreta tripulada. Agora ele é desenhado na boca enquanto está dentro do cano. **Lição:** projétil rápido não se esconde, se reposiciona.
+- O clarão existia (nenhum mod o remove), mas o `ShotFlash` é um brilho difuso de 0,1 s; ganhou uma chama própria (`MA_Fleck_MuzzleFlame`). A APKWS não tinha `MuzzleExtension`, por isso saía do meio.
+- Os sacos na frente seguravam os tiros: altura 0,5 (`fillPercent`) contra 0,55 a 0,65 do saco. Agora 0,85 na `MA_TurretBase` com CE.

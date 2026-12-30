@@ -7,6 +7,7 @@ Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR
 - New sprites for ten turrets, redrawn from the real weapons at real proportions: Gatling, M240, M134, M2, Mk 19, Mk44, TOW, M252, B-8 and APKWS. Long barrels may reach past the base; the space a turret takes up is unchanged.
 - The APKWS battery has its own launcher instead of sharing the B-8 pod.
 - Shots, muzzle flashes and launch smoke now appear at the tip of the barrel, with and without Combat Extended.
+- Combat Extended: all turrets now shoot over sandbags and similar low barriers, and guns show a visible flame at the muzzle.
 
 ## 1.1.1 (2026-12-29)
 - Light and medium railguns: fixed aiming without firing under Combat Extended. They now shoot from a higher mount, over sandbags and other turrets, and tell you when something blocks the shot.

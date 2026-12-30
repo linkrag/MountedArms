@@ -29,6 +29,9 @@ namespace MountedArms
 
     public class CompExhaust : ThingComp
     {
+        /// <summary>Set by the CE layer: true while the nozzle (cells behind the projectile) has not left the tube.</summary>
+        public static System.Func<Thing, float, bool> InsideTube;
+
         private Vector3 lastPos;
         private Vector3 heading;
         private int age;
@@ -55,7 +58,7 @@ namespace MountedArms
                 heading = delta.normalized;
             }
             lastPos = pos;
-            if (heading == Vector3.zero)
+            if (heading == Vector3.zero || (InsideTube != null && InsideTube(parent, Props.nozzleDistance)))
             {
                 return;
             }

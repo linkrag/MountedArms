@@ -22,6 +22,7 @@ namespace MountedArms.CE
 
         static MuzzleCE()
         {
+            CompExhaust.InsideTube = (thing, nozzle) => thing is ProjectileCE p && InsideBarrel(p, nozzle);
             foreach (ThingDef def in DefDatabase<ThingDef>.AllDefsListForReading)
             {
                 ThingDef gun = def.building?.turretGunDef;
@@ -64,15 +65,27 @@ namespace MountedArms.CE
         }
     }
 
-    /// <summary>The round is not drawn while it is still inside the barrel.</summary>
+    /// <summary>
+    /// While the round is still inside the barrel it is drawn coming out of the muzzle. It must not be hidden instead:
+    /// a bullet flies 2-3 cells per tick, so the first visible frame would already be far from the gun.
+    /// CE itself skips the first frame of manned turrets (the launcher is a pawn); this one draws it.
+    /// </summary>
     [HarmonyPatch(typeof(ProjectileCE), "DrawAt")]
     public static class Patch_ProjectileCE_DrawFromMuzzle
     {
         private const float HalfRound = 0.25f;
 
-        public static bool Prefix(ProjectileCE __instance)
+        public static bool Prefix(ProjectileCE __instance, Vector3 drawLoc)
         {
-            return !MuzzleCE.InsideBarrel(__instance, HalfRound);
+            ProjectileCE p = __instance;
+            if (!MuzzleCE.InsideBarrel(p, HalfRound))
+            {
+                return true;
+            }
+            Vector3 dir = p.ExactRotation * Vector3.forward;
+            Vector3 at = new Vector3(p.origin.x, drawLoc.y, p.origin.y) + dir * (MuzzleCE.Ahead(p.equipmentDef) + HalfRound);
+            Graphics.DrawMesh(MeshPool.GridPlane(p.def.graphicData.drawSize), at, p.DrawRotation, p.def.DrawMatSingle, 0);
+            return false;
         }
     }
 
@@ -83,6 +96,17 @@ namespace MountedArms.CE
         public static bool Prefix(CompProjectileFleck __instance)
         {
             return !(__instance.parent is ProjectileCE p) || !MuzzleCE.InsideBarrel(p, 0f);
+        }
+    }
+
+    [DefOf]
+    public static class MuzzleFleckDefOf
+    {
+        public static FleckDef MA_Fleck_MuzzleFlame;
+
+        static MuzzleFleckDefOf()
+        {
+            DefOfHelper.EnsureInitializedInCtor(typeof(MuzzleFleckDefOf));
         }
     }
 
@@ -128,7 +152,18 @@ namespace MountedArms.CE
             // CE copies the slewing angle to the top only when it draws
             float angle = turret.def.HasModExtension<NonSnapTurretExtension>() ? turret.NonSnapTurretRot : turret.top.CurRotation;
             Vector3 tip = turret.TrueCenter().Yto0() + Quaternion.AngleAxis(angle, Vector3.up) * Vector3.forward * muzzle;
-            FleckMaker.Static(tip.InBounds(map) ? tip : cell.ToVector3Shifted(), map, fleck, scale);
+            if (!tip.InBounds(map))
+            {
+                FleckMaker.Static(cell, map, fleck, scale);
+                return;
+            }
+            FleckMaker.Static(tip, map, fleck, scale);
+            // the vanilla flash is a wide faint glow, hard to see by day: a small flame marks the muzzle
+            float length = (0.35f + 0.05f * scale) * Rand.Range(0.85f, 1.15f);
+            Vector3 forward = Quaternion.AngleAxis(angle, Vector3.up) * Vector3.forward;
+            FleckCreationData flame = FleckMaker.GetDataStatic(tip + forward * length * 0.45f, map, MuzzleFleckDefOf.MA_Fleck_MuzzleFlame, length);
+            flame.rotation = angle;
+            map.flecks.CreateFleck(flame);
         }
     }
 }

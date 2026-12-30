@@ -78,3 +78,5 @@
 - A bateria APKWS ganha arte própria (hoje usa a do B-8): um casulo russo de 80 mm não dispara foguete de 70 mm.
 - **Escala (30/dez):** 1 célula = 1 m, mas armas pequenas são ampliadas para serem legíveis (M240 e M252 1,3x; M134 1,6x; Mk 19 1,2x) e o conjunto do M2 fica em 0,88x, para o tripé caber melhor em 2x2.
 - **Retoques (30/dez):** proporção errada se corrige por script; só vista de lado volta ao Gemini (`Docs/sprites/PROMPTS_LOTE1_RETOQUES.md`).
+
+- **Altura de tiro 0,85 no CE para todas as torretas de `MA_TurretBase`** (30/dez/2026): o usuário relatou os sacos de areia bloqueando os tiros. É o valor das torretas do CE; parede cheia segue bloqueando. O M252 (tiro indireto) fica como está.

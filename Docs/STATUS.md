@@ -28,7 +28,11 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
    - Construir as dez: tamanho e encaixe do topo na base; girar para todos os lados (o Mk44 passa ~1 célula da base).
    - Ícones no Architect; a APKWS com lançador próprio (caixa bege).
    - Sem CE: tiro e clarão saem da boca do cano; inimigo colado no Mk44 ainda é atingido. 
-   - Com CE (corrigido em 30/dez, `SourceCE/MuzzleCE.cs`; antes o tiro aparecia no meio da arma, print do usuário): projétil, clarão e fumaça na ponta do cano; chama do TOW e do B-8 só fora do tubo; sopro traseiro atrás; risco das railguns na ponta.
+   - Com CE, 2ª correção (30/dez; prints do usuário: tiro longe demais, saco bloqueando, sem clarão, APKWS do meio). Não testado:
+     - o projétil aparece encostado na boca e segue daí; em velocidade 3x o jogo pula quadros;
+     - chama curta desenhada na boca a cada tiro (armas de cano, não os foguetes);
+     - atiram por cima de saco de areia vanilla e militar (altura 0,85); conferir M240 e Gatling atrás da barreira;
+     - APKWS: clarão, fumaça e chama na frente do lançador; TOW e B-8 iguais; sopro traseiro atrás; risco das railguns na ponta.
 
 Números e defNames: `Docs/TURRETS.md`.
 
@@ -37,7 +41,6 @@ Números e defNames: `Docs/TURRETS.md`.
 - O verbo só dispara se a posição prevista do projétil entra no alcance no próximo segundo e o tiro chega a tempo. Diagnóstico: modo de depuração do CE + "Draw intercept checks".
 
 ## Aberto
-- As outras torretas seguem com altura de tiro 0,5 no CE (saco de areia tem 0,55): podem ter o mesmo "mira e não atira" atrás de cobertura. Proposta: 0,85 na `MA_TurretBase` pelo patch do CE. Aguarda o usuário.
 - A regra 8 do `AGENTS.md` diz que o `BarrelHeat` fica inerte no CE, mas `Source/BarrelHeat.cs` atua em qualquer `Building_Turret`. Rever.
 - O calor da Gatling (rajada 1) talvez não conte os tiros no `BarrelHeat`: verificar.
 

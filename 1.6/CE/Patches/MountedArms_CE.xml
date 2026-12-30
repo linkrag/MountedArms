@@ -9,6 +9,15 @@
 -->
 <Patch>
 
+	<!-- CE fires from the height of the building (fillPercent). At the vanilla 0.5, any barrier in front (sandbags 0.55,
+	     military sandbags 0.65) stopped our own shots. 0.85 is what CE gives its own turrets. The M252 (indirect) keeps its own. -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[@Name="MA_TurretBase"]/fillPercent</xpath>
+		<value>
+			<fillPercent>0.85</fillPercent>
+		</value>
+	</Operation>
+
 	<!-- ================================================================= -->
 	<!--  GUNS                                                              -->
 	<!-- ================================================================= -->
@@ -1909,14 +1918,6 @@
 				<speed>0.5</speed>
 				<angleWeightMultiplier>2</angleWeightMultiplier>
 			</li>
-		</value>
-	</Operation>
-	<!-- CE fires from the height of the building (fillPercent). At the 0.5 of our other turrets, any sandbag (0.55) or
-	     turret in front blocked the line of fire: the gun aimed and never shot. 0.85 is what CE gives its own turrets. -->
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="MA_Turret_RailgunLight" or defName="MA_Turret_RailgunMedium"]</xpath>
-		<value>
-			<fillPercent>0.85</fillPercent>
 		</value>
 	</Operation>
 

@@ -912,6 +912,10 @@
     </building>
     <modExtensions>
       <li Class="MountedArms.NoWorldStrikeExtension" />
+      <li Class="MountedArms.MuzzleExtension">
+        <distance>0.94</distance>
+        <flashScale>0</flashScale>
+      </li>
     </modExtensions>
     <researchPrerequisites>
       <li>MA_Research_Missiles</li>

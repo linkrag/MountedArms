@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Flame at the muzzle of our turrets (SourceCE/MuzzleCE.cs); texture by tools/gen_muzzle_flame.py -->
+  <FleckDef ParentName="FleckBase">
+    <defName>MA_Fleck_MuzzleFlame</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <solidTime>0.04</solidTime>
+    <fadeOutTime>0.06</fadeOutTime>
+    <graphicData>
+      <texPath>MountedArms/MuzzleFlame</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+  </FleckDef>
+
+</Defs>
