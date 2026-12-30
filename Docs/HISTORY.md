@@ -79,3 +79,8 @@
   - O CE ignora colisão nos primeiros 20% do caminho (`minCollisionDistance`) e mira por cima da cobertura (`GetTargetHeight`): os dois atrapalham um tiro que atravessa (corrigidos na pesada; na leve e na média os 20% ficam, protegem quem está ao lado da torreta automática).
 - 30/dez/2026 (Strategic, railgun pesada): todos os acertos na perna. No CE, o modo "automático" (`GetTargetHeight`) compara a roupa mais blindada de tronco, cabeça e pernas; se a **mesma peça** cobre tronco e pernas, cai no ramo "pernas". Só vale para torreta tripulada ou atirador com precisão ≥ 2,45, por isso a leve e a média não têm isso.
 - 30/dez/2026: erro "penAmount or armorAmount are zero for Sharp on VAEA_Apparel_MiniTurretPack" ao acertar com a railgun: **não é nosso**. O CE avisa uma vez quando qualquer tiro atinge uma peça com blindagem 0 (acessório do Vanilla Apparel Expanded); o dano sai normal.
+
+## Com CE o tiro aparecia no meio da arma (30/dez/2026)
+- **Causa:** `MuzzleExtension` só age no projétil vanilla. No CE a origem é o centro da torreta mais o `MultiBarrelExtension` da gun (0,6 na maioria), e o clarão fica na célula do prédio. Com os canos em tamanho real, a boca passou desse ponto.
+- **Correção:** só visual (`SourceCE/MuzzleCE.cs`): esconde o projétil e a chama (`CompProjectileFleck`) até a boca e leva o clarão e a fumaça para lá. A origem real não muda, para não pular cobertura próxima.
+- **Lição:** a primeira versão somou o cano duas vezes, por ignorar o `MultiBarrelExtension`; a revisão pegou. Distância que falta = `MuzzleExtension.distance` - avanço do `MultiBarrelExtension`. Cano novo: mude só o `distance`.

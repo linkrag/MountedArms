@@ -27,7 +27,8 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
 6. **Sprites novos do lote 1** (1.1.2, 30/dez): Gatling, M240, M134, M2, Mk 19, Mk44, TOW, M252, B-8 e APKWS.
    - Construir as dez: tamanho e encaixe do topo na base; girar para todos os lados (o Mk44 passa ~1 célula da base).
    - Ícones no Architect; a APKWS com lançador próprio (caixa bege).
-   - Sem CE: tiro e clarão saem da boca do cano; inimigo colado no Mk44 ainda é atingido. Com CE: ver de onde o tiro aparece.
+   - Sem CE: tiro e clarão saem da boca do cano; inimigo colado no Mk44 ainda é atingido. 
+   - Com CE (corrigido em 30/dez, `SourceCE/MuzzleCE.cs`; antes o tiro aparecia no meio da arma, print do usuário): projétil, clarão e fumaça na ponta do cano; chama do TOW e do B-8 só fora do tubo; sopro traseiro atrás; risco das railguns na ponta.
 
 Números e defNames: `Docs/TURRETS.md`.
 

@@ -81,6 +81,12 @@ namespace MountedArms.CE
             Vector3 from = ExactPosition;
             base.Tick();
             Vector3 to = ExactPosition;
+            // the streak starts at the end of the rails, not at the center of the turret
+            float inside = MuzzleCE.Ahead(equipmentDef) - MuzzleCE.Flown(this, from);
+            if (inside > 0f)
+            {
+                from = Vector3.MoveTowards(from, to, inside);
+            }
             if (map != null && (to - from).sqrMagnitude > 0.01f)
             {
                 FleckMaker.ConnectingLine(OnScreen(from), OnScreen(to), FleckDefOf.LineEMP, map, 0.4f);

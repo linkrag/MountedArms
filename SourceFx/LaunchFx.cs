@@ -28,7 +28,9 @@ namespace MountedArms
 
     public static class LaunchFx
     {
-        public static void Play(Map map, Vector3 origin, Vector3 direction, LaunchFxExtension ext)
+        /// <param name="origin">Muzzle.</param>
+        /// <param name="pivot">Turret center, which the backblast is measured from; the muzzle when not given.</param>
+        public static void Play(Map map, Vector3 origin, Vector3 direction, LaunchFxExtension ext, Vector3? pivot = null)
         {
             if (map == null || ext == null)
             {
@@ -48,7 +50,7 @@ namespace MountedArms
             }
             for (int i = 0; i < ext.backblastPuffs; i++)
             {
-                FleckMaker.ThrowSmoke(origin - dir * Rand.Range(0.8f, 2f) + Jitter(0.4f), map, ext.puffSize * Rand.Range(1f, 1.4f));
+                FleckMaker.ThrowSmoke((pivot ?? origin).Yto0() - dir * Rand.Range(0.8f, 2f) + Jitter(0.4f), map, ext.puffSize * Rand.Range(1f, 1.4f));
             }
             PlayIgnition(map, origin + dir * ext.ignitionDistance, ext);
         }
@@ -116,7 +118,7 @@ namespace MountedArms
                 LaunchFxExtension ext = turret.def.building.turretGunDef.GetModExtension<LaunchFxExtension>();
                 if (ext != null)
                 {
-                    LaunchFx.Play(turret.Map, origin, usedTarget.CenterVector3 - origin, ext);
+                    LaunchFx.Play(turret.Map, origin, usedTarget.CenterVector3 - origin, ext, turret.TrueCenter());
                 }
             }
             catch (Exception e)

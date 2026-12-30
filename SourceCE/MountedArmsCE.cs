@@ -42,9 +42,11 @@ namespace MountedArms.CE
             Vector2 dir = __instance.Destination - origin;
             Vector3 origin3 = new Vector3(origin.x, 0f, origin.y);
             Vector3 dir3 = new Vector3(dir.x, 0f, dir.y);
+            Vector3 muzzle = origin3 + dir3.normalized * MuzzleCE.Ahead(equipment.def);
+            Vector3 pivot = origin3 - dir3.normalized * MuzzleCE.Forward(equipment.def);
             if (ext.ignitionDistance <= 0f || dir3.sqrMagnitude < 0.0001f)
             {
-                LaunchFx.Play(map, origin3, dir3, ext);
+                LaunchFx.Play(map, muzzle, dir3, ext, pivot);
                 return;
             }
             // Steep shots (CIWS at shells/drop pods): the flight motor lights ignitionDistance along the 3D path,
@@ -56,7 +58,7 @@ namespace MountedArms.CE
             puffsOnly.backblastPuffs = ext.backblastPuffs;
             puffsOnly.ignitionDistance = 0f;
             puffsOnly.flashSize = 0f;
-            LaunchFx.Play(map, origin3, dir3, puffsOnly);
+            LaunchFx.Play(map, muzzle, dir3, puffsOnly, pivot);
             float horizontal = ext.ignitionDistance * Mathf.Cos(__instance.shotAngle);
             float height = __instance.shotHeight + ext.ignitionDistance * Mathf.Sin(__instance.shotAngle);
             Vector3 ignition = origin3 + dir3.normalized * horizontal + new Vector3(0f, 0f, 0.84f * Mathf.Max(0f, height));

@@ -56,6 +56,7 @@
 [list]
 [*]The light and medium railguns now carry their real names: ATLA 40mm railgun and GA Blitzer railgun.
 [*]New sprites for ten turrets, redrawn from the real weapons at real proportions. The APKWS battery now has its own launcher.
+[*]Shots, flashes and launch smoke now come out of the tip of the barrel.
 [/list]
 [b]1.1.1[/b] (2026-12-29)
 [list]
