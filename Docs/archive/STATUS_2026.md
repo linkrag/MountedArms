@@ -80,3 +80,6 @@ Ambiente: RimWorld 1.6 ou 1.7 (o jogo local está no 1.7.4985 desde 25/out/2026)
 - Railguns leve e média: atiram e acertam, inclusive de trás de sacos de areia e barricadas; a média matou um tigre com um tiro (239,9 no corpo) e arrancou um anel de centopeia.
 - Sprites da munição, do projétil e das armas: "ótimos". Ligadas por cabo encostado (print).
 - Dano achado alto demais ("qualquer ser morre com 1 acerto"): reduzido no mesmo dia, em teste.
+
+## Teste de 30/dez/2026 (1.1.1, 1.7 com CE 17.8; três prints do usuário)
+- Railguns leve e média acertam e matam pessoas com armadura. O erro no log nesse teste é do CE com um acessório de outro mod (ver HISTORY). O número de alvos atravessados não foi relatado: segue no STATUS.
