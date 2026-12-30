@@ -4,6 +4,9 @@ Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR
 
 ## 1.1.2 (2026-12-30)
 - The railguns now carry their real names: ATLA 40mm railgun (light) and GA Blitzer railgun (medium).
+- New sprites for ten turrets, redrawn from the real weapons at real proportions: Gatling, M240, M134, M2, Mk 19, Mk44, TOW, M252, B-8 and APKWS. Long barrels may reach past the base; the space a turret takes up is unchanged.
+- The APKWS battery has its own launcher instead of sharing the B-8 pod.
+- Without Combat Extended, shots and muzzle flashes start at the tip of the new barrels.
 
 ## 1.1.1 (2026-12-29)
 - Light and medium railguns: fixed aiming without firing under Combat Extended. They now shoot from a higher mount, over sandbags and other turrets, and tell you when something blocks the shot.

@@ -581,7 +581,7 @@
     <label>APKWS rocket launcher</label>
     <description>A launcher for laser-guided 70 mm rockets fired in a high arc over walls and obstacles at targets far away.</description>
     <graphicData>
-      <texPath>MountedArms/Hydra_Top</texPath>
+      <texPath>MountedArms/APKWS_Top</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <statBases>

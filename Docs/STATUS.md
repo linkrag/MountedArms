@@ -24,6 +24,10 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
    - 60 / 120 Wd por tiro, nunca abaixo de 10% da bateria; carga e desgaste após salvar/carregar; pane aos 200 / 120 tiros;
    - o risco luminoso segue atrás do primeiro alvo e para em parede; sem CE, atravessam 2 e 4 (com CE, confirmado);
    - dano novo no CE (leve 110, média 170; metade em humano sem armadura): tigre e centopeia não devem mais cair sempre com um tiro.
+6. **Sprites novos do lote 1** (1.1.2, 30/dez): Gatling, M240, M134, M2, Mk 19, Mk44, TOW, M252, B-8 e APKWS.
+   - Construir as dez: tamanho e encaixe do topo na base; girar para todos os lados (o Mk44 passa ~1 célula da base).
+   - Ícones no Architect; a APKWS com lançador próprio (caixa bege).
+   - Sem CE: tiro e clarão saem da boca do cano; inimigo colado no Mk44 ainda é atingido. Com CE: ver de onde o tiro aparece.
 
 Números e defNames: `Docs/TURRETS.md`.
 

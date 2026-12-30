@@ -82,6 +82,7 @@
     <description>An automated mount for a belt-fed general-purpose machine gun. Long bursts of rifle-caliber rounds make it a good all-round defense. Its barrel must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/M240_Base</texPath>
+      <drawSize>(2,2)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/M240_Icon</uiIconPath>
     <statBases>
@@ -139,11 +140,11 @@
       <turretGunDef>MA_Gun_M240_MG</turretGunDef>
       <turretBurstWarmupTime>0.6</turretBurstWarmupTime>
       <turretBurstCooldownTime>3.4</turretBurstCooldownTime>
-      <turretTopDrawSize>2.12</turretTopDrawSize>
+      <turretTopDrawSize>2.25</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>0.58</distance>
         <flashScale>9</flashScale>
       </li>
     </modExtensions>
@@ -160,6 +161,7 @@
     <description>An automated mount for a six-barrel rotary gun. It spins up before firing and then unleashes a very long burst, at the cost of high power use and a lot of steel. The barrels must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/M134_Base</texPath>
+      <drawSize>(1.95,1.95)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/M134_Icon</uiIconPath>
     <statBases>
@@ -218,11 +220,11 @@
       <turretGunDef>MA_Gun_M134_Minigun</turretGunDef>
       <turretBurstWarmupTime>1.2</turretBurstWarmupTime>
       <turretBurstCooldownTime>4.2</turretBurstCooldownTime>
-      <turretTopDrawSize>2.16</turretTopDrawSize>
+      <turretTopDrawSize>1.80</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>0.76</distance>
         <flashScale>8</flashScale>
       </li>
     </modExtensions>
@@ -239,6 +241,7 @@
     <description>A ten-barrel Gatling gun on a wooden field carriage. A colonist turns the crank and it fires without pause, spraying inaccurate black-powder .45-70 rounds and thick smoke until the barrels overheat. Deadly up close, wasteful at range. Needs no power and is cheap enough to build early on. Its barrels must be refurbished with steel after use. The powder in its ready ammunition may explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Gatling_Base</texPath>
+      <drawSize>(2.9,2.9)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/Gatling_Icon</uiIconPath>
     <statBases>
@@ -293,11 +296,11 @@
       <turretGunDef>MA_Gun_Gatling</turretGunDef>
       <turretBurstWarmupTime>0</turretBurstWarmupTime>
       <turretBurstCooldownTime>0.15</turretBurstCooldownTime>   <!-- ~400 rpm: one colonist doing a four-man crew's work -->
-      <turretTopDrawSize>2.25</turretTopDrawSize>
+      <turretTopDrawSize>1.75</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>0.75</distance>
         <flashScale>10</flashScale>
       </li>
     </modExtensions>
@@ -314,6 +317,7 @@
     <description>A manned mount for a .50 caliber heavy machine gun. Needs a colonist at the gun, but has long range and armor-piercing rounds, and needs no power. Its barrel must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/M2_Base</texPath>
+      <drawSize>(2.8,2.8)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/M2_Icon</uiIconPath>
     <statBases>
@@ -367,11 +371,11 @@
       <turretGunDef>MA_Gun_M2_Browning</turretGunDef>
       <turretBurstWarmupTime>1.0</turretBurstWarmupTime>
       <turretBurstCooldownTime>3.4</turretBurstCooldownTime>
-      <turretTopDrawSize>2.06</turretTopDrawSize>
+      <turretTopDrawSize>2.05</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>0.89</distance>
         <flashScale>12</flashScale>
       </li>
     </modExtensions>
@@ -388,6 +392,7 @@
     <description>A manned mount for a 40 mm automatic grenade launcher. Needs a colonist at the gun and advanced materials to build. Lobs explosive grenades in bursts at long range, but cannot hit close targets. Its barrel must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Mk19_Base</texPath>
+      <drawSize>(2.8,2.8)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/Mk19_Icon</uiIconPath>
     <statBases>
@@ -443,11 +448,11 @@
       <turretGunDef>MA_Gun_Mk19_AGL</turretGunDef>
       <turretBurstWarmupTime>1.6</turretBurstWarmupTime>
       <turretBurstCooldownTime>4.5</turretBurstCooldownTime>
-      <turretTopDrawSize>2.24</turretTopDrawSize>
+      <turretTopDrawSize>1.75</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>0.74</distance>
         <flashScale>10</flashScale>
       </li>
     </modExtensions>
@@ -465,6 +470,7 @@
     <description>An automated mount for a 30 mm chain-driven cannon. Slow to aim and to turn, but its heavy armor-piercing shells hit hard at long range, making it the backbone against armored targets. Costs advanced materials and a lot of power. Its barrel must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Mk44_Base</texPath>
+      <drawSize>(2.25,2.25)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/Mk44_Icon</uiIconPath>
     <statBases>
@@ -523,11 +529,11 @@
       <turretGunDef>MA_Gun_Mk44_Autocannon</turretGunDef>
       <turretBurstWarmupTime>1.8</turretBurstWarmupTime>
       <turretBurstCooldownTime>3.0</turretBurstCooldownTime>
-      <turretTopDrawSize>2.06</turretTopDrawSize>
+      <turretTopDrawSize>5.05</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>2.40</distance>
         <flashScale>13</flashScale>
       </li>
     </modExtensions>
@@ -545,6 +551,7 @@
     <description>A manned mount for a wire-guided anti-tank missile. One devastating shot at long range, but it cannot hit close targets and needs a long time to reload. Each missile costs steel to rearm. Needs a colonist at the gun and no power. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/TOW_Base</texPath>
+      <drawSize>(2.25,2.25)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/TOW_Icon</uiIconPath>
     <statBases>
@@ -592,11 +599,11 @@
       <turretGunDef>MA_Gun_TOW_ATGM</turretGunDef>
       <turretBurstWarmupTime>2.5</turretBurstWarmupTime>
       <turretBurstCooldownTime>8.0</turretBurstCooldownTime>
-      <turretTopDrawSize>2.34</turretTopDrawSize>
+      <turretTopDrawSize>2.45</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>1.09</distance>
         <flashScale>12</flashScale>
       </li>
     </modExtensions>
@@ -613,6 +620,7 @@
     <description>An automated mount for a pod of unguided 80 mm rockets. Slow to reload but each salvo showers an area with explosions, so it is best against groups. Cannot hit close targets. Rockets cost steel to rearm. Needs power. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Hydra_Base</texPath>
+      <drawSize>(2.15,2.15)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/Hydra_Icon</uiIconPath>
     <statBases>
@@ -663,11 +671,11 @@
       <turretGunDef>MA_Gun_Hydra_Pod</turretGunDef>
       <turretBurstWarmupTime>2.4</turretBurstWarmupTime>
       <turretBurstCooldownTime>5.5</turretBurstCooldownTime>
-      <turretTopDrawSize>2.28</turretTopDrawSize>
+      <turretTopDrawSize>2.25</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>0.75</distance>
         <flashScale>14</flashScale>
       </li>
     </modExtensions>
@@ -765,7 +773,7 @@
     <description>An 81 mm light mortar built to be moved. It is light and quick to set up, so it can be packed up and carried by caravan to another map or reinstalled in minutes. More accurate than the heavy mortar, but with a shorter reach. Launches all kinds of shells, needs a colonist at the gun, and its barrel must be refurbished with steel after use.</description>
     <graphicData>
       <texPath>MountedArms/M252_Base</texPath>
-      <drawSize>(2,2)</drawSize>
+      <drawSize>(1.85,1.85)</drawSize>
       <shadowData>
         <volume>(0.5,0.4,0.5)</volume>
         <offset>(0,-0.3,0)</offset>
@@ -822,11 +830,11 @@
       <turretGunDef>MA_Gun_M252_Mortar</turretGunDef>
       <turretBurstWarmupTime>3.0</turretBurstWarmupTime>
       <turretBurstCooldownTime>14.0</turretBurstCooldownTime>
-      <turretTopDrawSize>2.46</turretTopDrawSize>
+      <turretTopDrawSize>2.85</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>1.30</distance>
         <flashScale>12</flashScale>
       </li>
     </modExtensions>
@@ -843,9 +851,10 @@
     <label>APKWS rocket battery</label>
     <description>An automated battery that lobs laser-guided 70 mm rockets in a high arc over walls, with the reach of a mortar but better accuracy. It cannot hit close targets and is slow between salvos. Rockets cost steel to rearm. Needs power. May explode when damaged.</description>
     <graphicData>
-      <texPath>MountedArms/Hydra_Base</texPath>
+      <texPath>MountedArms/APKWS_Base</texPath>
+      <drawSize>(2.2,2.2)</drawSize>
     </graphicData>
-    <uiIconPath>MountedArms/Hydra_Icon</uiIconPath>
+    <uiIconPath>MountedArms/APKWS_Icon</uiIconPath>
     <statBases>
       <MaxHitPoints>300</MaxHitPoints>
       <WorkToBuild>26000</WorkToBuild>
@@ -899,7 +908,7 @@
       <turretBurstWarmupTime>3.0</turretBurstWarmupTime>
       <turretBurstCooldownTime>22.0</turretBurstCooldownTime>
       <ai_combatDangerous>false</ai_combatDangerous>
-      <turretTopDrawSize>2.28</turretTopDrawSize>
+      <turretTopDrawSize>2.10</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.NoWorldStrikeExtension" />

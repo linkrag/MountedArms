@@ -111,7 +111,9 @@ namespace MountedArms
                     }
                 }
 
-                origin += dir * ext.distance;
+                // Never start beyond the target: a long barrel can reach past an adjacent enemy.
+                float gap = (usedTarget.CenterVector3 - origin).MagnitudeHorizontal();
+                origin += dir * Mathf.Min(ext.distance, gap * 0.8f);
 
                 if (ext.flashScale > 0.01f && turret.Map != null)
                 {

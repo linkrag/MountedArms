@@ -1,6 +1,6 @@
 # Retoques do lote 1 (Gemini Web)
 
-30/dez/2026. Mande cada prompt **na mesma conversa** em que a imagem foi feita (ou anexe a imagem numa conversa nova) e salve em `_dev/gemini_pics` por cima, com o mesmo nome. As outras 15 imagens do lote ficam como estão; as proporções são corrigidas em `tools/gemini_sprites.py`.
+**Feito em 30/dez/2026** (menos o ZU-23-2, que o usuário preferiu não mexer). Mandava-se cada prompt **na mesma conversa** em que a imagem foi feita (ou anexe a imagem numa conversa nova) e salve em `_dev/gemini_pics` por cima, com o mesmo nome. As outras 15 imagens do lote ficam como estão; as proporções são corrigidas em `tools/gemini_sprites.py`.
 
 ## `colt_base`
 

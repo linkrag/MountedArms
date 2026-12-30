@@ -99,7 +99,7 @@ def finish(a, px, py, ppc, top):
     q /= ss; dx, dy, sg, op = (.02, .028, .018, .38) if top else (.045, .055, .035, .5)
     sh = nd.gaussian_filter(nd.shift(np.asarray(im)[..., 3] / 255., (dy * q, dx * q), order=1), sg * q) * op
     res = Image.fromarray(np.dstack([np.zeros((out, out, 3)), sh * 255]).astype('uint8')); res.alpha_composite(im)
-    return res, cells
+    return res, cells, (xs.max() - px) / ppc
 
 
 def compose(base, bc, top, tc, ppc=128, angle=0):
@@ -119,7 +119,7 @@ if __name__ == '__main__':
     raw, out = sys.argv[1:3]; os.makedirs(out, exist_ok=True)
     for n in sys.argv[3:] or GUNS:
         g = GUNS[n]; b = GUNS[g['base']] if isinstance(g['base'], str) else g
-        top, tc = finish(*build(raw, g['top'], g['k']), True); base, bc = finish(*build(raw, b['base'], b['k']), False)
+        top, tc, muzzle = finish(*build(raw, g['top'], g['k']), True); base, bc, _ = finish(*build(raw, b['base'], b['k']), False)
         top.save(f'{out}/{n}_Top.png'); base.save(f'{out}/{n}_Base.png')
         icon(compose(base, bc, top, tc, angle=90)).save(f'{out}/{n}_Icon.png')
-        print(f'{n:8} turretTopDrawSize {tc:.2f}  base drawSize {bc:.2f}', flush=True)
+        print(f'{n:8} turretTopDrawSize {tc:.2f}  base drawSize {bc:.2f}  muzzle {muzzle:.2f}', flush=True)

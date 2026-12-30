@@ -37,9 +37,9 @@ OUT = os.path.join("About", "Preview.png")
 
 # name: (base drawSize in tiles, turretTopDrawSize) -- from 1.6/Defs/Buildings.xml
 TURRETS = {
-    "M2": (2, 2.06),
-    "M134": (2, 2.16),
-    "Mk44": (2, 2.06),
+    "M2": (2.8, 2.05),
+    "M134": (1.95, 1.8),
+    "Mk44": (2.25, 5.05),
     "CIWS": (2, 2.06),
     "Goalkeeper": (2, 2.06),
     "BoforsQuad": (3, 2.19),
