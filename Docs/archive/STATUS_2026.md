@@ -83,3 +83,8 @@ Ambiente: RimWorld 1.6 ou 1.7 (o jogo local está no 1.7.4985 desde 25/out/2026)
 
 ## Teste de 30/dez/2026 (1.1.1, 1.7 com CE 17.8; três prints do usuário)
 - Railguns leve e média acertam e matam pessoas com armadura. O erro no log nesse teste é do CE com um acessório de outro mod (ver HISTORY). Alvos atravessados num tiro (prints 7 a 9, confirmado pelo usuário no mesmo dia): média 4, leve 2, como previsto.
+
+## Confirmado em 30/dez/2026: sprites do lote 1 e boca do cano com CE (1.1.2)
+- Evidência: relato do usuário ("Ficou bom") depois da 2ª correção; os itens não foram relatados um a um.
+- Sprites novos: Gatling, M240, M134, M2, Mk 19, Mk44, TOW, M252, B-8 e APKWS.
+- Com CE: projétil, clarão, chama e fumaça na boca (`SourceCE/MuzzleCE.cs`); altura de tiro 0,85 (por cima de saco de areia); APKWS pela frente do lançador.

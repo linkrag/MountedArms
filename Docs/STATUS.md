@@ -24,15 +24,7 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
    - 60 / 120 Wd por tiro, nunca abaixo de 10% da bateria; carga e desgaste após salvar/carregar; pane aos 200 / 120 tiros;
    - o risco luminoso segue atrás do primeiro alvo e para em parede; sem CE, atravessam 2 e 4 (com CE, confirmado);
    - dano novo no CE (leve 110, média 170; metade em humano sem armadura): tigre e centopeia não devem mais cair sempre com um tiro.
-6. **Sprites novos do lote 1** (1.1.2, 30/dez): Gatling, M240, M134, M2, Mk 19, Mk44, TOW, M252, B-8 e APKWS.
-   - Construir as dez: tamanho e encaixe do topo na base; girar para todos os lados (o Mk44 passa ~1 célula da base).
-   - Ícones no Architect; a APKWS com lançador próprio (caixa bege).
-   - Sem CE: tiro e clarão saem da boca do cano; inimigo colado no Mk44 ainda é atingido. 
-   - Com CE, 2ª correção (30/dez; prints do usuário: tiro longe demais, saco bloqueando, sem clarão, APKWS do meio). Não testado:
-     - o projétil aparece encostado na boca e segue daí; em velocidade 3x o jogo pula quadros;
-     - chama curta desenhada na boca a cada tiro (armas de cano, não os foguetes);
-     - atiram por cima de saco de areia vanilla e militar (altura 0,85); conferir M240 e Gatling atrás da barreira;
-     - APKWS: clarão, fumaça e chama na frente do lançador; TOW e B-8 iguais; sopro traseiro atrás; risco das railguns na ponta.
+6. **Sprites do lote 1 sem CE** (1.1.2; com CE confirmado em 30/dez): tiro e clarão saem da boca do cano; inimigo colado no Mk44 ainda é atingido.
 
 Números e defNames: `Docs/TURRETS.md`.
 
@@ -41,6 +33,7 @@ Números e defNames: `Docs/TURRETS.md`.
 - O verbo só dispara se a posição prevista do projétil entra no alcance no próximo segundo e o tiro chega a tempo. Diagnóstico: modo de depuração do CE + "Draw intercept checks".
 
 ## Aberto
+- **Sprites, próximo passo: lote 2 (defesa aérea)**, prompts em `Docs/sprites/PROMPTS_LOTE2.md` (a escrever): Phalanx, Goalkeeper, Bofors duplo e quádruplo, Avenger, Iron Beam, Leonidas, item Stinger. ZU-23-2: usa as imagens já em `_dev/gemini_pics`, sem retoque. Depois, lote 3 (Strategic).
 - A regra 8 do `AGENTS.md` diz que o `BarrelHeat` fica inerte no CE, mas `Source/BarrelHeat.cs` atua em qualquer `Building_Turret`. Rever.
 - O calor da Gatling (rajada 1) talvez não conte os tiros no `BarrelHeat`: verificar.
 
