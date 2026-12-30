@@ -236,7 +236,7 @@
 
 	<CombatExtended.AmmoSetDef>
 		<defName>MA_AmmoSet_RailLight</defName>
-		<label>40mm railgun darts</label>
+		<label>ATLA 40mm railgun darts</label>
 		<ammoTypes>
 			<MA_Ammo_RailSabot>MA_Bullet_RailSabot_Light</MA_Ammo_RailSabot>
 		</ammoTypes>
@@ -244,7 +244,7 @@
 
 	<CombatExtended.AmmoSetDef>
 		<defName>MA_AmmoSet_RailMedium</defName>
-		<label>medium railgun darts</label>
+		<label>GA Blitzer railgun darts</label>
 		<ammoTypes>
 			<MA_Ammo_RailSabot>MA_Bullet_RailSabot_Medium</MA_Ammo_RailSabot>
 		</ammoTypes>
@@ -277,7 +277,7 @@
 
 	<ThingDef ParentName="BaseBulletCE">
 		<defName>MA_Bullet_RailSabot_Light</defName>
-		<label>40mm railgun dart</label>
+		<label>ATLA 40mm railgun dart</label>
 		<thingClass>MountedArms.CE.ProjectileCE_Railgun</thingClass>
 		<graphicData>
 			<texPath>Things/Projectile/Bullet_Big</texPath>
@@ -305,7 +305,7 @@
 
 	<ThingDef ParentName="BaseBulletCE">
 		<defName>MA_Bullet_RailSabot_Medium</defName>
-		<label>medium railgun dart</label>
+		<label>GA Blitzer railgun dart</label>
 		<thingClass>MountedArms.CE.ProjectileCE_Railgun</thingClass>
 		<graphicData>
 			<texPath>Things/Projectile/Bullet_Big</texPath>

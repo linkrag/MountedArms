@@ -2,7 +2,7 @@
 
 > Só o que está **aberto**. Confirmou no jogo: mova a entrada para o fim de `Docs/archive/STATUS_2026.md` (regra "Docs enxutos" do `CLAUDE.md` do workspace). Limite: 10 KB.
 
-Versão atual: **1.1.1** (29/dez/2026), 1.6 e 1.7. O usuário testa na 1.7 (CE 17.8.0.0 desde 25/dez; as confirmações abaixo foram com o CE 16.7.4); a 1.7 sem CE também já foi confirmada (26/out).
+Versão atual: **1.1.2** (30/dez/2026), 1.6 e 1.7. O usuário testa na 1.7 (CE 17.8.0.0 desde 25/dez; as confirmações abaixo foram com o CE 16.7.4); a 1.7 sem CE também já foi confirmada (26/out).
 
 Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE), interceptação do Phalanx (CE), botão Descarregar e nomes reais. O resultado e os números de cada teste estão no arquivo.
 
@@ -18,10 +18,11 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
    - Goalkeeper e Iron Beam (CE): interceptam projéteis.
 4. **Efeitos de lançamento** (só visual): chama no bocal do APKWS indireto, ejeção e ignição do Stinger (inclusive em tiro íngreme no CE), TOW, B-8.
 5. **Railguns leve e média** (refeitas na 1.1.1; com e sem CE):
+   - nomes reais (1.1.2): "ATLA 40mm railgun" e "GA Blitzer railgun" na torreta, na pesquisa e na munição;
    - CE: alvo ordenado atrás de parede mostra "Sem linha de tiro" na inspeção;
    - isoladas de cabo e bateria não ligam (a inspeção mostra 0 Wd armazenados); torreta de save antigo em cima de um cabo: reconstruir;
    - 60 / 120 Wd por tiro, nunca abaixo de 10% da bateria; carga e desgaste após salvar/carregar; pane aos 200 / 120 tiros;
-   - atravessam alvos em fila (leve 2, média 4), o risco luminoso segue atrás do primeiro e para em parede;
+   - o risco luminoso segue atrás do primeiro alvo e para em parede; sem CE, atravessam 2 e 4 (com CE, confirmado);
    - dano novo no CE (leve 110, média 170; metade em humano sem armadura): tigre e centopeia não devem mais cair sempre com um tiro.
 
 Números e defNames: `Docs/TURRETS.md`.

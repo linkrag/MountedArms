@@ -65,3 +65,7 @@
 - **Dano menor e dardo que atravessa sempre** (o usuário viu tudo morrer com um acerto): 170 → 110 e 240 → 170 no CE. Um APFSDS fino fura muito e deposita pouco num corpo mole; o CE também dá pouco dano a sabot (30x173: 58, contra 80 do AP). Quem é atravessado leva 50% (humano sem armadura) a 100% (perda de 75 mm RHA); quem para o dardo leva tudo. A leve passa a atravessar 2 (revê "perfuração só na média", 28/dez).
   - Contas: média contra tigre ~94 de dano (corpo de 116 no print do usuário) e contra centopeia ~156 antes da blindagem (anel de 195 no print). Humano atingido no tronco ainda morre, e isso é o esperado de um canhão. O vanilla manteve os danos.
 - **Não depender do mod "Combat Extended: Real Hitboxes"** (3840583529, sugerido pelo usuário): muda todos os projéteis do CE e obrigaria o assinante a tê-lo. Fica opcional; a convivência com o nosso `Impact` não foi verificada.
+
+## Nomes reais das railguns (30/dez/2026, pedido do usuário)
+- Leve = "ATLA 40mm railgun"; média = "GA Blitzer railgun" (o Blitzer de 10 MJ da General Atomics); pesada (Strategic) = "BAE 32 MJ railgun". Mesmo padrão das outras torretas: designação real no rótulo.
+- São protótipos sem designação militar: valem fabricante/órgão + calibre, nome ou energia. Só os rótulos mudaram; os defNames (`RailgunLight`/`Medium`/`Heavy`) ficam, por causa dos saves. Nos docs, "leve/média/pesada" segue valendo.

@@ -344,8 +344,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_RailgunLight</defName>
-    <label>railguns</label>
-    <description>Electromagnetic guns that fire kinetic darts with energy taken from batteries. Unlocks the 40mm railgun turret.</description>
+    <label>ATLA 40mm railgun</label>
+    <description>Electromagnetic guns that fire kinetic darts with energy taken from batteries. Unlocks the ATLA 40mm railgun.</description>
     <baseCost>6000</baseCost>
     <techLevel>Spacer</techLevel>
     <tab>MA_Tab</tab>
@@ -363,8 +363,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_RailgunMedium</defName>
-    <label>medium railguns</label>
-    <description>Larger railguns whose darts go through several targets in a line. Unlocks the medium railgun turret.</description>
+    <label>GA Blitzer railgun</label>
+    <description>Larger railguns whose darts go through several targets in a line. Unlocks the GA Blitzer railgun.</description>
     <baseCost>8000</baseCost>
     <techLevel>Spacer</techLevel>
     <tab>MA_Tab</tab>

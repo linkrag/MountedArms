@@ -919,7 +919,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Bullet_RailLight</defName>
-    <label>40mm railgun dart</label>
+    <label>ATLA 40mm railgun dart</label>
     <thingClass>MountedArms.Bullet_Railgun</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
@@ -943,7 +943,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Bullet_RailMedium</defName>
-    <label>medium railgun dart</label>
+    <label>GA Blitzer railgun dart</label>
     <thingClass>MountedArms.Bullet_Railgun</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
@@ -967,7 +967,7 @@
 
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>MA_Gun_RailgunLight</defName>
-    <label>40mm railgun</label>
+    <label>ATLA 40mm railgun</label>
     <description>An electromagnetic launcher that throws a 320 gram finned dart at more than 2,000 m/s. Designed to attach to a turret.</description>
     <graphicData>
       <texPath>MountedArms/RailgunLight_Top</texPath>
@@ -1001,7 +1001,7 @@
 
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>MA_Gun_RailgunMedium</defName>
-    <label>medium railgun</label>
+    <label>GA Blitzer railgun</label>
     <description>An electromagnetic launcher that throws a heavy kinetic dart through several targets. Designed to attach to a turret.</description>
     <graphicData>
       <texPath>MountedArms/RailgunMedium_Top</texPath>

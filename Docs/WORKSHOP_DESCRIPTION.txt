@@ -10,7 +10,7 @@
 [*]Mk 15 Phalanx CIWS and Goalkeeper CIWS
 [*]AN/TWQ-1 Avenger with Stinger missiles
 [*]Iron Beam laser: no ammunition, but a 2000 W power draw
-[*][b]Light and medium railguns[/b]: extreme range and penetration, fed by your batteries (60 and 120 Wd per shot) through a conduit touching the gun. The dart goes through targets in a line (up to two for the light one, four for the medium one), your own people included
+[*][b]ATLA 40mm and GA Blitzer railguns[/b]: extreme range and penetration, fed by your batteries (60 and 120 Wd per shot) through a conduit touching the gun. The dart goes through targets in a line (up to two for the ATLA, four for the Blitzer), your own people included
 [*][b]Leonidas microwave emitter[/b]: a wide electromagnetic pulse that stuns mechanoids and turrets and collapses shields, but never harms people
 [*]APKWS rocket battery: long-range indirect fire, like a mortar
 [/list]
@@ -44,7 +44,7 @@
 [*][b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]. No DLC needed.
 [*][b]Optional:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]Combat Extended[/url].
 [*][b]Versions:[/b] RimWorld 1.6 and 1.7.
-[*][b]Mod version:[/b] 1.1.1 (2026-12-29), see the changelog below.
+[*][b]Mod version:[/b] 1.1.2 (2026-12-30), see the changelog below.
 [*][b]Load order:[/b] after Harmony, the DLCs and Combat Extended.
 [*][b]Languages:[/b] English; Portuguese (Brazil) for the interface only.
 [*][b]Companion:[/b] Mounted Arms: Strategic (Combat Extended only) shares the Military tab.
@@ -52,6 +52,10 @@
 [/list]
 
 [h2]Changelog[/h2]
+[b]1.1.2[/b] (2026-12-30)
+[list]
+[*]The light and medium railguns now carry their real names: ATLA 40mm railgun and GA Blitzer railgun.
+[/list]
 [b]1.1.1[/b] (2026-12-29)
 [list]
 [*]Railguns no longer aim without firing under Combat Extended, and turn faster.

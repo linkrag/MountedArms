@@ -2,6 +2,9 @@
 
 Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR = new feature, PATCH = fixes/tweaks. Before each Workshop upload, bump `<modVersion>` in `About/About.xml`, this file and the Changelog section of `Docs/WORKSHOP_DESCRIPTION.txt` together (player-facing text, English).
 
+## 1.1.2 (2026-12-30)
+- The railguns now carry their real names: ATLA 40mm railgun (light) and GA Blitzer railgun (medium).
+
 ## 1.1.1 (2026-12-29)
 - Light and medium railguns: fixed aiming without firing under Combat Extended. They now shoot from a higher mount, over sandbags and other turrets, and tell you when something blocks the shot.
 - Combat Extended: railgun shots no longer pass through targets close to the edge of the map without hitting them.
