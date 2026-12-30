@@ -69,3 +69,10 @@
 ## Nomes reais das railguns (30/dez/2026, pedido do usuário)
 - Leve = "ATLA 40mm railgun"; média = "GA Blitzer railgun" (o Blitzer de 10 MJ da General Atomics); pesada (Strategic) = "BAE 32 MJ railgun". Mesmo padrão das outras torretas: designação real no rótulo.
 - São protótipos sem designação militar: valem fabricante/órgão + calibre, nome ou energia. Só os rótulos mudaram; os defNames (`RailgunLight`/`Medium`/`Heavy`) ficam, por causa dos saves. Nos docs, "leve/média/pesada" segue valendo.
+
+## Sprites refeitos a partir das armas reais (30/dez/2026, pedidos do usuário; vale para os dois mods)
+- **Método**: o Gemini Web gera topo e base do zero (o usuário roda e devolve), com a ficha técnica da arma no prompt; um script recorta o magenta, põe o contorno, a escala real e o pivô. Escolhido entre: desenho por script, Hugging Face (inventa peças ou gira em perspectiva), Canva (o filtro barra armas) e Gemini repintando o nosso desenho.
+- A busca do Gemini sozinha erra detalhe (perna do tripé M3, mira da ZU-23): por isso a ficha vai no prompt. Fichas e fontes em `sprites/research.json`.
+- **Lançadores: só o módulo no chão**, sem veículo; o veículo fica para um addon futuro do usuário.
+- **Canos em proporção real**, podendo passar da base (só visual).
+- A bateria APKWS ganha arte própria (hoje usa a do B-8): um casulo russo de 80 mm não dispara foguete de 70 mm.

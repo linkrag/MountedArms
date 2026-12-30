@@ -1,0 +1,1217 @@
+{
+ "weapons": [
+  {
+   "name": "Gatling",
+   "realSystem": "Colt Model 1883 Gatling, ten barrels, .45-70, full bronze/brass jacket, 104-round Accles donut drum standing on top, on a two-wheeled field carriage with an ammunition chest on the axle at each side of the gun.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Barrels are drawn exposed. On the M1883 all ten are fully encased in a smooth brass jacket, so no barrel is visible from above; that is the main mark of this model.",
+    "The drum is drawn as a round disc lying flat on the receiver. The Accles drum stands UPRIGHT across the gun (its hole faces fore and aft), so from above it is a narrow transverse bar wider than the jacket.",
+    "The receiver is a square yellow box. The real rear casing is a cylinder, same axis and almost the same diameter as the jacket.",
+    "The carriage lacks the two ammunition chests between gun and wheels; it has one small box on the trail instead.",
+    "The icon puts an EAST-pointing gun over a carriage whose front points NORTH, so the barrels run along the axle and over a wheel. In the icon only, gun and carriage should face the same way (same remark for every weapon here with a directional base)."
+   ],
+   "dimensions": "Museum placard in the photo reads ten 32 in (813 mm) barrels, 52 in (1321 mm) overall, 260 lb, 104-round magazine (placard is small and tilted in the image). Barrel 32 in is confirmed by auction listings. Wheel diameter 54 in (1372 mm) and trunnion height 43 in (1092 mm) come from an 1878 table for the older .45 gun carriage, not the M1883. Track width, tyre width and trail length: NOT FOUND. Scaled from photos (approximate): jacket diameter about 0.13-0.15 of gun length (170-200 mm); drum diameter about 0.26 of length (about 340 mm); drum thickness about 0.08 of length (about 100 mm); trunnion/pivot about 35% of the length from the rear, 65% from the muzzle.",
+   "topView": "All bronze, axis W-E, muzzle east. Fractions of gun length L from the REAR: 0.00-0.04 small knurled knob on the axis; 0.04-0.06 rear flange disc, width 0.16L; 0.06-0.24 plain rear casing cylinder, width 0.14L; 0.20-0.29 upright Accles drum seen edge-on: transverse rectangle 0.08L long (fore-aft) and 0.26L wide, centred on the axis, so it overhangs the casing on both sides, with a darker line along its middle and a small handle tab on the left and right ends; 0.29-0.96 smooth jacket cylinder, width 0.14L, strong lengthwise highlight, a slightly wider raised band at about 0.35 (over the trunnions) and another at about 0.55; 0.96-1.00 muzzle flange, width 0.16L, with a small front-sight post projecting at the left and right edge. Barrel muzzles are on the front face: show nothing on the roof, at most a dark line on the east edge. Trunnion lugs project left and right at 0.35. Crank on the gunner's RIGHT (south/bottom) at the very rear, steel arm with a pear-shaped wooden handle. A thin vertical sight stem at the rear.",
+   "baseTopView": "Front points north. Two big wheels seen edge-on from above: each a long narrow rounded strip 1372 mm long, with a short hub projecting outward and spokes only hinted as the thin dished ellipse. Straight axle E-W between them. Trail: a wood/iron beam running south from the axle centre, narrowing to an iron lunette/handspike end. Two rectangular dark ammunition chests on the axle, one each side, filling much of the gap between gun yoke and wheel, lids with a small handle. Small dark iron yoke with a round pivot in the centre.",
+   "colors": "Jacket and drum bronze/brass: base (184,132,62), highlight (238,200,128), shadow (110,70,30). Drum faces slightly greener brass (170,140,60). Yoke, crank arm iron (45,45,48). Handle wood (150,98,48). Carriage wood (112,74,42), dark variant (78,52,32); one auction gun has tan painted wheels, about (176,146,100). Iron tyres (58,56,54). Chests (62,52,40).",
+   "mustHave": [
+    "Smooth bronze cylinder with NO visible barrels",
+    "Narrow brass drum bar standing across the gun behind the middle",
+    "Two large narrow wheels with axle and long trail",
+    "Dark ammunition chest each side of the gun",
+    "Crank with wooden handle at right rear"
+   ],
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Woolaroc_-_Gatling-Maschinengewehr_1.jpg (photo viewed)",
+    "https://commons.wikimedia.org/wiki/File:Woolaroc_-_Gatling-Maschinengewehr_2.jpg (front photo and placard viewed)",
+    "https://commons.wikimedia.org/wiki/File:Gatling_Gun_1887.jpg (Springfield Armory photo of a Colt M1883 on its carriage, viewed)",
+    "https://upload.wikimedia.org/wikipedia/commons/7/70/Cooper_King7.jpg (carriage and drum photo, viewed)",
+    "https://www.americanrifleman.org/content/opening-shot-model-1883-and-no-353-gatling-guns",
+    "https://allworldwars.com/Gatling-Guns-Service-and-Description-1878.html"
+   ],
+   "uncertain": [
+    "No overhead photo found: top view inferred from side and front photos.",
+    "The best carriage photo shows the METALLIC carriage; the mod description says wooden, and wooden carriages are also sold with M1883 guns. Two chests on a wooden carriage is an inference.",
+    "Track width, tyre width and trail length were not found; draw by eye from the Springfield photo.",
+    "The placard overall length of 52 in was read from a small tilted card.",
+    "The crank can be fitted at the side or at the rear."
+   ]
+  },
+  {
+   "name": "M240",
+   "realSystem": "M240B 7.62 mm machine gun on the M192 Lightweight Ground Mount (three tubular legs with flat disc feet).",
+   "verdict": "redo",
+   "currentProblems": [
+    "Rear has twin spade grips; the infantry M240B has a solid black buttstock. Spade grips belong to other variants or mounts.",
+    "Gun is too short and fat: the sprite is about 3:1 without the box, the real gun is about 10:1.",
+    "The jacket is drawn as a slotted receiver-width block; the real part is a narrow perforated heat shield over the barrel, then a stretch of bare barrel.",
+    "A large round 70 px turntable hides the tripod hub. The M192 has no turntable, only a small pintle head.",
+    "Three legs at 120 degrees with ring feet: real mount has one front leg and two rear legs, solid flat disc feet and a T&E unit behind the pintle."
+   ],
+   "dimensions": "M240B: length 1260 mm, barrel 630 mm, width 120 mm, height 260 mm. M192: 11.5 lb; deployed leg dimensions NOT FOUND (a retailer gives 24 x 12 x 7 in, apparently folded). Scaled from the side photo, fractions of length from the REAR: stock 0-0.31, receiver 0.31-0.63, heat shield 0.68-0.87, bare barrel and flash hider 0.87-1.00. Pivot about 0.63 from the rear (0.37 from the muzzle), which matches the existing generator split 0.62 front / 1.00 rear.",
+   "topView": "Muzzle east. From rear: black buttstock, 0-0.31 L, slightly wider at the butt (0.05L) and narrowing toward the receiver; receiver rectangle 0.31-0.63, width about 0.06L, with a black top cover plate and rail on its rear two thirds, optional short optic; feed tray opening at about 0.52-0.60 with the belt entering from the gunner's LEFT (north/top) out of a green ammunition can placed beside the gun; cocking handle a short stub on the RIGHT (south/bottom) at about 0.50; barrel carrying handle a black cylinder lying to the RIGHT at about 0.60-0.68; black heat shield with two rows of small round holes 0.68-0.87, width 0.045L; front sight post; thin barrel; slotted flash hider. Widths may be enlarged about 1.5x for legibility but the gun must stay long and thin.",
+   "baseTopView": "Front points north. One front leg going north and two rear legs going south-east and south-west; dark tubes about 5% of span thick with bracing tubes near the head (truss look), each ending in a FLAT SOLID DISC foot. Small rectangular pintle head at centre, no turntable. Behind it, on the rear side, the boxy T&E unit with two short levers. Green 7.62 ammunition can on the ground on the left side.",
+   "colors": "Receiver weathered grey-tan metal (112,108,100); stock, handguard, cover, barrel black (34,35,37); highlight (70,72,75). Tripod dark grey-green phosphate (62,68,66), highlight (98,104,100). Ammo can olive (74,82,48) with yellow stencil line (196,170,60). Belt brass (190,150,70) with dark links.",
+   "mustHave": [
+    "Black buttstock instead of spade grips",
+    "Long thin silhouette with perforated heat shield and bare barrel",
+    "Belt and green can on the LEFT",
+    "Low tripod with solid disc feet and small hub",
+    "Carrying handle and cocking handle on the RIGHT"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/M240_machine_gun",
+    "https://en.wikipedia.org/wiki/M192_lightweight_ground_mount",
+    "https://commons.wikimedia.org/wiki/File:M240E6_M192_Tripod.jpg (photo viewed, right side; it shows an M240E6)"
+   ],
+   "uncertain": [
+    "Proportions are scaled from an M240E6 photo, assumed close to the M240B.",
+    "Left-hand feed is general knowledge of the FN MAG/M240 infantry gun; the photo shows only the right side, and the sources found do not state it for the B model.",
+    "Leg angles and lengths not sourced; the front leg layout is inferred from one side photo.",
+    "The building is described as an automated mount; no real automated M240 ground mount is implied by the label, so the tripod is the owner's stated choice."
+   ]
+  },
+  {
+   "name": "M134",
+   "realSystem": "Dillon Aero M134D (crew-served version with spade grips) on the Dillon MK16 MOD 9 naval post-mount tripod with stand, fed by a flexible chute from a large 3,000-round magazine can, with a separate battery.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Octagon plate, yellow-black hazard ring and a console with red and green lights do not exist on the real mount.",
+    "A round drum magazine is attached to the gun; the real gun is fed by a black flexible chute from a big rectangular can standing beside the mount.",
+    "The barrel cluster is much too fat (almost as wide as the receiver is long). The six barrels form a slim bundle.",
+    "Missing: muzzle shroud (thicker cylinder at the front), top-mounted electric drive motor, feeder/delinker on the left."
+   ],
+   "dimensions": "Overall 801.6 mm (31.56 in); barrels 558.8 mm (22 in); one source gives width 11.2 in (284 mm) for crew-served and 7.1 in for fixed; other lengths appear (29.5 in, and 39.4 in / 1000 mm for crew-served). Mass 56.9 lb fixed, 66.1 lb crew-served. Pintle 2.25 in. Tripod footprint and magazine size NOT FOUND. Scaled from photos: barrel bundle diameter about 0.10-0.12 of overall length; muzzle shroud slightly wider than the bundle; pivot under the receiver front, about 60-65% back from the muzzle.",
+   "topView": "Muzzle east. Using 1000 mm crew-served length from REAR: 0-0.10 wide black grip frame: two vertical handles joined by a flat plate, seen from above as a bracket about 0.28 wide (widest part of the gun) with a small red safety cover on the control box; 0.10-0.40 receiver/rotor housing, a cylinder about 0.13 wide; on TOP of it and parallel to the axis lies the drive motor, a shorter black cylinder with a grey data plate and a cable curving back to the grips; feeder/delinker bulges on the gunner's LEFT (north/top), with the ribbed black chute leaving it and going down/outward; 0.40-0.93 six slim barrels, seen from above as 3 parallel dark bars with gaps, with one narrow clamp ring in the middle; 0.90-1.00 plain cylindrical muzzle shroud, slightly wider than the barrels. On the RIGHT (south/bottom), beside the receiver, a flat black box on the pintle arm. Optional ladder-shaped sight frame above the receiver front. No muzzle circles on the roof.",
+   "baseTopView": "Three straight black tubular legs at 120 degrees from a small round post head, small pad feet bolted down, thin horizontal bracing tubes making a triangle halfway out. Beside it, on the left, a large rectangular black 3,000-round magazine can (about 2:1) with a drive unit on its lid where the chute starts; next to it a small RED battery in a black frame, with cables to the mount. Draw the static part of the chute from the can to the hub.",
+   "colors": "Gun black (30,31,33), highlight (78,80,84); barrels dark steel (52,54,58); motor label (150,150,146); chute black with fine ribs (24,24,26)/(66,66,70); yellow cable tags (220,190,40); battery red (176,38,34); can (38,39,41). Tripod black (34,35,36); alternative bare aluminium stand (168,172,174).",
+   "mustHave": [
+    "Slim six-barrel bundle with one clamp and a muzzle shroud",
+    "Wide twin-handle grip frame at the rear",
+    "Motor cylinder on top of the receiver",
+    "Ribbed black feed chute on the LEFT going to a big rectangular can",
+    "Red battery as colour accent",
+    "Three-leg post, no octagon and no hazard ring"
+   ],
+   "sources": [
+    "https://dillonaero.com/wp-content/uploads/2022/08/Deck-Mount-Data-Sheet.pdf (viewed, includes tripod, can and battery photos)",
+    "https://dillonaero.com/universal-naval-deck-mount/ (rear photo viewed)",
+    "https://dillonaero.com/?p=2554 (left-side photo DSC06144 viewed)",
+    "https://commons.wikimedia.org/wiki/File:Gau_17_7.62mm_minigun.jpg (photo viewed)",
+    "https://en.wikipedia.org/wiki/M134_Minigun",
+    "https://www.navweaps.com/Weapons/WNUS_30-cal_GAU17.php"
+   ],
+   "uncertain": [
+    "No overhead photo; widths scaled from oblique photos.",
+    "Published overall length differs between sources (750 to 1000 mm), apparently by configuration.",
+    "The def says automated mount; the real spade-grip gun is manned. If an automated look is wanted, drop the grips and keep the rest.",
+    "Side of the ammunition can relative to the mount varies between photos."
+   ]
+  },
+  {
+   "name": "M2",
+   "realSystem": "Browning M2HB .50 calibre heavy machine gun on the M3 ground tripod.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Octagon plate with square socket does not exist; the real mount is the M3 tripod with one short front leg and two long trail legs.",
+    "The barrel is far too short: the perforated support is drawn long and the barrel barely emerges. In reality the exposed heavy barrel is almost half the gun.",
+    "The pivot is too far forward for the real layout: about 63% of the gun is ahead of the pintle, but the current reposition puts only 38% ahead. It needs a per-weapon MUZZLE override like the railguns.",
+    "Grips drawn as a very wide bar; the real spade grips are narrower than the receiver plus a hand's width."
+   ],
+   "dimensions": "M2HB overall 1654 mm (65.13 in), barrel 1143 mm (45 in). M3 tripod extended: 1562 mm wide, 1930 mm long, 356 mm high; folded 1232 x 203 x 178 mm; 44 lb. Receiver width NOT FOUND. Fractions from the MUZZLE scaled from a level side photo of an M2E2 on this tripod: bare barrel 0-0.46, perforated barrel support 0.46-0.61, receiver 0.61-0.96, grips 0.96-1.00; pintle at 0.63 (about 1040 mm behind the muzzle, 610 mm ahead of the rear).",
+   "topView": "Muzzle east. From rear: 0-0.04 back plate with two vertical spade grips, seen as two short rounded bars either side of a plate with a central trigger, total width about 0.10L; 0.04-0.39 long plain rectangular receiver, width about 0.08L, riveted side-plate edges, hinged top cover on the front half with a latch, folding rear sight on its rear half; feedway at the front of the receiver (0.32-0.38) with the belt entering from the LEFT (north/top) out of a .50 can; retracting slide handle on the RIGHT (south/bottom) at about 0.20-0.30; 0.39-0.54 cylindrical barrel support, width 0.06L, with rows of large round holes; 0.54-1.00 thick plain round barrel, width 0.03L, slight taper, no flash hider on a classic M2HB; carrying handle a small transverse grip on the barrel just ahead of the support.",
+   "baseTopView": "Front points north. From a small cast head: ONE short leg due north and TWO long trail legs running south, each about 28-30 degrees off the centreline (derived from 1562 mm rear width and 1930 mm length). Front leg about one quarter of total length, trail legs about three quarters. Each leg is a tube with a thicker sleeve collar midway and ends in a spade foot (round plate with a hooked lug). A straight traversing bar joins the two trail legs about one third back, with the T&E screw at its middle. Round hub only as wide as the head. One .50 ammunition can on the ground at left.",
+   "colors": "Gun dark parkerized grey (58,60,60), highlight (96,98,98), barrel (44,45,46); older photo shows a greener grey (92,94,84). Tripod worn olive-brown metal (92,84,68), highlight (128,118,98), feet rusty (104,78,56). Grips black (28,28,30), or brown wood (110,56,40) on old guns. Can olive (72,80,46). Belt brass (196,152,72), dark links, black/silver AP tips.",
+   "mustHave": [
+    "Long heavy bare barrel, nearly half of the gun",
+    "Short perforated support with large round holes",
+    "Long plain box receiver",
+    "M3 tripod: one short front leg and two long trail legs with traversing bar",
+    "Belt from a can on the LEFT, charging handle on the RIGHT"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/M3_tripod",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9a/Machine_gun_M2_1.jpg (photo viewed)",
+    "https://commons.wikimedia.org/wiki/File:PEO_Browning_M2E2_QCB_(c1).jpg (level side photo viewed, proportions measured)",
+    "https://www.gd-ots.com/wp-content/uploads/2017/11/M2HB-50-Caliber-Heavy-Machine-Gun.pdf"
+   ],
+   "uncertain": [
+    "Proportions measured on an M2E2 (slotted flash hider and quick-change barrel); the classic M2HB has a plain muzzle.",
+    "The gun can be set for left or right feed; left feed with right-hand charging handle is the usual ground arrangement, not stated by the sources fetched.",
+    "Receiver width and exact leg split are inferred."
+   ]
+  },
+  {
+   "name": "Mk19",
+   "realSystem": "Mk 19 Mod 3 40 mm grenade machine gun in its cradle on the M3 tripod, 40 mm ammunition can in a green bracket on the left.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Square riveted steel plate does not exist; the real mount is the M3 tripod (same base as the M2).",
+    "The barrel is drawn as a thick ribbed sleeve; the real one is a smooth, slim, stepped tube with a longer cylindrical slotted flash suppressor.",
+    "The receiver is drawn almost square; the real one is a long box about half of the gun.",
+    "Can position is right (left side) but it needs the open green bracket and visible 40 mm rounds at the feed throat."
+   ],
+   "dimensions": "Overall 1090-1095 mm (43.1 in), barrel 413 mm (16.25 in), width 240.4 mm (9.46 in), height 199 mm (7.8 in), 35.2 kg. M3 tripod 1562 mm wide, 1930 mm long. Fractions from the MUZZLE scaled from a side photo: flash suppressor 0-0.14, bare barrel 0.14-0.42, receiver 0.42-0.93, grips 0.93-1.00. Pivot not visible in the photo.",
+   "topView": "Muzzle east. From rear: two vertical spade grips on short arms, total width about that of the receiver; receiver box 0.07-0.58 of L, width about 0.15-0.18L (240 mm quoted overall width includes projections); over its front half sits a wider angular top cover with chamfered corners and a central raised ridge; rear sight leaf folded behind the cover; two charging handles, one on EACH side, as short stubs with a slot running along the side; feed throat at the front LEFT corner (north/top) with 2-3 gold-nosed 40 mm rounds visible; barrel 0.58-0.86, smooth, width 0.05L, one step; flash suppressor 0.86-1.00, width 0.065L with 3-4 lengthwise slots. The can: a rectangular olive box on the LEFT alongside the receiver front, long side parallel to the gun, about 0.33L long, held in a green bracket with triangular cut-outs. It rotates with the gun.",
+   "baseTopView": "Identical to the M2 base: M3 tripod, one short leg north, two long trail legs south about 28-30 degrees off centre, spade feet, traversing bar and T&E. The two can share one drawing function. A spare 40 mm can on the ground may differentiate it.",
+   "colors": "Gun near-black grey (48,46,46), highlight (88,86,86). Flash suppressor (36,36,38). Bracket bright olive green (62,92,56), can dark olive (48,54,44). Round noses gold (206,164,84), cases (170,130,70). Tripod worn olive-brown (98,90,72).",
+   "mustHave": [
+    "Short slim barrel with long slotted cylindrical muzzle",
+    "Long bulky receiver with wide chamfered top cover",
+    "Green can and bracket on the LEFT with gold 40 mm rounds",
+    "M3 tripod instead of a plate",
+    "Spade grips and a charging handle on both sides"
+   ],
+   "sources": [
+    "https://upload.wikimedia.org/wikipedia/commons/4/43/MK19-02.jpg (photo viewed, left side on M3 tripod)",
+    "https://en.wikipedia.org/wiki/Mk_19_grenade_launcher",
+    "https://navweaps.com/Weapons/WNUS_40mm_Mortar_mk19.php",
+    "https://en.wikipedia.org/wiki/M3_tripod"
+   ],
+   "uncertain": [
+    "Top view inferred from one oblique left-side photo.",
+    "Pivot position along the gun not sourced; placing it near the front third of the receiver (about 0.50-0.60 from the muzzle) is a guess.",
+    "One search query figure of 13.4 in width could not be confirmed; Wikipedia gives 9.46 in."
+   ]
+  },
+  {
+   "name": "Mk44",
+   "realSystem": "Mk44 Bushmaster II 30x173 mm chain gun in an unmanned medium-calibre remote turret of the Kongsberg MCRWS/MCT-30 type: gun between two trunnion arms, one 76-round linkless magazine box on each side.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Barrel extremely short. The real gun is 3.4 m long and 79% of it lies ahead of the receiver.",
+    "Rear spade grips on an automated 30 mm cannon: the Mk44 has none.",
+    "Loose cartridge belts sticking out into the air on both sides; the real dual feed comes from two closed magazines.",
+    "The sleeve is drawn with ribs; the real one is a smooth recoil sleeve with a row of round holes, then a long tapering fluted barrel and a cylindrical muzzle brake.",
+    "Square riveted plate with two ammo cans is generic; the real interface is a circular bearing ring."
+   ],
+   "dimensions": "Mk44: overall 3405 mm; Mk44S manufacturer drawing 3430 mm overall, receiver 710 mm, rear to end of front sleeve 1705 mm, gun width 342.9 mm, height 392 mm. Magazine units per side 1021 x 442 x 378 mm (long side is transverse to the gun). Remote turrets of this class sit on a 1 m bearing (stated for the Moog RIwP); another uncrewed Mk44 turret is about 2 m wide. MCT-30 overall width NOT FOUND. Trunnion axis, from the layout drawing, just ahead of the receiver: roughly 800-1000 mm from the rear, so about 70-75% of the gun is ahead of the pivot.",
+   "topView": "Rotates as one unit, muzzle east. Centre: transverse green rotor cylinder (axis N-S) about 700-900 mm long and 350-450 mm across, held between two thick trunnion arms. On each side, left and right, a rectangular magazine box with its long side transverse, 1021 x 442 mm, flat lid with a loading tray panel and bolts. Total width about 2.0-2.3 m (inferred). Gun on the axis: receiver block 710 x 343 mm behind the rotor, with a motor cylinder on it; ahead of the rotor a smooth sleeve about 1000 mm long and 150-180 mm wide with 5 round holes in line and a thinner recoil cylinder lying on top; then a tapering barrel about 1650 mm long, about 90 mm falling to 60 mm, with a few lengthwise flutes; muzzle brake, a slightly wider cylinder about 120 mm long with two side slots. Add one boxy electro-optical sight with a dark blue-green window beside the gun. Use a MUZZLE override (for example front 1.5 / rear 0.7 cells).",
+   "baseTopView": "Circular steel ring about 1.0-1.2 m across with evenly spaced bolts, on a simple plain foundation. No ammo cans, no steps. The foundation shape is free, because the real ring is bolted to a vehicle roof; a round or chamfered low plinth with a power cable is the most neutral.",
+   "colors": "Turret armour NATO green (82,96,68), highlight (116,130,96), shadow (48,58,42). Gun receiver dark green-grey (54,72,62). Sleeve (72,70,64). Barrel blued black (38,40,46), highlight (84,88,98). Muzzle brake lighter steel (120,120,122). Sight glass (40,84,92).",
+   "mustHave": [
+    "Very long thin tapering barrel with muzzle brake",
+    "Smooth sleeve with 5 round holes in a row",
+    "Two transverse magazine boxes, left and right",
+    "Compact unmanned turret with one optical sight",
+    "Round bolted ring as base"
+   ],
+   "sources": [
+    "https://cdn.northropgrumman.com/-/media/wp-content/uploads/Mk44S-30-40mm-Bushmaster-Chain-Gun.pdf?v=1.0.0 (dimensioned drawing viewed)",
+    "https://www.navweaps.com/Weapons/WNUS_30mm_BushmasterII.php (photo viewed)",
+    "https://ndia.dtic.mil/wp-content/uploads/2012/armaments/Thursday14121hearn.pdf (turret layout drawings viewed)",
+    "https://www.moog.com/content/dam/moog/literature/sdg/defense/moog-reconfigurable-integrated-weapons-platform-datasheet.pdf (viewed)",
+    "https://lockheedmartin.com/content/dam/lockheed-martin/uk/documents/A4_%20Saudi%20Arabia%20Uncrewed%20Turret_APPROVED.pdf (2 m width, seen only as a search excerpt)"
+   ],
+   "uncertain": [
+    "The def names only the gun and an automated mount; the turret choice is a proposal.",
+    "The layout drawing omits the outer armour; the production MCT-30 shell covers part of these parts and no top view of it was found.",
+    "Sight side, total width and trunnion position are inferred.",
+    "Mk44S drawing used for the segment lengths; the plain Mk44 differs by about 25 mm overall."
+   ]
+  },
+  {
+   "name": "TOW",
+   "realSystem": "BGM-71 TOW on the ground tripod launcher (M220 family) with the M41 ITAS sight, as photographed in Afghanistan. The older M220A2 has the same tube, traversing unit and tripod with a smaller sight on the same side.",
+   "verdict": "redo",
+   "currentProblems": [
+    "The sight box is on the gunner's RIGHT (south). In the photo it is on the LEFT, and the gunner kneels on the left behind it.",
+    "A second olive tube with straps rides on the left; the launcher holds one tube only.",
+    "Dark circles at both ends look like openings on the roof. From above only the rim at the front and rear edge shows.",
+    "The tube has one uniform diameter; the real one has a slim rear missile container and a visibly thicker front launch tube.",
+    "Wide spade bar at the rear; the real control knobs are small and under the sight, at the traversing unit.",
+    "Tripod too light: real legs are thick tubes. The large grey block at the south foot does not exist."
+   ],
+   "dimensions": "Missile diameter 152 mm, length 1.16-1.17 m with probe folded. Launcher weight about 204.6 lb with TOW 2 modifications. Launch tube length, tube diameter and tripod span NOT FOUND in reachable sources. Fractions of the complete tube scaled from the photo (perspective, approximate), from the REAR: container rear rim 0-0.03; brown band at about 0.17; traversing unit/trunnion at 0.35-0.42; yellow marking at about 0.60; thicker front section from about 0.72 to 1.00, about 1.15-1.2 times the container diameter. Tube length to diameter about 9:1.",
+   "topView": "Muzzle east. One long straight tube on the axis: rear container cylinder with a dark rear rim, one reddish-brown ring band at 0.17, one small yellow band at 0.60, conical step to the thicker front launch tube at 0.72, slightly flared front rim. Pivot at about 0.38 from the rear, at the traversing unit: a round-ended yoke clamping the tube, with a large round trunnion cap projecting on the RIGHT (south/bottom). On the LEFT (north/top), beside and above the tube at the pivot, the big ITAS box: rectangle about 0.25 of tube length by 1.5-2 tube diameters, cooling fins, dark window on its EAST face only, black rubber eyepiece projecting WEST toward the gunner. The photo also shows a flat position-attitude bar over the sight, running fore-aft with a round disc at each end (optional but a good mark). Two small black control knobs under the sight at the rear left.",
+   "baseTopView": "Front points north. Three thick olive tubes at roughly 120 degrees from a round hub, one pointing forward, tapering toward small pointed or plate feet, with thin struts from hub to mid-leg. Beside it, on the ground at the right rear, one dark green rectangular box with rounded corners and connectors on the lid (fire control/battery box), black cable to the hub. Optional spare missile container lying next to it.",
+   "colors": "Launch tube and traversing unit green (82,100,82), highlight (120,138,116), chips (52,58,52). Missile container olive-brown (96,90,62). Band brown (150,92,66). Yellow marking (222,196,40). ITAS box (70,78,58). Eyepiece (24,24,30). Window (40,60,84). Tripod (70,84,74). Fire-control box (74,86,80).",
+   "mustHave": [
+    "Single long tube, slim rear and thicker front",
+    "Big sight box on the LEFT with eyepiece to the rear",
+    "Round trunnion cap on the right",
+    "Brown and yellow bands on the container",
+    "Heavy three-leg tripod with green electronics box and cable"
+   ],
+   "sources": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/68/Hires_090509-A-4842R-001a.jpg (photo viewed)",
+    "https://en.wikipedia.org/wiki/BGM-71_TOW",
+    "https://www.globalsecurity.org/military/library/policy/army/fm/23-34/Ch1.htm (component list seen as search excerpt; page itself refused access)"
+   ],
+   "uncertain": [
+    "All proportions come from one right-side photo with perspective; no overhead photo or dimensioned drawing found.",
+    "Orientation of the tripod's front leg relative to the target not confirmed.",
+    "The label says only BGM-71 TOW launcher; ITAS (modern) versus the older optical sight is a choice."
+   ]
+  },
+  {
+   "name": "M252",
+   "realSystem": "M252 81 mm mortar: M253 cannon with cone-shaped blast attenuator device (BAD), M177 mount (offset bipod), M3A1 round baseplate.",
+   "verdict": "redo",
+   "currentProblems": [
+    "The baseplate is a huge disc with 8 radial lines, filling the tile. The real plate is a small round dish with FOUR cut-outs, four spokes and a central socket.",
+    "The muzzle is plain; the real one has a wide funnel-shaped BAD, its best recognition mark.",
+    "The lower half of the barrel should have dense cooling fins; none are drawn.",
+    "The pivot is in the middle of the barrel. The real mortar turns about the ball in the baseplate, with the whole barrel ahead of it. It needs a MUZZLE override with almost nothing behind the pivot.",
+    "The bipod is drawn as two long thin lines opening toward the REAR from mid-barrel. The real legs stand ahead of the clamp and spread sideways, with round feet.",
+    "The sight is on the right (south); in the photo it is on the LEFT, with the traverse handwheel on the RIGHT.",
+    "Grey steps and two .50-type ammo cans do not belong; use 81 mm rounds or their containers."
+   ],
+   "dimensions": "Cannon length 1270 mm (50 in; another source says 1422 mm, 56 in). Weights: cannon 35 lb, mount 27 lb, baseplate 29 lb. Baseplate diameter NOT FOUND for the M3A1 (one table garbles the M3 as 20 'meter', probably 20 in = 508 mm). Scaled from photos and the manufacturer CAD views, fractions from the BREECH: ball and socket 0-0.05, finned section 0.07-0.45, clamp collar at about 0.48, smooth tube to 0.82, retaining collar 0.82-0.90 (about 1.25 x tube diameter), flared cone 0.90-1.00 opening to about 1.5 x tube diameter. In use the barrel is steeply elevated, so the true plan view is foreshortened to about half; drawing it at 45-55 degrees (0.6-0.7 of length) is a readable compromise.",
+   "topView": "Muzzle east, pivot = ball at the breech. From rear: small round ball in the socket; tapered breech; black tube with fine transverse fin lines over the lower half; at mid-length the clamp with two short parallel shock-absorber cylinders along the tube; a transverse traversing screw housing across the tube, handwheel at its RIGHT (south/bottom) end; sight unit on a bracket at the LEFT (north/top), a small olive block with a round eyepiece; smooth upper tube with one or two thin rings; thicker collar; flared cone. Here the bore may be seen: because the tube points up, a dark ellipse at the muzzle is correct from above, unlike on horizontal launchers. Bipod under and ahead of the clamp: two legs spreading left and right, slightly forward, unequal in look on the M177 (one straight leg, one short offset leg), each ending in a round disc foot. The bipod rotates with the barrel.",
+   "baseTopView": "Only the round baseplate, centred on the pivot: diameter about 40-45% of the barrel's true length (assuming about 20 in). Broad flat rim with a raised circular rib, inner ring, FOUR rounded triangular cut-outs with ground visible (transparent), four spokes in an X with short raised ribs at their outer ends, central socket ring with dark hole. Beside it a small stack of 81 mm rounds (olive body, yellow marks, silver fins) or tubes. No steps.",
+   "colors": "Cannon black (34,35,38), highlight (84,86,92), fin lines (18,18,20). Mount dark steel (62,64,62) with worn silver (150,150,148). Sight olive (72,84,60). Baseplate green (92,122,86), highlight (128,156,118); older finish brown-olive (100,86,56) with aluminium scratches (190,186,176). Rounds olive (78,80,46), charges cream (236,222,150), fins (196,198,200).",
+   "mustHave": [
+    "Funnel-shaped muzzle cone",
+    "Finned lower half of the barrel",
+    "Round baseplate with four cut-outs at the breech, pivot there",
+    "Bipod with disc feet ahead of mid-barrel",
+    "Sight LEFT, handwheel RIGHT"
+   ],
+   "sources": [
+    "https://ndia.dtic.mil/wp-content/uploads/2014/armaments/Wed16544Smith.pdf (CAD views of cannon, photos of M177 mount and 81 mm baseplates, viewed)",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/USMC-090504-M-1012C-001.jpg (photo from behind and above, viewed)",
+    "https://en.wikipedia.org/wiki/M252_mortar",
+    "https://man.fas.org/dod-101/sys/land/m252.htm"
+   ],
+   "uncertain": [
+    "Baseplate diameter unconfirmed.",
+    "The baseplate slide shows two plates without captions; the ribbed brown one is taken as the older M3A1 and the plain green one as its lighter successor.",
+    "Bipod leg angles in plan are inferred.",
+    "Moving the pivot to the breech changes muzzle distance; the in-game effect needs checking by whoever edits the def."
+   ]
+  },
+  {
+   "name": "Hydra",
+   "realSystem": "Label checked: 'B-8 rocket pod (S-8 80mm)', so B-8V20 helicopter pod, 20 tubes, on an improvised powered pedestal. The same texture serves 'APKWS rocket battery' (guided 70 mm). They NEED SEPARATE ART: a Russian round pod cannot fire 70 mm APKWS. For APKWS use a real surface launcher, the Arnold Defense MLHS (23-tube flat box), as new files such as APKWS_Base/_Top/_Icon, and repoint the building, gun and icon paths.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Seven tube mouths are drawn as circles on the ROOF; from above the openings are on the front face and cannot be seen.",
+    "Seven tubes instead of twenty; wrong number for the B-8V20.",
+    "Body is a grey rectangle with a dark square head and a yellow stripe; the real pod is a smooth light-grey drum whose front third is a bundle of exposed parallel tubes.",
+    "Octagon base with square socket and grey boxes is generic and not from any real mount.",
+    "One texture is shared by two unrelated weapons (80 mm Russian unguided and 70 mm US guided).",
+    "The texture name Hydra is also misleading: Hydra 70 is the US 70 mm rocket, not the S-8."
+   ],
+   "dimensions": "B-8V20: length 1793 mm (manufacturer sheet; other tables 1700 mm), diameter 521 mm, 20 tubes of 80 mm, empty 100 kg, loaded 342 kg; tubes arranged 7 inner and 13 outer. Ratio 3.4:1. Exposed tube section about one third of the length (photo, perspective). MLHS for APKWS: length 1892.3 mm, width 650.2 mm, height 243.8 mm, 23 tubes of 70 mm, empty 83.9 kg. Ratio 2.9:1. Alternatives: LAND-LGR4 Fletcher 4 tubes, 1892 x 203 mm; LAU-131 A/A 7 tubes, 1806 x 257 mm. M260 size NOT FOUND. Mount dimensions and pivot for a ground B-8: NOT FOUND.",
+   "topView": "B-8V20, muzzle east. Rear about 0-0.65 L: smooth sheet-metal drum, full width 0.29 L, cylinder shading (light along the axis, dark at the edges), slight taper at the rear end, one or two thin seam rings, two suspension lugs and a connector on the spine, small RED stencil number. Front 0.65-1.00: a step to the exposed bundle: 5-6 parallel tubes seen from above, each about 0.05 L wide, separated by dark grooves, bundle a little narrower than the drum; front edge scalloped because each tube ends separately, with only a thin dark crescent at each tube end to hint the opening. Pivot near mid-length. A simple trunnion yoke arm on each side at the pivot, left and right symmetrical.\nMLHS for APKWS, muzzle east: flat rectangular box 2.9:1 with small rounded corners, plain roof with rows of tiny rivets along the edges and across at about one third and two thirds, black stencil line across the roof near the FRONT edge (the real text is NO STEP) and other small stencils; front edge a thin darker strip with 8 shallow notches for the top row of tubes (rows read as 8, 7 and 8). No circles on the roof. Trunnion yoke at both sides, a small sight or laser designator box on one side.",
+   "baseTopView": "No standard ground mount exists for either as a documented product found here. B-8: simple welded pedestal: round turntable ring about 0.5-0.6 m across on an X or H frame of steel beams with four small pads, cable to the pod; no octagon. MLHS: round bolted bearing ring on a square low pallet or container-roof style plate, one electronics box with cable. The two bases should differ in shape and colour.",
+   "colors": "B-8V20 aluminium grey (158,154,146), highlight (196,192,184), shadow (100,96,90); tubes (140,134,122) with dark grooves (52,48,44); stencil red (176,62,44). MLHS desert tan (196,160,104), side shadow (168,120,92), rivets (130,100,62), stencil black (40,36,30). B-8 frame dark green-grey (78,84,72); MLHS frame tan (170,142,98).",
+   "mustHave": [
+    "B-8: round light-grey drum with exposed parallel tubes at the front third",
+    "B-8: scalloped front edge, no circles on the roof",
+    "B-8: small red stencil and spine lugs",
+    "APKWS: wide flat tan box with rivets, notched front edge and black stencil",
+    "Different base and silhouette for each of the two buildings"
+   ],
+   "sources": [
+    "https://www.yugoimport.com/sites/default/files/documents/2023-12/B-8V20%20LANSER%20S8%20eng..pdf (sheet and photo viewed)",
+    "https://weaponsystems.net/system/183-80mm S-8 (search excerpt)",
+    "https://arnolddefense.com/wp-content/uploads/2023/06/MLHS.pdf (sheet and picture viewed)",
+    "https://arnolddefense.com/?p=139 (LGR-4 page; front-face photo viewed)",
+    "https://arnolddefense.com/product/lau-131-a/ (search excerpt)",
+    "https://www.moog.com/content/dam/moog/literature/sdg/defense/moog-reconfigurable-integrated-weapons-platform-datasheet.pdf (viewed; lists APKWS among turret payloads)"
+   ],
+   "uncertain": [
+    "No source or photo for a ground-mounted single B-8 pod was found, so its base is a plausible design, not a copy of a real mount.",
+    "The label says B-8, not B-8V20; the longer B-8M1 (about 2.76 m, same diameter) has a more streamlined shape. B-8V20 is chosen as the 20-tube helicopter pod.",
+    "Rear end shape and lug positions of the B-8V20 are inferred from a front three-quarter photo.",
+    "MLHS is one of several real APKWS surface launchers; the def names none. Its 23 cells exceed the def's burst of 6, which is only a gameplay value."
+   ]
+  },
+  {
+   "name": "TacticalLauncher",
+   "realSystem": "M270 MLRS launcher-loader module (LLM) on the M993 tracked carrier, loaded with two single-round ATACMS pods. Def label: 'M270 launcher (ATACMS)'. Textures: TacticalLauncher_Base, Top0, Top1, Top2 (missiles left).",
+   "verdict": "redo",
+   "currentProblems": [
+    "Two bare white missiles with fins lie on open rails; on the real launcher the ATACMS is never visible, it stays inside a closed pod in an armoured box",
+    "Base is an invented concrete pad with yellow/black hazard strips, round turntable and four corner jacks; the M270 is a tracked vehicle without outriggers",
+    "The small cabin at the south edge and the grey hydraulic bar do not exist on the real launcher",
+    "No armoured cage, no twin boom frames, no tracks"
+   ],
+   "dimensions": "Vehicle 6970 mm long x 2970 mm wide x 2590 mm high. Launch pod 4013 x 1041 x 711 mm, two side by side. ATACMS 3980 mm x 610 mm. Measured on the plan drawing (total length 598 px = 6970 mm): cab/hull front 28%, boom and engine-deck zone 18% (about 1.2 m), closed cage roof 54% (about 3.74 m). Rotating part = cage + booms, about 4.98 m long x about 2.97 m wide (ratio about 1.7:1). Pivot: turntable near the rear of the vehicle, under the centre-to-rear of the cage (exact offset not sourced).",
+   "topView": "Muzzle end (EAST) is the end with the booms. Front to rear, total length 100%: (1) 0-25%: two open rectangular boom frames side by side, each with a thick outer beam, a front cross-bar and a shared double beam on the centreline. Through the two windows one sees the pod front edge and shadow. (2) 25-100%: plain flat rectangular armoured roof over the full width, rivet line along every edge, one long narrow raised strip on the centreline (83% of the roof length, 10% of the width) between two rivet rows, small bolt groups near the corners. No holes and no circles on the roof. The part is left/right symmetric; one bay each side of a solid central spine. Ammo states: show each bay ONLY in its boom window, right behind the front bar, as a thin strip about 4-5% of the length: loaded = olive pod front edge with small olive caps (the ATACMS pod front imitates the six-tube rocket pod), fired = dark opening. Top2 both loaded, Top1 one bay dark, Top0 both dark. For readability the olive pod top may show in the window when loaded. Suggested sprite size: about 225 x 132 px of 256.",
+   "baseTopView": "M993 tracked carrier seen from above, shortened to fit 3x3 cells: green rectangular hull, dark track strips with cross pads along both long sides, wedge-shaped armoured cab at one end with three louvred windshields in a row, one roof hatch and an antenna on each side, radiator grilles on the engine deck behind the cab, round turntable ring toward the rear. The ring must be at the image centre because the game rotates the top about it. No concrete, hazard strips, jacks or crew cabin.",
+   "colors": "CARC green (74,92,66), highlight (104,134,106), shadow (50,63,46); tracks (60,60,62) with rusty brown pads (95,75,60); windows (30,35,38); dark bay (22,24,22). Tan alternative (150,135,105).",
+   "mustHave": [
+    "Flat closed armoured box roof with central raised strip",
+    "Two open boom frames projecting at the front",
+    "Two bays separated by a central spine, visible only at the front edge",
+    "Tracks along both sides of the base",
+    "Wedge cab with three windshields",
+    "Overall olive green, no white missiles"
+   ],
+   "sources": [
+    "https://www.the-blueprints.com/vectordrawings/show/4073/m270_mlrs/",
+    "https://en.wikipedia.org/wiki/M270_Multiple_Launch_Rocket_System",
+    "https://afvdatabase.com/usa/mlrs.html",
+    "Wikimedia Commons: M270 MLRS 190911-A-HE359-0085; IDF-MLRS-66-IndependenceDay 0055; MLRS-system.JPEG; Atacms mlrs 01"
+   ],
+   "uncertain": [
+    "The preview plan's width and length scales do not match, so width comes from the 2.97 m figure, not from the drawing",
+    "Turntable position relative to the cage is inferred from side views",
+    "What exactly shows through the boom windows from straight above is inferred from oblique photos",
+    "Which side the roof hatch is on was read from one drawing"
+   ]
+  },
+  {
+   "name": "TacticalMissile (TacticalMissile_Item, TacticalMissile_Projectile)",
+   "realSystem": "MGM-140 ATACMS. Variants by band: HE, Cluster (yellow), Thermobaric (orange), EMP (blue), Graphite (dark grey).",
+   "verdict": "redo",
+   "currentProblems": [
+    "White V-2-like missile; the real one is olive green overall",
+    "Large dark delta fins; the real tail fins are small, clipped and at the extreme tail",
+    "Black nozzle ball sticking out of the tail does not exist",
+    "The projectile is also borrowed by GMLRS and PAC-3, which are very different missiles"
+   ],
+   "dimensions": "Length 3980 mm, diameter 610 mm (about 6.5:1), fin span 1400 mm (about 2.3 diameters). Nose length about 30% of the total, estimated from photos.",
+   "topView": "Projectile points UP. Nose to tail: long pointed ogive nose (about 30%) flowing smoothly into a constant cylinder (about 70%), thin darker joint rings, white 'US ARMY' lettering reduced to a few light pixels along the body, small white bracket marks, flat tail. Four small swept, clipped fins at the last 10-12% of the length; from above draw one on each side plus a thin centre line for the upper one. Variant band = narrow ring just behind the nose. Item: the same missile lying on two short green cradle blocks (at about 30% and 75% of the length), not on a full-length bar.",
+   "baseTopView": "Not applicable (item and projectile).",
+   "colors": "Olive (75,85,65), highlight (105,116,90), shadow (48,55,42), markings (215,215,205), nozzle/tail rim (45,45,45).",
+   "mustHave": [
+    "Olive green body",
+    "Long ogive nose",
+    "Fat 6.5:1 body",
+    "Small clipped tail fins only at the extreme tail",
+    "Narrow variant colour band"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/MGM-140_ATACMS",
+    "Wikimedia Commons: Atacms mlrs 01",
+    "https://www.the-blueprints.com/vectordrawings/show/4073/m270_mlrs/"
+   ],
+   "uncertain": [
+    "Nose fraction and fin chord estimated from photos",
+    "The variant bands are a game convention, not real markings"
+   ]
+  },
+  {
+   "name": "MLRS",
+   "realSystem": "M142 HIMARS: launcher module with one six-round GMLRS pod on an FMTV 6x6 truck. Def label is 'M142 HIMARS' (gun 'HIMARS rocket pod'), NOT M270. Textures: MLRS_Base, MLRS_Top0 to Top6.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Six white tube mouths drawn as circles on the ROOF (2x3); real tubes lie horizontal and only the front edge shows their ends",
+    "Short square green box; the real module is about 1.7-1.9 times longer than wide, with a tapered front",
+    "'Cab' stuck on the south side of a square bed; the real base is a truck with an armoured cab at one end",
+    "No hoist booms, bright cylinder rods, pod frame or exhaust stack"
+   ],
+   "dimensions": "Vehicle about 7000 mm long (sources give 6.94 to 7.8 m) x 2400 mm wide x 3180 mm high. Pod 4013 x 1041 mm, six 227 mm tubes, 3 wide x 2 high. Measured on the plan (1505 px = 7000 mm, 4.65 mm/px): cab 0-25% of the length, exhaust and boxes 27-33%, boom-tip zone 33-42%, launcher 42.5-97%. Launcher module about 3.8 m long (4.4 m with boom tips) x 2.28 m wide. Pivot over the rear axles, under the module.",
+   "topView": "Front (EAST) is the TAPERED end with the boom tips. Outline: the outer side panels start narrower at the front and widen to full width over the first 25% of the length; rear end square. Across the width, symmetric from outside to centre: smooth sloped green panel; long bright steel hoist-cylinder rod lying lengthwise in a groove over the rear 60%; boom rail; then the open central cradle, 0.9-1.04 m wide (about 42% of the width), showing the top of the pod: THREE parallel olive tubes running lengthwise under a frame. Cross-bars over the tubes at about 13%, 65% and 73% of the length, and two rectangular hoist boxes side by side at 35-60%. Boom heads/cross-beam project slightly beyond the muzzle. A loop-shaped hose/hook at one rear corner. Ammo states: only on a thin front strip (about 5-6% of the length) between the boom heads: two rows of three tiny caps, olive = loaded, dark = fired. Top6 all olive, Top0 all dark. When the upper three are gone the tubes stay (they are part of the pod). Never circles on the roof. Suggested size: about 228 x 122 px of 256.",
+   "baseTopView": "FMTV 6x6 truck shortened to 3x3 cells: armoured cab across one end with two windshields, a roof hatch in the middle of the roof, five small orange marker lights along the front roof edge and side mirrors; curved exhaust stack and storage boxes right behind the cab; flat green chassis; black tyres just showing beyond the sides (one front axle, two close rear axles); round turntable at the image centre. No outriggers.",
+   "colors": "Green (84,98,66), highlight (110,126,84), shadow (56,66,44); steel rods (150,150,155); tyres (45,45,47); marker lights (220,130,40); glass (35,42,46); tube mouths fired (25,25,25).",
+   "mustHave": [
+    "Three long parallel tubes visible in the central cradle",
+    "Tapered front with projecting boom heads",
+    "Two bright hoist rods, one each side",
+    "Tube caps only as a thin front strip",
+    "6x6 truck base with cab at one end"
+   ],
+   "sources": [
+    "https://www.the-blueprints.com/vectordrawings/show/29239/m142_himars/",
+    "https://en.wikipedia.org/wiki/M142_HIMARS",
+    "https://designation-systems.net/dusrm/app4/mlrs.html",
+    "Wikimedia Commons: HIMARS - missile launched; USMC-090301-M-0000S-006; Swift Response 24 Rocket Reload Maneuver; HIMARS loading onto a C-17"
+   ],
+   "uncertain": [
+    "Overall length varies between sources (6.94, 7.0 and 7.8 m)",
+    "Side of the rear hose/hook read from a single drawing",
+    "The front cap strip is a readability device; from exactly above, a level pod would barely show its mouths"
+   ]
+  },
+  {
+   "name": "GMLRS (GMLRS_Item; new GMLRS_Projectile)",
+   "realSystem": "M31 GMLRS 227 mm rocket; item = the six-round launch pod container. Variants EMP (blue) and Graphite (dark grey).",
+   "verdict": "redo",
+   "currentProblems": [
+    "Item is a green box with round tube mouths drawn on its roof",
+    "MAS_Bullet_GMLRS, MAS_Bullet_GMLRS_EMP and MAS_Bullet_GMLRS_Graphite borrow TacticalMissile_Projectile (ATACMS); the real rocket is far slimmer and has nose canards. A new GMLRS_Projectile texture and texPath change are needed"
+   ],
+   "dimensions": "Rocket 3940 mm x 227 mm (about 17:1). The source lists one length/diameter entry for the whole M26-M31 family. Pod 4013 x 1041 x 711 mm (about 3.9:1 from above). Fin span not found.",
+   "topView": "Projectile points UP: very slim dart, about 17:1 (may be thickened to about 12:1 to stay visible), ogive nose of darker/reddish tone, four SMALL canards just behind the nose, long constant body, four small tail fins at the very tail. Item (pod seen from above): long open rectangular frame about 3.9:1 with THREE parallel olive tubes inside, 2-3 cross frames, thin diagonal braces, orange-brown corner blocks at the front, a small white stencil mark, and the caps only as a thin front edge. Variant colour as a narrow band across the tubes.",
+   "baseTopView": "Not applicable (item and projectile).",
+   "colors": "Tubes (70,80,58), highlight (98,110,82), frame (60,70,55), dust (130,120,95), corner blocks (165,95,50), stencil (220,220,210), rocket nose (95,65,50).",
+   "mustHave": [
+    "Slim 17:1 rocket",
+    "Small canards at the nose",
+    "Small tail fins",
+    "Pod shown as three parallel tubes in an open frame",
+    "No circles on the top face"
+   ],
+   "sources": [
+    "https://designation-systems.net/dusrm/app4/mlrs.html",
+    "https://en.wikipedia.org/wiki/M270_Multiple_Launch_Rocket_System",
+    "Wikimedia Commons: Swift Response 24 Rocket Reload Maneuver"
+   ],
+   "uncertain": [
+    "Fin and canard spans not found",
+    "M31-specific length not separately confirmed by the source",
+    "Nose tone read from photos"
+   ]
+  },
+  {
+   "name": "ICBMSilo",
+   "realSystem": "Minuteman III Launch Facility (LF) with the sliding launcher closure door, drawn OPEN. Textures ICBMSilo_Base, Top0 (empty), Top1 (loaded). Used by the Minuteman III HE/Cluster/Thermobaric/EMP and by the nuclear, W62 and W78 missiles.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Round yellow/black hazard ring and generic square slab; no such ring exists on a real LF",
+    "No closure door, rails or concrete apron, which are the identifying features",
+    "Missile shown as a white disc with an olive ring instead of a nose cone seen end-on",
+    "Wrongly reused for the Sarmat silo (see the SarmatSilo entry)"
+   ],
+   "dimensions": "Door over 90 t (another source 110 t) and 3.5 ft (1070 mm) thick. Launcher about 80 ft deep; upper equipment room 25 ft (7600 mm) inside diameter. Missile first-stage diameter 1680 mm, length 18.3 m. Apron about one slab diameter long (read from the Delta-09 map). Plan size of the door and exact inner launch-tube diameter not confirmed. Pivot = centre of the round tube.",
+   "topView": "The rotating part is a round tube mouth, so it must be drawn rotationally neutral. Outside to inside: off-white steel liner ring, a few dark blocks on the wall, shading to near-black. Top1 (loaded): missile centred, seen nose-on as concentric circles: bronze-brown metallic third-stage ring, dull grey-green nose cone, small bright tip; annular dark gap around it. Missile diameter about 45-50% of the drawn opening (estimate). Top0 (empty): liner fading to black, no missile. Avoid directional shadows because the sprite rotates.",
+   "baseTopView": "Rounded/teardrop concrete slab around the tube with a straight rectangular concrete apron leaving on ONE side to the image edge. On the apron two wide parallel steel rails plus a central toothed rail. The closure door, a thick HEXAGON-shaped concrete-and-steel cap, stands slid back on the rails, partly cropped by the frame, with its pale grey-blue steel plough-shaped leading edge toward the tube and a black rubber seal line. It slides; it is not hinged. Low concrete wing walls beside the opening. Small details on the slab: round personnel access hatch, two pale-blue pylon brackets, thin yellow alignment lines, gravel at the corners.",
+   "colors": "Concrete (150,145,135), door steel (165,185,185), worn door top (140,125,110), seal (30,30,30), rails (80,60,50), gravel (150,130,120), yellow lines (200,170,50), liner (225,222,210), missile bronze (130,100,70), nose (120,125,110).",
+   "mustHave": [
+    "Hexagonal sliding door in the open position",
+    "Two rails plus toothed centre rail on a concrete apron",
+    "Round tube with off-white liner",
+    "Missile nose seen end-on when loaded",
+    "No hazard ring"
+   ],
+   "sources": [
+    "https://minutemanmissile.com/launcherclosuredoor.html",
+    "https://www.nps.gov/mimi/",
+    "https://en.wikipedia.org/wiki/LGM-30_Minuteman",
+    "Wikimedia Commons: Delta-09 launch facility photos; Minuteman III in silo 1989"
+   ],
+   "uncertain": [
+    "Plan dimensions of the door were not found",
+    "Inner launch-tube diameter (a 12 ft figure) not confirmed",
+    "NPS dimensions were read from search excerpts; the full study page could not be opened",
+    "Door open while waiting is a gameplay choice; in reality it stays closed until launch"
+   ]
+  },
+  {
+   "name": "ICBM (ICBM_Item, ICBM_Projectile)",
+   "realSystem": "LGM-30G Minuteman III. Variants HE (red band), Cluster, Thermobaric, EMP, plus the nuclear, W62 and W78 defs that inherit the texture (correct: all are Minuteman III).",
+   "verdict": "redo",
+   "currentProblems": [
+    "Large tail fins; the Minuteman III has NO fins",
+    "Constant white body; the real missile is stepped, with a wider first stage",
+    "No stage joints, raceway or four first-stage nozzles"
+   ],
+   "dimensions": "Length 18300 mm, first-stage diameter 1680 mm (about 11:1). The upper stages are narrower; their widths were not sourced here.",
+   "topView": "Projectile points UP. Nose to tail: ogive shroud, narrower third/second-stage section with thin joint rings, short tapered interstage flaring out, wider first stage (about the rear 40%, estimated), short skirt, and four small nozzles just showing at the tail. A thin raceway strip runs along one side. No fins anywhere. Variant band = narrow ring behind the shroud. Item: the same missile resting on two short transport cradles.",
+   "baseTopView": "Not applicable (item and projectile).",
+   "colors": "Museum scheme: shroud and interstages dark brown-black (60,50,45), upper stages white (225,225,218), first stage green (140,160,80), nozzles (50,50,52). Operational look in silo photos: metallic grey-olive nose (120,125,110) and bronze third stage (130,100,70).",
+   "mustHave": [
+    "No fins",
+    "Wider first stage with a tapered interstage",
+    "Dark shroud, white upper stages, green first stage",
+    "Slim 11:1 body",
+    "Four small nozzles"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/LGM-30_Minuteman",
+    "https://minutemanmissile.com/",
+    "Wikimedia Commons: Minuteman III in silo 1989"
+   ],
+   "uncertain": [
+    "Stage length fractions estimated from photos",
+    "Colours differ between museum and operational missiles; the museum scheme reads better at small size"
+   ]
+  },
+  {
+   "name": "SarmatSilo and Sarmat (new textures: SarmatSilo_Base/Top0/Top1, Sarmat_Item, Sarmat_Projectile, Sarmat_RV)",
+   "realSystem": "RS-28 Sarmat in a modified R-36M type silo. Defs in the Rimatomics folder: MAS_Turret_SarmatSilo, MAS_Gun_SarmatSilo, MAS_Ammo_Sarmat, MAS_Bullet_Sarmat, MAS_Bullet_Sarmat_Warhead.",
+   "verdict": "redo",
+   "currentProblems": [
+    "All of them borrow Minuteman textures (ICBMSilo_Base/Top/Icon, ICBM_Item, ICBM_Projectile)",
+    "The Minuteman hexagonal sliding door would be wrong for a Russian silo once ICBMSilo is redrawn",
+    "MAS_Bullet_Sarmat_Warhead uses a complete ICBM for what is a bare re-entry vehicle"
+   ],
+   "dimensions": "Missile 35300-35500 mm x 3000 mm (about 11.8:1). R-36M type silo 5900 mm diameter x 39 m deep. Pivot = centre of the silo tube.",
+   "topView": "Projectile points UP: blunt rounded BLACK nose fairing, long constant-diameter white/light-grey cylinder with thin dark rings, dark tail with a short skirt, no fins. Item: the same missile on transport cradles. Re-entry vehicle: a plain smooth dark cone with a slightly rounded tip and flat base, no fins. Silo Top1: round tube with the black blunt nose and a white body ring centred, missile diameter about 50% of the silo opening (3.0/5.9 m). Top0: the same tube, dark and empty. Keep it rotationally neutral.",
+   "baseTopView": "Round concrete collar around the tube on a plain concrete/gravel pad. If a lid is drawn, a thick ROUND lid opened to one side; do not use the hexagonal door or the Minuteman rails.",
+   "colors": "Nose (30,30,32), body (220,222,220), rings (70,70,72), tail (50,50,52), RV (55,50,48), concrete (148,144,136), gravel (145,130,118).",
+   "mustHave": [
+    "Black blunt nose on a white body",
+    "No fins",
+    "Round silo distinct from the Minuteman LF",
+    "RV as a plain dark cone"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/RS-28_Sarmat",
+    "Wikimedia Commons: Sarmat-launch-still.jpg",
+    "https://nuke.fas.org/guide/russia/icbm/r-36m.htm"
+   ],
+   "uncertain": [
+    "Lid shape and opening direction not confirmed; the round lid comes from general knowledge",
+    "Re-entry vehicle shape is the generic cone; no photo of a Sarmat RV was found",
+    "Exact FAS page URL is recalled, the figures were read from FAS during the research"
+   ]
+  },
+  {
+   "name": "CruiseVLS",
+   "realSystem": "Mk 41 vertical launching system, four strike-length cells (as in the four-cell Mk 70 / Typhon launcher). Textures CruiseVLS_Base, Top0 to Top4; 2x2 building, top does not rotate.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Each hatch is split in the middle like a double door; the real hatch is a single-piece lid",
+    "No hinge/actuator housings and no exhaust uptake hatch between the rows",
+    "Brown-grey frame and dark lids instead of haze grey"
+   ],
+   "dimensions": "Eight-cell module deck 81.75 x 124.63 in (2076 x 3166 mm), two rows of four on either side of a common uptake. Canister base about 25 in square (635 mm). No rotation pivot.",
+   "topView": "Two rows of TWO square cells with a long narrow uptake hatch strip running between the rows. Each closed hatch: single square lid with rounded corners, smooth raised rim, rough anti-skid square in the middle (about 70% of the lid), a fat cylindrical hinge/actuator housing along the OUTER edge (about 70% of the lid width) with two lugs, small latch lugs on the opposite edge. Bolts in groups along the deck coaming. Small red placard strips. Ammo states: loaded = hatch closed; fired = hatch open, drawn as a thin lid standing on its hinge edge plus a square black opening with a black gasket and cream inner frame. Top4 all closed, Top0 all open.",
+   "baseTopView": "Haze-grey rectangular deck plate filling the 2x2 cells, with a raised coaming, a bolt row along the edge, and the uptake strip on the centreline. No round elements.",
+   "colors": "Haze grey (150,157,160), rim (165,172,175), anti-skid (120,125,130), shadow (95,101,105), gasket (25,25,27), inner frame (230,220,195), placard red (190,30,40), lid inner seal (205,85,50).",
+   "mustHave": [
+    "Single-piece square lids",
+    "Fat hinge/actuator cylinder on the outer edge of each lid",
+    "Narrow uptake hatch between the two rows",
+    "Haze grey with dark anti-skid squares",
+    "Open lid with black square cell when fired"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mark_41_vertical_launching_system",
+    "https://ukarmedforcescommentary.blogspot.com/2013/10/?m=1",
+    "https://wikipedia.com/wiki/Mk_70_Mod_1",
+    "https://www.navalnews.com/naval-news/2023/09/u-s-navy-and-army-mk-70-pds-stretch-their-wings/",
+    "Wikimedia Commons: US Navy 030303-N-3235P-503; Open VLS hatches on USS Hue City"
+   ],
+   "uncertain": [
+    "A 2+2 arrangement with an uptake is a crop of the eight-cell module; the internal layout of the four-cell launcher was not verified",
+    "Uptake strip width not sourced",
+    "In reality a hatch closes again after firing; leaving it open is the ammo indicator"
+   ]
+  },
+  {
+   "name": "CruiseMissile (CruiseMissile_Item, CruiseMissile_Projectile)",
+   "realSystem": "BGM-109 Tomahawk. Variants: Graphite, and HPM/CHAMP (purple band), whose real airframe is reported as the AGM-86 CALCM.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Projectile has a pointed cone nose; the real nose is rounded",
+    "Projectile wings are dark and swept; the real wings are straight, narrow and unswept",
+    "Item canister idea is right but generic: needs square ribbed-canister proportions"
+   ],
+   "dimensions": "Length 5560 mm (6250 mm with booster), diameter 518-520 mm (about 10.7:1), wingspan about 2670 mm (sources vary 2.59-2.70 m), i.e. about 48% of the length. Canister base about 25 in square (635 mm), length up to 264 in (6706 mm), about 10.5:1.",
+   "topView": "Projectile points UP: rounded blunt nose, constant cylinder, two straight UNSWEPT narrow wings at about mid-body, perpendicular to the body, with slight taper; tapered boat-tail; small cruciform tail fins at the end (one each side visible plus a centre line). Total span just under half the length. Purple or dark-grey variant band behind the nose. Item: one long square light-grey canister seen from above, transverse ribs at regular intervals, heavier end frames, variant band across the body. The aspect may be shortened to about 5:1 for readability.",
+   "baseTopView": "Not applicable (item and projectile).",
+   "colors": "Body (200,205,208), shadow (150,156,160), tail and fins (120,125,130), wings (175,180,184), canister (160,166,168) with ribs (125,131,134), HPM band (130,70,170).",
+   "mustHave": [
+    "Rounded nose",
+    "Straight thin mid-body wings",
+    "Small cruciform tail fins",
+    "Light grey body with darker tail",
+    "Item as a long ribbed square canister"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tomahawk_(missile_family)",
+    "https://ukarmedforcescommentary.blogspot.com/2013/10/?m=1",
+    "Wikimedia Commons: Tomahawk photos, incl. the USS Bowfin museum display"
+   ],
+   "uncertain": [
+    "Exact wing station along the body estimated from photos",
+    "Three versus four tail fins on Block IV not confirmed",
+    "CHAMP on the AGM-86 airframe is from memory, not checked; sharing the Tomahawk shape is acceptable because it is launched from the Mk 41 here"
+   ]
+  },
+  {
+   "name": "M777",
+   "realSystem": "M777 155 mm lightweight towed howitzer, in firing position. Textures M777_Base (carriage) and M777_Top (elevating mass).",
+   "verdict": "redo",
+   "currentProblems": [
+    "X of four equal legs with small pads; the real carriage has two long flat front stabilisers and two short rear trails with wide spades",
+    "No road wheels",
+    "Gun is a plain olive block with two grey bars; the four-tube cradle, equilibrators and recoil cylinder are missing",
+    "Muzzle brake is a plain block cut by the frame edge",
+    "Three brass shells: 155 mm projectiles are olive and use bagged/modular charges, not brass cases"
+   ],
+   "dimensions": "Firing length 10640-10700 mm, towed 9500-9710 mm; firing width 4350 mm (another page 3700 mm); travel width 2580 mm. Barrel 5080 mm by the figure found (39 calibres x 155 mm = 6045 mm, so that figure probably excludes part of the tube). Pivot near the rear: about 75-80% of the gun length lies ahead of it (estimate).",
+   "topView": "Front (EAST) to rear: wide double-baffle muzzle brake (about 2 barrel widths) with a small towing eye in front, fully inside the frame; bare slim barrel for about half of the total length, with a dark wrap band just ahead of the cradle; cross-plate yoke at the cradle front; open cradle of long parallel green tubes, from above one thick tube each side of the barrel, with perforated side frames; on top near the centreline one fat cylinder with a bolted end flange, running over the rear half; thick equilibrator cylinders with black corrugated bellows on both sides at the rear; small electronics box on top; dark steel screw breech at the very rear. Panoramic sight on the gunner's LEFT (north side when the sprite points EAST), handwheels on both sides. No crew shells on the rotating part. Because the pivot is the image centre, draw the gun with the breech just behind the centre and the muzzle at about 95% of the half-frame, or shorten the bare barrel.",
+   "baseTopView": "Low compact central body with a round traverse ring at the image centre. Two long flat front stabilisers splayed forward, slim and tapering toward their tips. Two short thick split rear trails, each ending in a flat rectangular spade clearly WIDER than the trail, with a blade edge. Two black road wheels with green rims, one each side of the body, tyres seen edge-on as dark rectangles. A few olive projectiles on the ground are optional. No round disc platform and no four equal legs.",
+   "colors": "CARC green (78,98,70), highlight (108,130,96), shadow (52,66,48), dark steel (50,52,54), bellows (30,30,32), tyres (42,42,44), projectiles olive (75,80,40) with a yellow mark (210,180,60). Tan alternative (190,165,130).",
+   "mustHave": [
+    "Long slim barrel with wide double-baffle muzzle brake",
+    "Cradle made of thick parallel green tubes",
+    "Fat recoil cylinder on top and black bellows at the rear",
+    "Two long front stabilisers and two short rear trails with wide spades",
+    "Two road wheels at the sides"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/M777_howitzer",
+    "FAS LW155 page (copy lw155.pdf)",
+    "BAE Systems M777 brochure (2017)",
+    "https://armyrecognition.com/ (M777 page)",
+    "Wikimedia Commons: M777 howitzer rear; Cabin of a C-17 with M777; M777 Light Towed Howitzer 1; Exercise Joint Viking 8872211"
+   ],
+   "uncertain": [
+    "No true plan drawing was found: proportions of carriage and cradle are inferred from oblique photos",
+    "Firing width differs between sources (4.35 and 3.7 m)",
+    "The 5.08 m barrel length conflicts with L/39",
+    "The real carriage traverses only 400 mils each side; full rotation is a game concession"
+   ]
+  },
+  {
+   "name": "Interceptor",
+   "realSystem": "MIM-104 Patriot launching station M903 (M901 family) on the M860 semi-trailer, four single-round PAC-3 MSE canisters. Textures Interceptor_Base, Top0 to Top4.",
+   "verdict": "redo",
+   "currentProblems": [
+    "2x2 white windows drawn on the ROOF of a square box, in front and rear rows; the canisters are long boxes and their covers are only at the muzzle end",
+    "Four diagonal struts radiate from the centre; the real outriggers are two on each side of a long trailer",
+    "Grey ram and radiator box are invented",
+    "No trailer, tandem wheels or front generator"
+   ],
+   "dimensions": "M901 station 12200 mm long x 2600 mm wide x 3900 mm high (M903 width 2870 mm, height 3500 mm). PAC-2 canister 6100 x 1090 x 990 mm. MSE missile about 5200-5300 mm x about 290 mm. Traverse +/-110 deg. Turntable over the twin rear axles, near the rear of the trailer; pivot under the rear half of the canisters.",
+   "topView": "Front (EAST) = raised muzzle end. FOUR long narrow square-section boxes side by side, parallel, small gaps between them, together about 2.1-2.3 times longer than wide. Each box: 5-6 transverse ribs, stiffer end frames, small blue/black strut fittings at both ends. Ammo state only at the muzzle end as a thin foreshortened strip (about 5-6% of the length) per box: intact flat cover (light tan or green) = loaded, dark opening = fired. Top4 all intact, Top0 all dark. Behind the rear end: bundle of black cables, and a small round mast foot at one rear corner. A narrow edge of the green launcher platform and two elevation struts show at the sides of the front half. No windows or circles on top.",
+   "baseTopView": "M860 semi-trailer shortened to 3x3 cells: long narrow green deck, round turntable at the image centre over the twin rear axles (dark tyres in pairs at each side), electronics boxes ahead of the turntable, narrower gooseneck at the front with the generator box (louvred grille), and four outriggers, two on each side near front and rear, ending in round pads. No struts radiating from the centre.",
+   "colors": "Green (72,90,62), highlight (100,120,86), shadow (48,60,42); canisters tan (200,175,130) with ribs (165,142,102), or green; strut fittings (90,130,170); pads and cables (32,32,34); tyres (44,44,46).",
+   "mustHave": [
+    "Four long parallel ribbed canisters",
+    "Covers only on the thin muzzle edge",
+    "Trailer with twin rear axles",
+    "Two outriggers each side with round pads",
+    "Generator box at the front of the trailer"
+   ],
+   "sources": [
+    "https://armyrecognition.com/military-products/army/air-defense-systems/air-defense-vehicles/m901-launcher-unit-patriot",
+    "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+    "FM 44-100-2 chapter 5 (theblackvault copy)",
+    "https://www.the-blueprints.com/ (M901 Patriot side views)",
+    "Wikimedia Commons: PATRIOT LAUNCHER.png; Patriot battery Romania 1 and 2; Patriot PAC-3 MSE SIAF-2022"
+   ],
+   "uncertain": [
+    "Four canisters abreast in one layer is read from one photo; other loads stack them two high",
+    "MSE canister outer dimensions not found",
+    "Elevation about 38 deg is not sourced",
+    "Side of the data-link mast not confirmed",
+    "Only side views and photos were available, no plan drawing"
+   ]
+  },
+  {
+   "name": "Interceptor item and projectile (Interceptor_Item; new Interceptor_Projectile)",
+   "realSystem": "PAC-3 MSE interceptor; item label says it is in its launch canister.",
+   "verdict": "redo",
+   "currentProblems": [
+    "Item is a green box with a white window on the top face",
+    "MAS_Bullet_Interceptor borrows TacticalMissile_Projectile (ATACMS); a new Interceptor_Projectile texture and texPath change are needed"
+   ],
+   "dimensions": "Missile about 5200-5300 mm x about 290 mm (about 18:1). Canister outer size not found. Fin span not found.",
+   "topView": "Projectile points UP: slim body, sharp ogive nose, ring of small dark dots (attitude motors) just behind the nose section, long low-aspect-ratio fixed fins at mid-body to rear, four small clipped control fins near the tail. It may be thickened to about 11:1 for the (0.6,1.2) draw size. Item: one long square canister from above with 5-6 transverse ribs, heavier end frames, small blue fittings; the front cover shows only as a thin end strip.",
+   "baseTopView": "Not applicable (item and projectile).",
+   "colors": "Missile olive (70,80,60) with a lighter nose (150,150,140), dots (30,30,30); canister tan (200,175,130), ribs (165,142,102), fittings (90,130,170).",
+   "mustHave": [
+    "Very slim missile with sharp nose",
+    "Ring of attitude-motor dots behind the nose",
+    "Mid-body fins plus small tail fins",
+    "Item as a ribbed long canister"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+    "Wikimedia Commons: Patriot PAC-3 MSE SIAF-2022"
+   ],
+   "uncertain": [
+    "Exact diameter and fin spans not confirmed",
+    "Fin stations along the body estimated from photos",
+    "Nose colour estimated"
+   ]
+  },
+  {
+   "name": "RailgunHeavy",
+   "realSystem": "BAE 32 MJ electromagnetic railgun launcher, Dahlgren test installation.",
+   "verdict": "keep",
+   "currentProblems": [
+    "None clear: redrawn on 29 Dec from Dahlgren photos and accepted by the owner. This audit only compared the sprite with that description; no new photo comparison was made"
+   ],
+   "dimensions": "Not re-researched. Muzzle energy 32 MJ. Texture 512 px, draw size 5.0.",
+   "topView": "Keep as is: light cylindrical containment, black barrel, copper rings.",
+   "baseTopView": "Keep as is: mount with blue capacitor banks.",
+   "colors": "Keep the current ones: light grey cylinder, black barrel, copper rings, blue capacitors.",
+   "mustHave": [
+    "Light cylindrical launcher body",
+    "Black barrel",
+    "Copper rings and blue capacitors"
+   ],
+   "sources": [
+    "Project file: MountedArmsStrategic/Docs/DECISIONS.md (redraw of 29 Dec)"
+   ],
+   "uncertain": [
+    "No independent check against new photos in this pass"
+   ]
+  },
+  {
+   "name": "HVP (HVP_Item, HVP_Projectile)",
+   "realSystem": "BAE Hyper Velocity Projectile, electromagnetic railgun version with its sabot and armature.",
+   "verdict": "adjust",
+   "currentProblems": [
+    "Copper bands and a copper sabot block; the real railgun package has a silver aluminium sabot and armature",
+    "Item reads as two small rockets on a bar rather than a sabot-encased dart"
+   ],
+   "dimensions": "Launch package 26 in (660 mm), flight body 24 in (610 mm); 40 lb and 28 lb. Body diameter not sourced.",
+   "topView": "Projectile points UP: a plain slender cone-dart, widening steadily from a sharp tip to the tail, with four small tail fins (one each side visible); no sabot, no copper, since the sabot petals separate after the muzzle. Item: the dart held in a skeletal silver sabot, with four thin transverse bore-rider plates spaced along the body and a large solid block-shaped armature at the rear with a U-shaped notch. One or two packages side by side is fine.",
+   "baseTopView": "Not applicable (item and projectile).",
+   "colors": "Dart (165,168,172), highlight (215,218,220), shadow (100,103,108); sabot aluminium (185,188,190) with edges (130,134,138).",
+   "mustHave": [
+    "Slim cone-dart with small tail fins",
+    "Silver skeletal sabot plates on the item",
+    "Solid U-notched rear armature on the item",
+    "No copper"
+   ],
+   "sources": [
+    "BAE Systems Hyper Velocity Projectile datasheet (2015)"
+   ],
+   "uncertain": [
+    "Dart diameter and fin span not sourced",
+    "Plate spacing read from images"
+   ]
+  },
+  {
+   "name": "CIWS",
+   "realSystem": "Mk 15 Phalanx Block 1B (M61A1 20 mm, six barrels) on its Mk 72 deck mount. The FLIR camera is what identifies Block 1B.",
+   "verdict": "redo",
+   "currentProblems": [
+    "The radome is drawn as a radar DISH (grey ring, dark hub) hanging off the BACK of the gun house. The real one is a plain white dome directly over the gun, close to the traverse axis, and it is the largest shape seen from above.",
+    "The barrel cluster is far too fat: about 50 of 256 px wide, more than half the radome. The real cluster is about 1/5 of the radome diameter.",
+    "Octagon plate, two ammo cans and a rear step on the base: none of these is on the real mount.",
+    "The FLIR on the gunner's left is missing. Two identical small dark boxes stand where the tall side arms should be.",
+    "The gun house is dark blue-grey throughout. The white dome against haze grey is the real signature."
+   ],
+   "dimensions": "SOURCED: bore length 1520 mm (Block 0/1) or about 1981 mm (Block 1B) (NavWeaps); clear-deck working circle 5500 mm (NavWeaps, search excerpt); height 4700 mm (secondary). NOT FOUND: radome diameter, mount width, base size. MEASURED FROM PHOTOS, unit D = radome diameter (about +/-15%, perspective): width over the two side arms about 2.0-2.1 D; each arm about 0.45-0.6 D wide and about 0.9-1.1 D long at its foot, narrower at the top; round turntable about 1.6 D diameter; square-ish deck frame about 2.0-2.1 D; muzzle about 0.9 D ahead of the radome front edge (JS Osumi side view); barrel cluster about 0.17-0.2 D. Pivot: at or slightly behind the radome centre.",
+   "topView": "East = front, so gunner's right = down. Order front to rear: (1) slim six-barrel cluster on the centreline, 0.18 D wide, projecting 0.9 D beyond the dome: draw 3 visible thin barrels with a perforated muzzle clamp over the last quarter; (2) open X-braced gun frame, 1.1 D wide, tapering forward to a round collar at the barrels, showing about 0.25 D in front of the dome; (3) below it, the front of the big ammunition drum with its black chain-like feed chute may show as a dark crescent; (4) white radome, a perfect circle of diameter D at the pivot, shaded as a dome (highlight offset up-left, soft darker rim, NO hub, NO ring), covering the gun body; (5) two side arms, left and right of the dome, long axis fore-aft, chamfered corners, access panel and small step rungs. Left only (up in the sprite): FLIR/EO ball on a bracket sticking out from the radome side, about 0.3 D wide, white-cream body with a dark round lens facing front. Rear: small open electronics bay, nearly hidden by the dome.",
+   "baseTopView": "Round turntable ring 1.6 D on a square deck frame about 2.05 D with cut corners holding four round dark shock mounts, haze grey, bolts along the edge. No octagon, no cans. A thin orange-red arc on the deck is a real marking seen on USS Paul Hamilton (optional).",
+   "colors": "Radome and FLIR white (238,240,240), shade (200,205,208). Arms, frame and base haze grey (125,134,142), light (150,158,164), dark (88,96,104). Barrels and chute gunmetal (55,58,62). Canvas gun cover, if drawn, brown-grey (135,122,112).",
+   "mustHave": [
+    "big plain white dome centred on the pivot",
+    "slim barrel cluster coming out from under it",
+    "two haze-grey side arms flanking the dome",
+    "FLIR ball on the left only",
+    "square frame with a round turntable"
+   ],
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Phalanx_CIWS_Block_1B_Full_Sized_USS_Elrod_FFG-55.jpg",
+    "https://commons.wikimedia.org/wiki/File:JS_Osumi_-_Mk15_Phalanx_Rear.jpg",
+    "https://commons.wikimedia.org/wiki/File:Phalanx_CIWS_-_Side_View.JPG",
+    "https://commons.wikimedia.org/wiki/File:Phalanx_CIWS_-_Front_View.JPG",
+    "https://navweaps.com/Weapons/WNUS_Phalanx.php",
+    "https://navweaps.com/index_tech/tech-103.php"
+   ],
+   "uncertain": [
+    "No true overhead photo was found; the plan is inferred from front, side and rear views.",
+    "Radome diameter in mm is not sourced; use the ratios only.",
+    "Exact offset between dome centre and traverse axis.",
+    "How much of the ammo drum shows from above."
+   ]
+  },
+  {
+   "name": "Goalkeeper",
+   "realSystem": "Thales/Signaal SGE-30 Goalkeeper CIWS, GAU-8/A 30 mm seven-barrel gun, round deck ring",
+   "verdict": "redo",
+   "currentProblems": [
+    "The search radar, a long horizontal cylinder across the mount, is missing. It is the most recognizable part from above.",
+    "The tracking radar is drawn as a flat disc facing UP and hanging off the rear. The real one is a shallow cone antenna facing FORWARD, above and behind the gun, so from above it is a thin lens shape seen edge-on.",
+    "The gun house is one box with two small feed boxes. The real one has two tapering cabins, left and right, with an open slot where the gun elevates.",
+    "The octagon base does not exist: the real base is a round conical ring.",
+    "The barrel cluster is too wide and lacks the X-braced cradle around its rear half."
+   ],
+   "dimensions": "SOURCED: gun 2900 mm overall, bore 2300 mm (NavWeaps); mount 3710 mm above deck, about 3000 mm penetration below (secondary); on-mount weight 6372 kg with 1190 rounds; search antenna 2050 x 280 mm (user-uploaded Scribd document, unverified, but usable as a scale). NOT FOUND: turret plan size, ring diameter, swing radius. FROM PHOTOS (about +/-20%): ring lower flange roughly as wide as the pair of cabins; tracking dish about 0.45-0.5 of the search-antenna length; cabin block a little longer than wide, muzzle ahead of the cabins by about 0.7-0.9 of the cabin-block length.",
+   "topView": "East = front, gunner's right = down. Front to rear on the centreline: (1) seven-barrel cluster with a thick dark round muzzle clamp; about half the visible gun is bare barrels, thin; (2) X-braced cradle ending in a round front collar, flaring rearward (many ships cover it with a dark grey canvas boot); (3) slot between the two cabins with the gun in it; (4) tracking antenna above the rear of the gun: draw a thin forward-facing lens/cone across the gun axis, point toward the front, pale grey, with a dark electronics block and a small camera box behind it. Left and right: two cabins with sloping faces, so draw roof panel plus darker sloped front and outer faces, step rungs on the front. The right cabin has a large round domed cover on its outer side. LEFT REAR corner: a mast leaning rearward that carries the search antenna, a horizontal cylinder with rounded ends and a clamp ring near each end, length 2050 and diameter 280, drawn crossing the rear of the turret. It rotates in reality; fix it athwart in the sprite. Pivot: centre of the ring, below the front-middle of the cabins.",
+   "baseTopView": "Concentric circles: outer flange with bolts and 4-6 lifting eyes, conical grey collar, then the dark turntable gap. No octagon and no rear step. If the sprite needs a square footprint, use a plain deck plate under the ring.",
+   "colors": "Dutch/British light grey (178,186,192), light (205,211,215), sloped shade (140,148,155). Search antenna near black (45,48,54) on Dutch and museum mounts; light grey on the Korean ship. Dish pale grey (205,208,206). Barrels gunmetal (62,64,68). Canvas boot (105,108,110). Rung pads black.",
+   "mustHave": [
+    "black transverse search-radar cylinder at the rear left",
+    "forward-facing tracking dish seen edge-on above the gun",
+    "seven-barrel gun with X-braced cradle",
+    "two sloped cabins with a slot between",
+    "round ring base"
+   ],
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Goalkeeper_CIWS_of_the_F803_Zr.Ms._Tromp_cropped.jpg",
+    "https://commons.wikimedia.org/wiki/File:Goalkeeper_Close-in_Weapons_System_at_Explosion_Museum.jpg",
+    "https://commons.wikimedia.org/wiki/File:Goalkeeper_CIWS_on_ROKS_Gwanggaeto_the_Great.jpg",
+    "https://commons.wikimedia.org/wiki/File:Goalkeeper_CIWS_2555.jpg",
+    "https://navweaps.com/Weapons/WNNeth_30mm_Goalkeeper.php"
+   ],
+   "uncertain": [
+    "No overhead photo found; the plan is inferred from oblique views.",
+    "Search antenna size comes from an unverified upload.",
+    "The tracking dish may sit slightly right of the gun axis (ROKS photo); by how much is unknown.",
+    "Turret width and length in mm."
+   ]
+  },
+  {
+   "name": "BoforsTwin",
+   "realSystem": "USN 40 mm/56 Bofors twin mount Mark 1 (one Mk 1 left-hand and one Mk 2 right-hand water-cooled gun)",
+   "verdict": "redo",
+   "currentProblems": [
+    "The guns are too far apart: 48 px between axes on a gun about 138 px long gives a ratio of 0.35. The real ratio is 243/3780 = 0.064, so the two guns nearly touch.",
+    "A gunner's seat and sight are drawn BETWEEN the guns. Nobody fits there: the pointer and trainer sit OUTSIDE the guns, one on each side. The def description repeats the error ('The gunner sits between the guns').",
+    "The big black recoil springs are missing, and the fat water jackets are drawn as thin barrels.",
+    "The mount is olive; these naval mounts are grey.",
+    "The square plate with floating clip racks is invented. The real mount is a round pedestal, with racks on the surrounding tub."
+   ],
+   "dimensions": "SOURCED (NavWeaps): gun 3780 mm overall; bore 2250 mm; barrel 1750 mm without flash hider; gun axes 243 mm apart (9.568 in); mount weight 4445-5897 kg; elevation -15/+90. SCALED from the near-vertical USS New Jersey quad photo using the 243 mm pitch (+/-15%): spring diameter about 0.8 of the pitch (about 195 mm), water jacket about 0.5 (about 120 mm), flash hider mouth about 0.65 (about 155 mm). NOT FOUND: base ring diameter, platform size, overall width.",
+   "topView": "East = front, gunner's right = down. Two parallel guns symmetrical about the centreline, axes 243 mm apart. Front to rear, as fractions of the 3780 mm gun: flash hider cone 0.07-0.08 (widest at the muzzle); smooth water jacket about 0.27-0.30; black coil spring about 0.17, visibly fatter than the jacket, 9-12 coils; slide/breech casing for the remainder, two adjoining grey boxes with a small lever on each top cover; near the rear, the loaders: upright black clip guides, two rows across, holding four-round clips (brass or steel cases seen end-on as rows of circles). Feeds: left gun from the left, right gun from the right. Curved cooling hoses loop from the breech to each side. Curved empty-case chutes run down at the rear. Outside the guns: pointer (elevation) at far LEFT, trainer at far RIGHT, each with a round seat and a ring sight on an arm reaching forward; foot pedals ahead of the seat. Right side: large gearbox and electric motor. Rear: loaders' platform of tread plate across the back with a handrail. Pivot under the breech casing, roughly the middle of the total length.",
+   "baseTopView": "Round base ring with bolts, slightly wider than the carriage, and the training circle inside it. Under it use a plain grey deck or a square concrete pad (the Patriots Point gun stands on one). Remove the clip racks from the fixed base, or place them along a tub wall if one is drawn.",
+   "colors": "Haze grey (138,146,150), light (168,175,178), dark (95,103,108). Springs, clip guides and flash hiders black (32,33,36). Tread plate (80,86,92). Cases brass (190,150,62).",
+   "mustHave": [
+    "two barrels almost touching",
+    "fat black coil springs",
+    "cone flash hiders",
+    "operator seats OUTSIDE, left and right",
+    "rear loaders' platform with rail",
+    "naval grey"
+   ],
+   "sources": [
+    "https://navweaps.com/Weapons/WNUS_4cm-56_mk12.php",
+    "https://commons.wikimedia.org/wiki/File:40MM_Bofors_Anti-Aircraft_Gun,_Patriots_Point.jpg",
+    "https://commons.wikimedia.org/wiki/File:40mm-guns-USS-New-Jersey-194412.gif",
+    "https://www.eugeneleeslover.com/AMMUNITION/40MM-GUN-BOOK-OD-4391.php"
+   ],
+   "uncertain": [
+    "Pointer-left/trainer-right is documented for the quad (elevating operator's seat on the left side of the left carriage, OD 4391); applied to the twin by analogy.",
+    "Base ring diameter and platform size in mm.",
+    "At 128 px the true 243 mm pitch may merge the guns: keep a dark gap of at least 1-2 px and widen the pitch slightly only if needed."
+   ]
+  },
+  {
+   "name": "BoforsQuad",
+   "realSystem": "USN 40 mm/56 Bofors quad mount Mark 2: two twin gun mechanisms on one carriage",
+   "verdict": "redo",
+   "currentProblems": [
+    "Spacing is wrong: 26 px within a pair and 70 px between pair centres on a gun about 138 px long (0.19 and 0.51). The real ratios are 243/3780 = 0.064 and 1524/3780 = 0.40.",
+    "A seat and sight are drawn in the centre. The real centre is an open tread-plate floor behind a shield; the operators sit at the outer ends.",
+    "The front shield plates, black springs, sloped loader covers and rear platform are missing.",
+    "Olive instead of naval grey.",
+    "The fixed base carries clip racks that belong on the surrounding gun tub."
+   ],
+   "dimensions": "SOURCED (NavWeaps): gun 3780 mm; axes within a pair 243 mm; pair centre to pair centre 1524 mm; so the outer gun axes are 1767 mm apart; weight without shield 10524-10796 kg. SCALED from photos (+/-15%): springs about 195 mm, jackets about 120 mm, flash hider mouth about 155 mm diameter; mount width over the operators and side shields about 2 to 2.3 times the pair spacing (about 3000-3500 mm, perspective-limited). NOT FOUND: published working circle or shield dimensions.",
+   "topView": "Best reference: the USS New Jersey photo is almost straight down and can be traced. East = front, gunner's right = down. Two identical pairs at +/-762 mm from the centreline. Each gun front to rear: flash hider cone, smooth jacket (about 0.28 of gun length), black coil spring (about 0.17), a clamp joining the pair, two slide tubes with a slot, two adjoining breech covers with a lever handle, then the loader area: either a sloped box cover spanning both guns (as in that photo) or open guides with four-round clips. Two curved case chutes emerge behind each pair. Hoses loop on both sides of each pair. Shield, in line with the springs/slides: flat centre plate between the pairs, one plate outside each pair, and an angled wing plate at each outer end; gaps where the guns pass. A cross tube runs from each pair outward to a ring sight. Operators: pointer seat at far left, trainer seat at far right. Centre: tread-plate floor. Rear: full-width loaders' platform with a pipe handrail. Pivot on the centreline, around the breech covers.",
+   "baseTopView": "Round base ring and training circle, bolted, mostly hidden by the carriage. The authentic surround is a circular gun tub: a low round wall with ready-use four-round clips racked along the INSIDE. In the 3x3 footprint draw a grey deck with a round tub wall and brass clip rows on its inner face. No square armoured plate.",
+   "colors": "Haze grey (138,146,150), light (172,178,181), dark (92,100,106). Springs black (30,31,34). Floor (72,78,84). Canvas on tub, if drawn (165,160,148). Brass (190,150,62).",
+   "mustHave": [
+    "two tight PAIRS with a wide gap, never four evenly spaced barrels",
+    "black coil springs",
+    "shield plates with gaps for the guns",
+    "open centre floor",
+    "outer operator seats",
+    "round tub with clips inside"
+   ],
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:40mm-guns-USS-New-Jersey-194412.gif",
+    "https://commons.wikimedia.org/wiki/File:PA_La_Fayette_1962_La_plage_avant_et_le_40mm_quadruple_vue_du_pont_d%27envol.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bofors_firing_USS_Hornet.jpg",
+    "https://navweaps.com/Weapons/WNUS_4cm-56_mk12.php",
+    "https://www.eugeneleeslover.com/AMMUNITION/40MM-GUN-BOOK-OD-4391.php"
+   ],
+   "uncertain": [
+    "Overall width, platform depth and tub diameter in mm.",
+    "Shields were optional; some mounts had none.",
+    "Colours come from period black-and-white photos plus the grey museum twin."
+   ]
+  },
+  {
+   "name": "ZU23",
+   "realSystem": "ZU-23-2 (two 2A14 23 mm) in firing position: resting on three jacks, wheels swung out flat, drawbar to the rear",
+   "verdict": "redo",
+   "currentProblems": [
+    "The base is a thin three-legged spider. The real platform is a broad flat plate with concave sides and three corner jacks, plus a long drawbar.",
+    "The wheels are coded at the sides but do not show as wheels in the icon. In firing position they lie almost flat beside the platform.",
+    "The ammo boxes sit on top of the receivers, in line. The real ones hang OUTSIDE the mount, one per side, at right angles to it.",
+    "Only one seat, between the guns. The real mount has two side by side at the rear, with the gunner in the left one.",
+    "The two muzzles read as one dark block; each barrel has its own cylindrical flash hider.",
+    "A loose olive can lies on the platform."
+   ],
+   "dimensions": "SOURCED: firing position 4570 long x 2880 wide x 1220 high mm (Wikipedia, Army Recognition); another database gives 4600 x 2410 x 1280 firing and 1830 wide in travel; barrel about 2000 mm; 50 rounds per box. NOT FOUND: barrel spacing or platform plate size. FROM PHOTOS: flash hider about 0.12-0.15 of the visible barrel and about twice the barrel diameter; barrels very close, about 2 flash-hider diameters between axes.",
+   "topView": "East = front, gunner's right = down. Front to rear: (1) two parallel thin barrels, each ending in a smooth cylindrical flash hider; (2) a bracket tying them together at mid-length and a long carrying-handle loop on each barrel; (3) two narrow receivers side by side in a cradle; (4) a mount body about 2.5-3 times the receiver-pair width, with a large vertical disc (trunnion drum) on each side, seen from above as two thin fore-aft plates; (5) outside each disc, a rectangular ammunition box, one LEFT and one RIGHT, roughly level with the receivers; (6) optical sight on a bent arm rising behind the guns, on the left half, in front of the gunner; (7) two round tractor-type seats side by side at the rear with a tube back/arm rail, gunner LEFT, second man RIGHT. Curved mudguards at the sides turn with the mount in the photos. Pivot under the trunnion discs; the barrels extend well beyond the platform.",
+   "baseTopView": "Flat triangular plate with concave edges and three round jack pads at its corners, each with a screw post. Turntable ring in the middle. Long tubular drawbar with a towing eye pointing REAR (west). One tyre each side, lying nearly flat, partly under the platform edge: draw tyre ring plus hub, slightly elliptical. In the 1983 US photo one jack is on the side opposite the drawbar and two are nearer it.",
+   "colors": "Soviet green (84,92,52), light (112,120,72), dark (56,62,36). Barrels and receivers blued black (44,46,50), flash hiders (38,38,40). Tyres (48,46,44). Seats khaki pad (140,122,84). Sight green-brown (110,100,62).",
+   "mustHave": [
+    "two thin barrels with separate cylindrical flash hiders",
+    "one ammo box outside each side",
+    "two seats at the rear",
+    "triangular plate on three jack pads",
+    "flat-lying wheels both sides",
+    "drawbar to the rear"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/ZU-23-2",
+    "https://commons.wikimedia.org/wiki/File:Zu-23-2-belarus.jpg",
+    "https://commons.wikimedia.org/wiki/File:ZU-23-2-hatzerim-1.jpg",
+    "https://commons.wikimedia.org/wiki/File:ZU-23_anti-aircraft_gun_ready_for_fire.jpg",
+    "https://commons.wikimedia.org/wiki/File:ZU-23-2_AA_System_%22Sergey%22;_Dnipro,_Ukraine;_28.08.19.jpg",
+    "https://armyrecognition.com/military-products/army/air-defense-systems/self-propelled-anti-aircraft-guns/zu-23-2"
+   ],
+   "uncertain": [
+    "Barrel spacing in mm not found.",
+    "Sources disagree on width (2880 vs 2410 mm).",
+    "Exact jack positions relative to the drawbar.",
+    "The manual PDF (tksu.ru) has drawings but could not be rendered here."
+   ]
+  },
+  {
+   "name": "Avenger",
+   "realSystem": "AN/TWQ-1 Avenger turret: gunner's cab with canopy, two four-round Stinger pods, one M3P .50 machine gun, shown dismounted from the HMMWV",
+   "verdict": "redo",
+   "currentProblems": [
+    "Four launch-tube circles are drawn on the ROOF of each pod. In reality they are on the vertical FRONT face (2x2), so from above only a smooth roof is visible.",
+    "The M3P machine gun and the FLIR/sensor box are missing.",
+    "The canopy is a small blue square. The real one is a large sloping transparent panel covering most of the front half of the cab.",
+    "The pods are larger than the cab. Real pods are about 0.19 of turret width each, the cab about 0.45.",
+    "Generic octagon base."
+   ],
+   "dimensions": "SOURCED (forum post quoting the Boeing reference handbook, secondhand): turret about 2134 mm long (84 in), 2159 mm wide (85 in), 1676 mm high (66 in), 2568 lb loaded. Stinger round in its tube about 1520 mm, so a pod is slightly longer than that (inferred). FROM PHOTO (US Avenger, front three-quarter, +/-15%): pod about 0.19 of overall width (about 400 mm), face nearly square; cab/canopy about 0.45-0.5 of overall width.",
+   "topView": "East = front, gunner's right = down. Nearly square plan, 2134 x 2159. CENTRE: cab about 0.45 wide, straight riveted sides, sloped nose at the front, then a big dark-tinted canopy with a heavy frame, then a flat rear roof with equipment. LEFT and RIGHT: one long rectangular pod each at the outer edge, held on an arm at mid-length, small gap to the cab. Pod roof: smooth, camouflaged, a lengthwise seam, rivets, chamfered corners; front end cap black. To hint at the tubes, draw only a thin dark front strip with two shallow half-round notches per pod. RIGHT, under and slightly inboard of the right pod: M3P, drawn as a gun box plus a thin barrel projecting forward past the pod. LEFT, under the left pod: FLIR/laser box with lens facing front, a small part visible inboard/front. Two thin whip antennas at the rear (optional, 1 px). Pivot at the cab centre.",
+   "baseTopView": "Circular turret ring on a flat rectangular riveted deck, like the HMMWV rear bed the turret normally sits on; an ammo/battery box beside the ring. A source says the turret can also stand alone on the ground, but no photo of that base was found, so keep it plain. No octagon.",
+   "colors": "NATO three-tone: green (80,96,62), brown (104,78,64), black (42,44,46). Canopy tinted blue-grey (70,84,98) with highlight (150,165,180). Pod front caps black (30,31,33). Single-colour desert tan (182,160,124) is an alternative.",
+   "mustHave": [
+    "two long smooth-roofed pods at the outer edges, no circles on top",
+    "large framed canopy on a narrow central cab",
+    "machine-gun barrel on the right only",
+    "FLIR box on the left only",
+    "three-tone camouflage"
+   ],
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Avenger_missile.jpg",
+    "https://commons.wikimedia.org/wiki/File:Avenger_Air_Defense_System_in_Songshan_Air_Force_Base_20110813a.jpg",
+    "https://en.wikipedia.org/wiki/AN/TWQ-1_Avenger",
+    "https://forums.kitmaker.net/t/need-information-on-hmmwv-avenger-pedestal-mount/16835",
+    "https://www.globalsecurity.org/military/systems/ground/avenger-specs.htm"
+   ],
+   "uncertain": [
+    "Turret size is secondhand.",
+    "How much of the M3P and FLIR shows from directly above, since they hang under the pods; make them slightly more visible for readability.",
+    "The M3P barrel was not visible in the photos viewed; its forward projection is inferred.",
+    "Stand-alone ground base not seen."
+   ]
+  },
+  {
+   "name": "LaserCIWS",
+   "realSystem": "Rafael Iron Beam (Or Eitan / Iron Beam 450), one 450 mm beam director on the roof of its container",
+   "verdict": "redo",
+   "currentProblems": [
+    "The lens is a glowing blue circle facing UP on the roof. The real aperture faces FORWARD, so from above only its rim and a thin sliver of coated glass at the front edge can be seen.",
+    "Shape: a long white box with a thin neck. The real director is compact and blocky: a tilting optical head held between two side supports.",
+    "White and blue-grey; the real one is sand/olive tan.",
+    "The base has four blue 'coolant ports' that do not exist. The real base is a container roof with rails."
+   ],
+   "dimensions": "SOURCED: aperture 450 mm (Iron Beam 450), 250 mm on the older/Iron Beam M version; naval version described as a pair of 20-foot containers. NOT FOUND: turret or container dimensions. SCALED from photos using the 450 mm aperture (+/-20%): lens ring outer diameter about 520-550 mm; director overall width about 1200-1300 mm; the same scale makes the pictured container about 9000 mm long, which does not match a 20-foot (6058 mm) unit.",
+   "topView": "East = front, gunner's right = down. In the close-up the camera faces the lens, so image-left is the weapon's RIGHT. Front to rear: (1) short wide lens barrel protruding forward at the centre, about 0.42 of overall width, black outer rim with silver bolts and a thin teal/green glass sliver at the very front; (2) beside it on the RIGHT, a smaller secondary optic about 0.18 of width, dark glass, front only; (3) block-shaped head with a stepped flat cover plate on top, chamfered corners and screws, about 0.45-0.5 of width. RIGHT side: vertical support with a round silver trunnion disc on the outside, a hand crank, and a black segmented cable chain arching over fore-aft; this is the most distinctive detail from above. LEFT side: plainer box-shaped support with an angled housing and a loose black cable. Rear: cover and cable bundle. Overall roughly square, slightly longer than wide. Pivot at the centre of the head.",
+   "baseTopView": "Section of container roof in the same tan: rectangular panel, tubular guard rail along the edges with clamps, cross ribs, round dark turntable collar under the director, lifting eyes at the corners. The real container carries TWO directors, one near each end; showing one is a cut-out.",
+   "colors": "Tan body (172,144,104), light (200,172,130), shade (128,105,74). Container olive-tan (128,114,74), dark (92,82,54). Cable chain and rims black (34,34,36). Trunnion disc silver (176,178,176). Glass teal (38,150,160) to green (70,170,130), small secondary lens dark blue (40,46,62).",
+   "mustHave": [
+    "forward-facing lens barrel with only a teal sliver visible",
+    "second small optic beside it on the right",
+    "black cable chain arch on the right",
+    "silver trunnion disc",
+    "sand-tan block on a container roof with rails"
+   ],
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Or_Eitan_-_Iron_Beam_03.jpg",
+    "https://commons.wikimedia.org/wiki/File:Or_Eitan_-_Iron_Beam_01.jpg",
+    "https://en.wikipedia.org/wiki/Iron_Beam",
+    "https://www.edrmagazine.eu/rafael-unveils-its-naval-iron-beam"
+   ],
+   "uncertain": [
+    "Only front views were found: depth, rear and top surface are inferred.",
+    "Container size conflict noted above.",
+    "Glass colour depends on coating and light."
+   ]
+  },
+  {
+   "name": "Microwave",
+   "realSystem": "Epirus Leonidas (trailer version, Product Brief B1.1, 2024)",
+   "verdict": "redo",
+   "currentProblems": [
+    "The array is a cream bar with 12 slots like a radiator. The real face is one smooth, featureless dark panel (radome).",
+    "A cyan glowing strip on the front does not exist.",
+    "The real antenna is a tall, thick box leaning back, hinged at its lower edge to a low equipment frame; the sprite shows a thin bar on a mast.",
+    "Beige; the product render is almost black-green.",
+    "The base with heat-sink fins is invented. The real system sits on a flat tandem-axle trailer with four jacks."
+   ],
+   "dimensions": "No dimensions were found in the manufacturer's brief or in the press; it only says the system fits in the back of a commercial pick-up truck. FROM THE RENDER (+/-20%, perspective): panel face about 1.4-1.5 times taller than wide; panel box thickness about 0.3-0.4 of its width; low side frames about as long as the panel is tall; trailer deck roughly twice as long as the panel is wide.",
+   "topView": "East = front, gunner's right = down. The panel leans back an estimated 10-20 degrees, so from above, front to rear: (1) lower lip of the box with 3 dark louvred vents; (2) a foreshortened strip of the smooth front face with a raised rounded border; (3) the top edge of the box, the brightest line, with small lifting lugs at both corners; (4) short dark shadow behind it; (5) low equipment frame extending rearward: two long perforated side rails, one LEFT and one RIGHT, with rows of bolt holes and a rounded hinge plate at the front end, and between them several dark rectangular electronics boxes of different heights. Panel about as wide as the frame or slightly wider. For readability the face strip may be exaggerated to about 0.25-0.3 of the panel width. Pivot under the frame, near its middle.",
+   "baseTopView": "Flat rectangular trailer deck, dark, with small round tie-down/marker dots along the edge; four outrigger jacks with round foot pads just outside the corners; two tyres per side partly visible under the long edges; no fins, no hub mast.",
+   "colors": "Body black-green (38,43,42), light edge (66,73,71), deep shade (22,25,25). Face slightly smoother grey-black (50,53,53) with highlight (78,82,82). Small white lettering dots (225,228,226), illegible at this scale. Tyres (46,46,48). A tan military finish is not confirmed.",
+   "mustHave": [
+    "wide smooth dark panel leaning back at the front, no slots",
+    "no glow",
+    "two long side rails behind it with boxes between",
+    "flat trailer deck with four round jack pads and tandem wheels"
+   ],
+   "sources": [
+    "https://www.trade.gov/sites/default/files/2024-08/ProductBrief_Leo_Family_B1.1.pdf",
+    "https://en.wikipedia.org/wiki/Epirus_Leonidas",
+    "https://asme.org/topics-resources/content/high-powered-microwaves-knock-drones-from-the-sky"
+   ],
+   "uncertain": [
+    "All proportions come from one manufacturer render seen from the front at a low angle.",
+    "Whether the frame turns on the trailer deck is not stated in the sources found; the rotating/static split is a game choice.",
+    "The rear of the unit was not seen.",
+    "A dark sprite needs lighter edges to stay readable on dark ground."
+   ]
+  },
+  {
+   "name": "Stinger_Item",
+   "realSystem": "FIM-92 Stinger missile round: missile in its disposable launch tube with sight, WITHOUT gripstock. That matches the item text ('in its launch tube, for the Avenger'); the gripstock is a separate reusable part of the shoulder-fired weapon.",
+   "verdict": "redo",
+   "currentProblems": [
+    "It is a plain green tube with two identical bands: nothing says Stinger.",
+    "The wide round end flanges, larger at the front, are missing.",
+    "The black sight assembly on the tube is missing.",
+    "It is too thick: 32 of 216 px (0.15). The real tube is slimmer (the missile is 70 mm in a 1520 mm round, 0.046); some thickening is acceptable for readability, about 0.08-0.09."
+   ],
+   "dimensions": "SOURCED: missile 1520 mm long, 70 mm diameter, fins about 100 mm (3.9 in); weapon length quoted as 59.8 in (1520 mm); complete weapon about 15.2-15.7 kg. NOT FOUND: tube outer diameter. FROM PHOTO (strong perspective): the front flange is clearly wider than the tube and larger than the rear one; the sight sits on the front half, about 0.3 of the length.",
+   "topView": "Draw it lying on its side, diagonal or horizontal, front to the right. Front to rear: (1) wide round front cap/flange about 2.0-2.2 tube diameters, short, olive; (2) short neck and wrapped tape bands; (3) long smooth olive-black tube, with 2-3 darker wrap bands toward the front and one or two near the rear; (4) sight assembly along the upper side of the front half: slim black bar about 0.3 of the length, raised on two feet, with a hinged end piece toward the rear; (5) rear flange about 1.6-1.8 tube diameters, black, with the end cap. A faint lengthwise seam. Do not draw the gripstock, pistol grip or square IFF antenna unless the item is changed to the shoulder weapon.",
+   "baseTopView": "None: it is an item. Keep a soft drop shadow only.",
+   "colors": "Tube olive drab, very dark (62,64,46), light (92,94,68), shade (38,40,30). Front cap (84,82,58). Sight and rear flange black (28,28,30). Optional thin yellow band as a live-round marking (200,170,60): not seen in the photo.",
+   "mustHave": [
+    "flared round ends, front larger",
+    "slim dark olive tube",
+    "black sight bar on the front half",
+    "no gripstock"
+   ],
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Voorzijde_van_een_Stinger_lanceerbuis_met_richt-afvuurapparatuur_(2086-065-004).jpg",
+    "https://en.wikipedia.org/wiki/FIM-92_Stinger",
+    "https://www.theblackvault.com/documents/fm/fm20111/ch3.pdf"
+   ],
+   "uncertain": [
+    "Which end is the front was read from the gripstock and sight orientation in one photo.",
+    "Whether the sight stays on the round when loaded in the Avenger pod was not verified; it is described as integral to the launch tube, so it is included.",
+    "Tube outer diameter and flange sizes in mm.",
+    "Live-round yellow marking is not sourced."
+   ]
+  },
+  {
+   "name": "RailgunLight",
+   "realSystem": "ATLA 40 mm electromagnetic railgun, turret on the stern deck of JS Asuka (2025)",
+   "verdict": "keep",
+   "currentProblems": [
+    "No clear fault. The faceted grey turret, front notch, boxed barrel shroud, blue insulator at the muzzle and white container all match the 2025 photos.",
+    "Optional: the blue strips on top of the barrel belong to the UNSHROUDED barrel (blue insulator panels on its SIDES in one maintenance photo). With the shroud fitted only the blue muzzle ring is visible. Accepted in game, so leave it unless you want strict accuracy."
+   ],
+   "dimensions": "SOURCED (secondary, Army Recognition): test railgun about 6000 mm long and 8 t; one 20-foot charging container plus three more containers. Turret dimensions not found.",
+   "topView": "As drawn. Reference for any later touch-up: flat roof, one long sloping front face split by a central notch where the barrel passes, vertical sides, chamfered rear; shroud with an eight-sided section, dark open frame at the muzzle and a blue ring.",
+   "baseTopView": "As drawn: ship deck with white containers alongside and black cables.",
+   "colors": "Turret mid grey (118,124,130), lit slope (165,170,175); insulator blue (30,90,225); containers off-white (225,226,222).",
+   "mustHave": [
+    "faceted grey turret with front notch",
+    "octagonal-section barrel shroud",
+    "blue muzzle insulator",
+    "white container"
+   ],
+   "sources": [
+    "https://www.twz.com/sea/railgun-installed-on-japanese-warship-seen-in-new-photos",
+    "https://www.twz.com/sea/japanese-warship-fires-railgun-at-target-vessel-for-the-first-time",
+    "https://armyrecognition.com/news/navy-news/2025/breaking-news-japan-to-test-a-new-variant-of-electromagnetic-railgun-on-js-asuka-experimental-ship"
+   ],
+   "uncertain": [
+    "Turret plan size in mm.",
+    "The 40 mm calibre was not confirmed in the pages read; it comes from the mod's own text."
+   ]
+  },
+  {
+   "name": "RailgunMedium",
+   "realSystem": "General Atomics 10 MJ medium-caliber railgun launcher on a trailer (GA data sheet, 2018)",
+   "verdict": "keep",
+   "currentProblems": [
+    "No clear fault. The GA data sheet shows the 10 MJ launcher as a tan tube with a disc at the muzzle, on a dark/tan cradle, on a tan flatbed trailer with tandem wheels and outriggers: the same elements as the sprite.",
+    "Minor: on the data sheet the trailer is long and narrow with a raised front section, and the sprite is nearly square to fit 3x3. That is an acceptable game compromise."
+   ],
+   "dimensions": "None published in the sources found.",
+   "topView": "As drawn: slightly tapering tan tube, round muzzle disc, breech block with bundles of black cables on both sides.",
+   "baseTopView": "As drawn: tan flatbed with outriggers and two axles. The pulsed-power unit is a separate 10-foot container on the data sheet.",
+   "colors": "Tan (196,172,132), light (214,194,156), shade (150,128,94); cradle dark grey-brown (78,72,66); cables black.",
+   "mustHave": [
+    "tan tapered tube with muzzle disc",
+    "black cable bundles at the breech",
+    "tan trailer with outriggers and tandem wheels"
+   ],
+   "sources": [
+    "https://www.ga.com/images/products/defense/missile-defense/Mobile-Railgun-Weapon-System_Army_DS_1018E.pdf",
+    "https://ga.com/general-atomics-new-10-mj-railgun-system-moves-to-dugway-for-testing"
+   ],
+   "uncertain": [
+    "The 10 MJ launcher is shown only as a small render in the data sheet; the large photo on it is the 3 MJ Blitzer.",
+    "Trailer proportions."
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "name": "M240",
+   "claim": "Three legs each end in a flat solid disc foot; no bipod is mentioned.",
+   "correct": "Only the rear legs end in a round flat disc. The front leg is a webbed (truss-like) plate that tapers to a flat, pointed, spade-like foot. The gun also keeps its own black bipod, attached under the front of the handguard. In the photo it is unfolded, with two legs splayed ahead of the tripod. On the sprite draw it either folded (two thin bars under the handguard/barrel) or as two short splayed legs that rotate with the gun. The rest of the layout checks out: pintle at about 0.60 of the length from the rear, T&E behind the head, cocking handle and carrying handle on the right.",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/M240E6_M192_Tripod.jpg (viewed; gun is an M240E6)"
+  },
+  {
+   "name": "Mk19",
+   "claim": "Pivot guessed at 0.50-0.60 of the length from the muzzle.",
+   "correct": "Extending the front and trail leg lines in the side photo, they meet under the FRONT of the receiver, at about 0.42-0.45 of the length from the muzzle, beside the ammunition can. Put the pivot at the receiver front, with the long receiver and grips behind it. This is an estimate from one oblique photo; the tripod head itself is hidden by the can.",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/MK19-02.jpg (viewed and measured)"
+  },
+  {
+   "name": "CIWS",
+   "claim": "FLIR on the left is about 0.3 D wide on a bracket beside the radome.",
+   "correct": "The side (left) is right, but the assembly reaches further out: about 0.55-0.6 D from the radome edge including its bracket, so its outer end is level with or slightly outside the outer face of the left arm. The camera ball itself is about 0.3-0.4 D. From above it should therefore show clearly over the left arm. It is off-white, with a dark round lens facing front and a grey-blue canister below. Overall width over the arms measures about 2.0 D, as the spec says.",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Phalanx_CIWS_-_Front_View.JPG (viewed and measured, Block 1B, USS Paul Hamilton)"
+  },
+  {
+   "name": "Goalkeeper",
+   "claim": "Tracking antenna sits above the REAR of the gun; its size is only a photo ratio (0.45-0.5 of the search antenna).",
+   "correct": "The tracking dish pedestal stands roughly over the centre of the base ring (the pivot), between the two cabins, and the cone face projects FORWARD of it, about level with the front of the cabins and above the rear part of the X-braced cradle. Do not place it at the back of the turret: only the search-radar mast is at the rear left. A published listing gives the track antenna diameter as 1000 mm, against 2050 x 280 mm for the search antenna, so use 0.49 of the search-antenna length. The dish is pale grey, with a small camera box on top.",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Goalkeeper_CIWS_of_the_F803_Zr.Ms._Tromp_cropped.jpg (viewed); 1000 mm figure from a search excerpt, probably https://www.scribd.com/document/726366039/Goalkeeper (unofficial upload)"
+  },
+  {
+   "name": "BoforsQuad",
+   "claim": "Colours: black springs; by the shared spec, flash hiders are black too.",
+   "correct": "In the near-overhead USS New Jersey photo the conical flash hiders are bare light metal, as bright as or brighter than the barrels, not black. Draw them light steel, about (175,178,178) with a dark bore edge. This RGB is my estimate, because the photo is black-and-white. Only the recoil springs are black. Barrel jackets are light grey. The same photo confirms the two tight pairs, shield plates between and outside the pairs, open tread-plate centre, outer operators and curved hoses. The big sloped boxes behind the breech covers span both guns of each pair.",
+   "source": "https://commons.wikimedia.org/wiki/File:40mm-guns-USS-New-Jersey-194412.gif (viewed)"
+  },
+  {
+   "name": "BoforsTwin",
+   "claim": "Springs, clip guides and flash hiders all black (32,33,36).",
+   "correct": "Same gun as the quad: wartime photo evidence shows bright metal flash hiders with black springs. Black flash hiders may suit a repainted museum gun, but light steel is the better default and also separates the muzzle cone from the spring visually.",
+   "source": "https://commons.wikimedia.org/wiki/File:40mm-guns-USS-New-Jersey-194412.gif (viewed; quad mount, applied to the twin by analogy)"
+  },
+  {
+   "name": "Avenger",
+   "claim": "Turret 2134 mm long x 2159 mm wide x 1676 mm high (forum quote).",
+   "correct": "A better reference page gives the dismounted turret as 7.22 x 7.08 x 5.77 ft (2.20 x 2.16 x 1.76 m), or 2.31 m long with the upgraded environmental control unit. The plan is slightly LONGER than wide, not the reverse. The same page states that the M3P is fixed-mounted on the RIGHT launch beam, which confirms the side.",
+   "source": "https://www.inetres.com/gp/military/cv/ada/Avenger.html"
+  },
+  {
+   "name": "LaserCIWS",
+   "claim": "The secondary optic sits BESIDE the main lens barrel, on the right.",
+   "correct": "It is on the weapon's right, but also clearly ABOVE the main lens and partly overlapping it in plan. From above it should be drawn as a small dark-rimmed barrel lying over the right shoulder of the main barrel (overlap about a quarter of the main barrel's width), set just in front of the flat cover plate. Main lens rim is about 0.41 of overall width, small optic about 0.18, cover plate about 0.43. The cable chain, silver disc and crank are on the right, as stated.",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Or_Eitan_-_Iron_Beam_03.jpg (viewed and measured)"
+  },
+  {
+   "name": "Microwave",
+   "claim": "Whether the frame turns on the trailer deck is not stated; the rotating/static split is a game choice.",
+   "correct": "Reports on the upgraded Leonidas describe a mechanical 360-degree gimbal that lets it engage from any direction, on a military-grade trailer. A rotating panel and frame over a static trailer is therefore real. Add a visible round turntable/gimbal ring under the frame on the base texture.",
+   "source": "https://www.epirusinc.com/press-releases/epirus-introduces-upgraded-counter-electronics-leonidas-tm-system-with-increased-power-driving-innovation-to-meet-customer-demand (search excerpt)"
+  },
+  {
+   "name": "ICBM (ICBM_Item, ICBM_Projectile)",
+   "claim": "Upper-stage widths not sourced; first stage about the rear 40%; four nozzles just showing at the tail.",
+   "correct": "First stage is 66 in (1.68 m) in diameter; second and third stages are both 52 in (1.32 m), so the upper body is 0.79 of the first-stage width and constant across stages 2 and 3. Approximate length fractions, measured on an exploded diagram and so only a guide, tail to nose: skirt plus first stage 0.37, tapered interstage 0.09, second stage 0.18, interstage 0.07, third stage 0.10, guidance section 0.05, nose section about 0.14. A flared skirt surrounds the first-stage nozzles, so from the side they should barely show, if at all.",
+   "source": "Stage diameters: search excerpt from the Minuteman III reference pages (nuclearweaponarchive.org / Wikipedia LGM-30). Lengths: exploded-view diagram in the earlier research cache (original URL not recorded)"
+  },
+  {
+   "name": "Interceptor",
+   "claim": "Four canisters abreast in one layer is read from one photo; other loads stack them two high.",
+   "correct": "The full M903 MSE load is 12 single-round canisters in 3 rows of 4. Four abreast is therefore the REAL width of the load and is what the camera sees from above. Keep four long boxes across the full width, and treat the sprite as the top layer. Tan ribbed canisters with blue/black fittings at the ends are confirmed by the photo. The green box beside them there is a larger PAC-3 four-pack, so do not mix that shape in.",
+   "source": "https://en.wikipedia.org/wiki/MIM-104_Patriot ; https://upload.wikimedia.org/wikipedia/commons/7/76/Patriot_PAC-3_MSE_SIAF-2022.jpg (viewed)"
+  },
+  {
+   "name": "Interceptor item and projectile (Interceptor_Item; new Interceptor_Projectile)",
+   "claim": "Lighter nose (150,150,140); fin stations estimated.",
+   "correct": "A side image of the missile shows it uniformly dark green-grey, nose included, so do not draw a pale nose. Stations from the nose tip, measured on that small image: pointed nose 0-0.12, attitude-motor dot band about 0.20-0.27, long low fixed fins about 0.53-0.72, small clipped tail fins about 0.88-0.92, then a short bare tail. The body is slightly slimmer ahead of the fixed fins than behind. 5.3 m x 290 mm is listed as an estimate.",
+   "source": "PAC-3 side image in the earlier research cache (original URL and exact variant not recorded); dimensions from https://en.wikipedia.org/wiki/MIM-104_Patriot"
+  },
+  {
+   "name": "HVP (HVP_Item, HVP_Projectile)",
+   "claim": "Body diameter not sourced; four small tail fins.",
+   "correct": "The BAE datasheet drawing gives the proportion: flight body about 7.5-8 times longer than its widest point, i.e. roughly 3 in (75-80 mm) for the 24 in body. That is a scaled estimate, not a published number. The fins are not tiny: they are swept, narrow in span, and run along about the last quarter of the body. The dart is dark grey at nose and tail, with a lighter grey-green middle section and one small amber/brown rectangular patch near the tail. The silver sabot, transverse plates and U-notched rear armature are confirmed for the railgun version.",
+   "source": "https://theengineer.markallengroup.com/production/2017/07/baes_ds_HVP_redesign_digital.pdf (viewed, both pages)"
+  },
+  {
+   "name": "GMLRS (GMLRS_Item; new GMLRS_Projectile)",
+   "claim": "M31-specific length and shape not separately confirmed.",
+   "correct": "The source says the M31 is externally identical to the M30, listed in a table with 3.94 m length and 227 mm diameter, with four small control fins in the nose. The 17:1 dart with nose canards is therefore sourced for the M31.",
+   "source": "https://designation-systems.net/dusrm/app4/mlrs.html"
+  }
+ ]
+}

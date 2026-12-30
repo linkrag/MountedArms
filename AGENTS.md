@@ -80,5 +80,6 @@ Só em `Docs/STATUS.md` (o que está aberto). Histórico: buscar em `Docs/archiv
 | `Docs/HISTORY.md` | linha do tempo dos problemas e correções |
 | `Docs/CHANGELOG.md` | versões para jogador (inglês), espelhadas na descrição da Oficina |
 | `Docs/TOOLING.md` | compilar, validar, texturas, caminhos, restrições do ambiente |
+| `Docs/sprites/` | sprites pelas armas reais: `research.json` (fichas e fontes, dos dois mods; buscar, não ler inteiro) e prompts por lote |
 | `Docs/TEMPLATE_NOVA_TORRETA.md` | checklist + esqueletos para nova torreta |
 | `Docs/MIGRATION_1_7.md` | migração para RimWorld 1.7 (Waylith): auditoria, riscos, toolchain (vale para os dois mods) |
