@@ -94,3 +94,7 @@
 - Outros buracos do tiro instantâneo, achados na revisão: o `RayCast` ignora escudos (`StoppedByShield`), o `VerbCIWS` continua a rajada com o alvo já destruído (`Verb_LaserCIWS`) e, sem CE, erro para fora do mapa sumia sem feixe.
 - Em tiro íngreme a torreta aponta para onde a granada é **vista** (altura vira +z) e o projétil sai pelo rumo no solo, às vezes oposto. Os primeiros quadros são desenhados a partir do cano (`MuzzleStart`); o voo real não muda.
 - **Lição:** o topo da torreta aponta para a **direita** na textura. Medir cano: frente = x, lateral = y (para baixo = direita da arma).
+
+## Strategic: projétil saindo do meio do lançador (31/dez/2026)
+- Prints do usuário: o CE lança do centro e desenha altura como norte, então o míssil nascia no meio e torto em relação ao tubo. Corrigido só no desenho (`LaunchTube.cs`, `LAUNCH.md`).
+- **Lição (revisão):** os estilhaços do CE (`CompFragments`) também passam pelo `ProjectileCE.Launch` de 8 argumentos, com o operador como `launcher`. Para saber se o tiro saiu da arma, compare `equipment` com `turret.Gun`.
