@@ -98,3 +98,4 @@
 ## Strategic: projétil saindo do meio do lançador (31/dez/2026)
 - Prints do usuário: o CE lança do centro e desenha altura como norte, então o míssil nascia no meio e torto em relação ao tubo. Corrigido só no desenho (`LaunchTube.cs`, `LAUNCH.md`).
 - **Lição (revisão):** os estilhaços do CE (`CompFragments`) também passam pelo `ProjectileCE.Launch` de 8 argumentos, com o operador como `launcher`. Para saber se o tiro saiu da arma, compare `equipment` com `turret.Gun`.
+- **2ª rodada:** a saída pela boca se juntava ao arco do CE e, atirando para o sul, dava uma volta para o norte (o usuário achou horrível). M270, HIMARS e M777 passaram a voar reto até o alvo. **Lição:** efeito visual estranho que já se vê na simulação se corrige ou se pergunta antes de entregar; não se descreve como esperado.
