@@ -27,10 +27,7 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
 6. **Sprites do lote 1 sem CE** (1.1.2; com CE confirmado em 30/dez): tiro e clarão saem da boca do cano; inimigo colado no Mk44 ainda é atingido.
 7. **Sprites do lote 2** (1.1.3): com CE, prints de 31/dez mostram Bofors, ZU, Phalanx, Goalkeeper, Iron Beam e Avenger encaixados, com tiro na boca. Faltam:
    - Leonidas e item Stinger; os ícones; tudo sem CE.
-8. **Correções de 31/dez** (1.1.3, com e sem CE):
-   - Bofors duplo, quádruplo e ZU: clarão no cano que atirou, em rodízio; os tiros convergem no alvo e acertam perto e longe;
-   - Avenger: mísseis saem dos casulos, um de cada vez, e seguem interceptando;
-   - Iron Beam: feixe turquesa contínuo na rajada, sem chama; queima alvos no solo e derruba granadas/mísseis (CE); para em escudo de mecanoide. Em save antigo com Iron Beam no CE, um aviso "Replaced verb" no log é esperado uma vez.
+8. **Clarão por cano, casulos do Avenger e feixe do Iron Beam** (1.1.3): confirmados em 31/dez no geral. Não relatados: sem CE; interceptação do Iron Beam (CE) e feixe parando em escudo de mecanoide.
 
 Números e defNames: `Docs/TURRETS.md`.
 

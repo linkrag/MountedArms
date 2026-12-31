@@ -92,3 +92,6 @@ Ambiente: RimWorld 1.6 ou 1.7 (o jogo local está no 1.7.4985 desde 25/out/2026)
 ## Confirmado em 31/dez/2026: alvo colado nas CIWS com CE (1.1.3)
 - Evidência: print e relato do usuário ("consegue atirar em uma parede logo a frente"), lido como teste do alvo colado: Phalanx e Goalkeeper destruíram a parede encostada.
 - Pelo código do CE, parede perto da arma só é atingida se for o alvo dado; a que não é alvo bloqueia a mira no solo. A interceptação ignora parede (regra do CE: tiro para o alto).
+
+## Confirmado em 31/dez/2026: clarão por cano, casulos do Avenger e feixe do Iron Beam (1.1.3)
+- Evidência: relato do usuário ("Testei no jogo, ficou bom") e print do feixe turquesa saindo da lente; sem erro nosso no log da sessão. Os itens não foram relatados um a um.
