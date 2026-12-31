@@ -88,3 +88,7 @@ Ambiente: RimWorld 1.6 ou 1.7 (o jogo local está no 1.7.4985 desde 25/out/2026)
 - Evidência: relato do usuário ("Ficou bom") depois da 2ª correção; os itens não foram relatados um a um.
 - Sprites novos: Gatling, M240, M134, M2, Mk 19, Mk44, TOW, M252, B-8 e APKWS.
 - Com CE: projétil, clarão, chama e fumaça na boca (`SourceCE/MuzzleCE.cs`); altura de tiro 0,85 (por cima de saco de areia); APKWS pela frente do lançador.
+
+## Confirmado em 31/dez/2026: alvo colado nas CIWS com CE (1.1.3)
+- Evidência: print e relato do usuário ("consegue atirar em uma parede logo a frente"), lido como teste do alvo colado: Phalanx e Goalkeeper destruíram a parede encostada.
+- Pelo código do CE, parede perto da arma só é atingida se for o alvo dado; a que não é alvo bloqueia a mira no solo. A interceptação ignora parede (regra do CE: tiro para o alto).

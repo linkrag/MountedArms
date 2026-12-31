@@ -992,6 +992,10 @@
       <li Class="MountedArms.MuzzleExtension">
         <distance>1.91</distance>
         <flashScale>13</flashScale>
+        <barrels>
+          <li>-0.18</li>
+          <li>0.06</li>
+        </barrels>
       </li>
     </modExtensions>
     <researchPrerequisites>
@@ -1068,6 +1072,12 @@
       <li Class="MountedArms.MuzzleExtension">
         <distance>1.89</distance>
         <flashScale>13</flashScale>
+        <barrels>
+          <li>-0.73</li>
+          <li>-0.48</li>
+          <li>0.35</li>
+          <li>0.61</li>
+        </barrels>
       </li>
     </modExtensions>
     <researchPrerequisites>
@@ -1144,6 +1154,10 @@
       <li Class="MountedArms.MuzzleExtension">
         <distance>2.02</distance>
         <flashScale>10</flashScale>
+        <barrels>
+          <li>-0.11</li>
+          <li>0.12</li>
+        </barrels>
       </li>
     </modExtensions>
     <researchPrerequisites>
@@ -1213,6 +1227,10 @@
       <li Class="MountedArms.MuzzleExtension">
         <distance>0.91</distance>
         <flashScale>10</flashScale>
+        <barrels>
+          <li>-0.84</li>
+          <li>0.84</li>
+        </barrels>
       </li>
     </modExtensions>
     <researchPrerequisites>
@@ -1356,7 +1374,7 @@
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
         <distance>0.87</distance>
-        <flashScale>10</flashScale>
+        <flashScale>0</flashScale>
       </li>
     </modExtensions>
     <researchPrerequisites>

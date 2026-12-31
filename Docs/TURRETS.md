@@ -20,7 +20,7 @@ Todas aparecem na aba **Militar** do Architect (`MA_Military`, desde 2/nov/2026,
 | MA_Turret_ZU23_AA / MA_Gun_ZU23_AA | tripulada 2x2 | 260/0/4/0 | – | 9000 | MA_Research_ZU23 | 36,9 · – · 10 · 3 | 1,0 / 3,0 | NÃO confirmado |
 | MA_Turret_Avenger / MA_Gun_Avenger | auto 2x2 | 240/0/6/0 | 150 W | 14000 | MA_Research_Stinger | 49,9 · 7,9 · 2 · 40 | 2,0 / 8,0 | NÃO confirmado |
 | MA_Turret_Goalkeeper / MA_Gun_Goalkeeper | auto 2x2 | 550/150/12/3 | 900 W | 34000 | MA_Research_Goalkeeper | 38,9 · – · 40 · 1 | 0,6 / 3,5 | NÃO confirmado |
-| MA_Turret_LaserCIWS / MA_Gun_LaserCIWS | auto 2x2 (+20 ouro) | 300/120/8/4 | 2000 W | 30000 | MA_Research_LaserCIWS | 44,9 · – · 3 · 10 | 1,5 / 2,0 | NÃO confirmado |
+| MA_Turret_LaserCIWS / MA_Gun_LaserCIWS | auto 2x2 (+20 ouro) | 300/120/8/4 | 2000 W | 30000 | MA_Research_LaserCIWS | 44,9 · – · 3 · 10 | 1,5 / 2,0 | NÃO confirmado; feixe instantâneo |
 | MA_Turret_APKWS_Battery / MA_Gun_APKWS_Battery | auto, fogo indireto (isMortar, projétil flyOverhead) | 380/60/8/1 | 250 W | 26000 | MA_Research_Missiles | 500 · 29,9 · 6 · 10 | 3,0 / 22,0 | NÃO confirmado |
 | MA_Turret_RailgunLight / MA_Gun_RailgunLight | auto 2x2 (+20 ouro) | 350/120/8/3 | 200 W + 60 Wd/tiro | 30000 | MA_Research_RailgunLight | 64,9 · 14,9 · 1 (dano 70, AP 1,2, 2 alvos ×0,75) | 2,0 / carga 4 s | sprite e tiro (CE) confirmados 29/dez; resto no STATUS |
 | MA_Turret_RailgunMedium / MA_Gun_RailgunMedium | auto 3x3 (+40 ouro) | 500/200/12/6 | 300 W + 120 Wd/tiro | 40000 | MA_Research_RailgunMedium | 74,9 · 14,9 · 1 (dano 110, AP 1,5, 4 alvos ×0,75) | 2,0 / carga 8 s | sprite e tiro (CE) confirmados 29/dez; resto no STATUS |

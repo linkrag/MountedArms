@@ -25,10 +25,12 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
    - o risco luminoso segue atrás do primeiro alvo e para em parede; sem CE, atravessam 2 e 4 (com CE, confirmado);
    - dano novo no CE (leve 110, média 170; metade em humano sem armadura): tigre e centopeia não devem mais cair sempre com um tiro.
 6. **Sprites do lote 1 sem CE** (1.1.2; com CE confirmado em 30/dez): tiro e clarão saem da boca do cano; inimigo colado no Mk44 ainda é atingido.
-7. **Sprites do lote 2** (1.1.3, com e sem CE): Phalanx, Goalkeeper, Bofors duplo e quádruplo, ZU-23-2, Avenger, Iron Beam, Leonidas e item Stinger.
-   - tamanho, encaixe de topo e base e ícones; tiro e clarão na boca do cano; inimigo colado ainda é atingido (Goalkeeper, Bofors e ZU têm ~2 células de cano);
-   - Bofors quádruplo no CE: os tiros saem entre os canos desenhados (posição lateral mantida pela pontaria, ver `DECISIONS.md`);
-   - Avenger: os mísseis saem do centro da torre, não dos casulos (já era assim).
+7. **Sprites do lote 2** (1.1.3): com CE, prints de 31/dez mostram Bofors, ZU, Phalanx, Goalkeeper, Iron Beam e Avenger encaixados, com tiro na boca. Faltam:
+   - Leonidas e item Stinger; os ícones; tudo sem CE.
+8. **Correções de 31/dez** (1.1.3, com e sem CE):
+   - Bofors duplo, quádruplo e ZU: clarão no cano que atirou, em rodízio; os tiros convergem no alvo e acertam perto e longe;
+   - Avenger: mísseis saem dos casulos, um de cada vez, e seguem interceptando;
+   - Iron Beam: feixe turquesa contínuo na rajada, sem chama; queima alvos no solo e derruba granadas/mísseis (CE); para em escudo de mecanoide. Em save antigo com Iron Beam no CE, um aviso "Replaced verb" no log é esperado uma vez.
 
 Números e defNames: `Docs/TURRETS.md`.
 

@@ -34,7 +34,7 @@
 ## Validadores
 `python tools/check.py` e `python tools/check_ce.py` (env `RW_ROOT`, `CE_ROOT`). Falsos positivos conhecidos: `MISSING manWorkType Violent` e `XPATH MATCHES NOTHING` nos Conditionals de `comps` (bateria, Bofors, CIWS, ZU-23, Avenger, Goalkeeper, laser). Os defs de `1.6/CE/Defs` são lidos junto. `check_ce.py` precisa de `lxml` (`pip install lxml`).
 `python tools/check_defnames.py`: falha se algum ThingDef termina em dígito (rodar SEMPRE antes de entregar).
-**Chama da boca (CE):** `python tools/gen_muzzle_flame.py` gera `1.6/CE/Textures/MountedArms/MuzzleFlame.png`.
+**Chama da boca (CE):** `python tools/gen_muzzle_flame.py` gera `1.6/CE/Textures/MountedArms/MuzzleFlame.png`. **Feixe do laser:** `python tools/gen_laser_beam.py` gera `1.6/Textures/MountedArms/LaserBeam.png`.
 
 **Sprites do Gemini:** `python tools/gemini_sprites.py ../../gemini_pics <saída> [<Nome>...]` recorta o magenta, corrige proporções, põe escala real, pivô, contorno e sombra, e gera Base/Top/Icon; imprime o `turretTopDrawSize` o `drawSize` da base e a distância da boca (`MuzzleExtension.distance`) para o XML (`Buildings.xml`); mudou uma arma da lista, atualize também `TURRETS` em `tools/gen_preview.py`. `check_ce.py` precisa de `RW_ROOT` e `CE_ROOT` no ambiente e lê a cópia publicada (rode depois do deploy). Medidas e correções por arma ficam na tabela `GUNS`; itens soltos, em `ITEMS`. Rode duas armas por processo, em paralelo. As imagens cruas ficam em `_dev/gemini_pics` (fora do git).
 

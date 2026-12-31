@@ -5,6 +5,7 @@
   - Guns are converted with CE's PatchOperationMakeGunCECompatible (CE verb, ammo, fire modes).
   - Aim time in CE comes from the VERB warmupTime (CE ignores building.turretBurstWarmupTime).
   - Muzzle position uses CE's MultiBarrelExtension: offset (lateral, forward) in cells from the turret center.
+    Lateral = where the barrel is drawn, the same numbers as MuzzleExtension.barrels; SourceCE/MuzzleCE.cs aims each barrel at the target.
   - Turrets become CombatExtended.Building_TurretGunCE; the steel "barrel" refuel is removed (ammo replaces it).
 -->
 <Patch>
@@ -1018,8 +1019,8 @@
 		<value>
 			<li Class="CombatExtended.MultiBarrelExtension">
 				<offsets>
-					<li>(-0.12,0.6)</li>
-					<li>(0.12,0.6)</li>
+					<li>(-0.18,0.6)</li>
+					<li>(0.06,0.6)</li>
 				</offsets>
 			</li>
 		</value>
@@ -1158,10 +1159,10 @@
 		<value>
 			<li Class="CombatExtended.MultiBarrelExtension">
 				<offsets>
-					<li>(-0.4,0.6)</li>
-					<li>(-0.2,0.6)</li>
-					<li>(0.2,0.6)</li>
-					<li>(0.4,0.6)</li>
+					<li>(-0.73,0.6)</li>
+					<li>(-0.48,0.6)</li>
+					<li>(0.35,0.6)</li>
+					<li>(0.61,0.6)</li>
 				</offsets>
 			</li>
 		</value>
@@ -1383,7 +1384,7 @@
 			<li Class="CombatExtended.MultiBarrelExtension">
 				<offsets>
 					<li>(-0.11,0.6)</li>
-					<li>(0.11,0.6)</li>
+					<li>(0.12,0.6)</li>
 				</offsets>
 			</li>
 		</value>
@@ -1506,6 +1507,18 @@
 				</comps>
 			</value>
 		</nomatch>
+	</Operation>
+	<!-- one pod at a time; forward 0 keeps the flight time CE's interception counts on -->
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="MA_Gun_Avenger"]</xpath>
+		<value>
+			<li Class="CombatExtended.MultiBarrelExtension">
+				<offsets>
+					<li>(-0.84,0)</li>
+					<li>(0.84,0)</li>
+				</offsets>
+			</li>
+		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="MA_Turret_Avenger"]</xpath>
@@ -1676,7 +1689,7 @@
 		<value><description>A powered close-in weapon system with a seven-barrel 30 mm rotary cannon and its own radars. It shoots down incoming artillery shells and missiles, and shreds ground targets, with a very fast traverse and enormous power draw. Needs 30 mm ammunition loaded. May explode when damaged.</description></value>
 	</Operation>
 
-	<!-- Laser CIWS: no AmmoUser at all (never needs ammo); fast CE pulse projectile -->
+	<!-- Laser CIWS: no AmmoUser at all (never needs ammo); instant beam, no powder flash -->
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>MA_Gun_LaserCIWS</defName>
 		<statBases>
@@ -1697,7 +1710,7 @@
 			<burstShotCount>3</burstShotCount>
 			<soundCast>ChargeLance_Fire</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
-			<muzzleFlashScale>12</muzzleFlashScale>
+			<muzzleFlashScale>0</muzzleFlashScale>
 			<recoilPattern>Mounted</recoilPattern>
 		</Properties>
 		<FireModes>
@@ -1710,17 +1723,17 @@
 		<xpath>Defs/ThingDef[defName="MA_Gun_LaserCIWS"]/verbs</xpath>
 		<value>
 			<li Class="CombatExtended.VerbProperties_CIWSProjectile">
-				<verbClass>CombatExtended.VerbCIWSProjectile</verbClass>
+				<verbClass>MountedArms.CE.Verb_LaserCIWS</verbClass>
 				<recoilAmount>0.2</recoilAmount>
 				<hasStandardCommand>true</hasStandardCommand>
-				<defaultProjectile>MA_Bullet_LaserPulse</defaultProjectile>
+				<defaultProjectile>MA_Bullet_LaserIntercept</defaultProjectile>
 				<warmupTime>0.3</warmupTime>
 				<range>100</range>
 				<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
 				<burstShotCount>3</burstShotCount>
 				<soundCast>ChargeLance_Fire</soundCast>
 				<soundCastTail>GunTail_Heavy</soundCastTail>
-				<muzzleFlashScale>12</muzzleFlashScale>
+				<muzzleFlashScale>0</muzzleFlashScale>
 				<recoilPattern>Mounted</recoilPattern>
 				<holdFireLabel>HoldCloseInProjectilesFire</holdFireLabel>
 				<holdFireDesc>HoldCloseInProjectilesFireDesc</holdFireDesc>

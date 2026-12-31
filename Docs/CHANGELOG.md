@@ -4,7 +4,10 @@ Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR
 
 ## 1.1.3 (2026-12-31)
 - New sprites for the air-defense turrets, redrawn from the real weapons at real proportions: Phalanx, Goalkeeper, Bofors twin and quad, ZU-23-2, Avenger, Iron Beam and Leonidas, plus the Stinger missile item. Long barrels may reach past the base; the space a turret takes up is unchanged.
-- Shots and muzzle flashes of these turrets now appear at the tip of the new barrels.
+- Shots and muzzle flashes of these turrets now appear at the tip of the new barrels, one barrel at a time on the Bofors and the ZU-23-2.
+- The Avenger's missiles leave from its two pods in turn, not from the middle of the turret.
+- The Iron Beam now fires an actual laser beam: it hits instantly and leaves burns.
+- Combat Extended: guns with several barrels aim each one at the target, so the outer barrels no longer shoot to the side of it.
 - Corrected descriptions: the Bofors twin's operators sit on either side of the guns, and the Leonidas emitter disables electronics instead of burning them out.
 
 ## 1.1.2 (2026-12-30)

@@ -55,7 +55,9 @@
 [b]1.1.3[/b] (2026-12-31)
 [list]
 [*]New sprites for the air-defense turrets (Phalanx, Goalkeeper, Bofors, ZU-23-2, Avenger, Iron Beam, Leonidas) and the Stinger item, redrawn from the real weapons.
-[*]Their shots and flashes come out of the tip of the new barrels.
+[*]Their shots and flashes come out of the tip of each barrel, and the Avenger's missiles out of its pods.
+[*]The Iron Beam fires a real beam: instant hit, burns.
+[*]CE: every barrel of a multi-barrel gun is aimed at the target.
 [*]Corrected descriptions of the Bofors twin and the Leonidas emitter.
 [/list]
 [b]1.1.2[/b] (2026-12-30)

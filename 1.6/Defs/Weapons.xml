@@ -753,17 +753,18 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Bullet_LaserBolt</defName>
-    <label>laser pulse</label>
+    <label>laser beam</label>
+    <thingClass>MountedArms.Bullet_Laser</thingClass>
     <graphicData>
       <texPath>Things/Projectile/ChargeLanceShot</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <shaderType>TransparentPostLight</shaderType>
     </graphicData>
     <projectile>
-      <damageDef>Bullet</damageDef>
+      <damageDef>MA_LaserBurn</damageDef>
       <damageAmountBase>24</damageAmountBase>
       <armorPenetrationBase>0.55</armorPenetrationBase>
-      <speed>160</speed>
+      <speed>100000</speed> <!-- light: arrives on the next tick -->
     </projectile>
   </ThingDef>
 

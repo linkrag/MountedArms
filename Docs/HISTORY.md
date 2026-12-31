@@ -87,3 +87,10 @@
 - **2ª rodada (30/dez):** esconder o projétil até a boca fez o tiro surgir 2 a 3 células adiante, porque a bala voa isso por tick e o CE nem desenha o 1º quadro de torreta tripulada. Agora ele é desenhado na boca enquanto está dentro do cano. **Lição:** projétil rápido não se esconde, se reposiciona.
 - O clarão existia (nenhum mod o remove), mas o `ShotFlash` é um brilho difuso de 0,1 s; ganhou uma chama própria (`MA_Fleck_MuzzleFlame`). A APKWS não tinha `MuzzleExtension`, por isso saía do meio.
 - Os sacos na frente seguravam os tiros: altura 0,5 (`fillPercent`) contra 0,55 a 0,65 do saco. Agora 0,85 na `MA_TurretBase` com CE.
+
+## Laser de interceptação no CE precisa de classe própria (31/dez/2026)
+- `VerbCIWS` só aceita `ProjectileCE_CIWS`, e o `RayCast` do CE só aceita `LaserBeamCE` (com outra classe dá NRE). Solução: `ProjectileCE_LaserCIWS` troca o `RayCast` (`SourceCE/LaserCE.cs`).
+- A assinatura do `RayCast` difere entre o CE da 1.6 e o da 1.7: `#if NET472`.
+- Outros buracos do tiro instantâneo, achados na revisão: o `RayCast` ignora escudos (`StoppedByShield`), o `VerbCIWS` continua a rajada com o alvo já destruído (`Verb_LaserCIWS`) e, sem CE, erro para fora do mapa sumia sem feixe.
+- Em tiro íngreme a torreta aponta para onde a granada é **vista** (altura vira +z) e o projétil sai pelo rumo no solo, às vezes oposto. Os primeiros quadros são desenhados a partir do cano (`MuzzleStart`); o voo real não muda.
+- **Lição:** o topo da torreta aponta para a **direita** na textura. Medir cano: frente = x, lateral = y (para baixo = direita da arma).

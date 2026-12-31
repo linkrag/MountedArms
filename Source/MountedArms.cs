@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
+using System.Runtime.CompilerServices;
 using HarmonyLib;
 using RimWorld;
 using UnityEngine;
@@ -20,6 +21,23 @@ namespace MountedArms
         /// <summary>Scale of the muzzle flash spawned at the muzzle. 0 = no flash.
         /// Set muzzleFlashScale to 0 on the gun verb so the vanilla flash (at the center) is not duplicated.</summary>
         public float flashScale = 9f;
+
+        /// <summary>Several barrels or tubes fired in turn: cells to the right of the axis (negative = left), one per barrel.
+        /// Vanilla only; CE reads the same numbers from the gun's MultiBarrelExtension.</summary>
+        public List<float> barrels;
+
+        // shots fired so far by each turret; not saved, it only picks the next barrel
+        private static readonly ConditionalWeakTable<Thing, StrongBox<int>> shots = new ConditionalWeakTable<Thing, StrongBox<int>>();
+
+        public float NextBarrel(Thing turret)
+        {
+            if (barrels.NullOrEmpty())
+            {
+                return 0f;
+            }
+            StrongBox<int> count = shots.GetOrCreateValue(turret);
+            return barrels[count.Value++ % barrels.Count];
+        }
     }
 
     /// <summary>Hides Combat Extended's "attack a world tile" artillery gizmo on this building.</summary>
@@ -113,7 +131,9 @@ namespace MountedArms
 
                 // Never start beyond the target: a long barrel can reach past an adjacent enemy.
                 float gap = (usedTarget.CenterVector3 - origin).MagnitudeHorizontal();
-                origin += dir * Mathf.Min(ext.distance, gap * 0.8f);
+                float forward = Mathf.Min(ext.distance, gap * 0.8f);
+                Vector3 right = new Vector3(dir.z, 0f, -dir.x);
+                origin += dir * forward + right * (ext.NextBarrel(turret) * forward / Mathf.Max(0.01f, ext.distance));
 
                 if (ext.flashScale > 0.01f && turret.Map != null)
                 {

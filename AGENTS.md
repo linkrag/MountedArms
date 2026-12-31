@@ -21,8 +21,8 @@ Bin/<versão>/Assemblies/      MountedArms.dll, MountedArmsFx.dll (NÃO versiona
 Bin/<versão>/CE/Assemblies/   MountedArmsCE.dll (NÃO versionada)
 1.6/Languages/{English,PortugueseBrazilian}/Keyed/MountedArms.xml   (+ PortugueseBrazilian/DefInjected/DesignationCategoryDef para o rótulo da aba "Militar")
 1.6/Textures/MountedArms/<Nome>_{Base,Top,Icon}.png
-Source/                  C# (MountedArms.cs, BarrelHeat.cs, SlewArc.cs, Railgun.cs: baterias, capacitor e dardo; Microwave.cs: cone de EMP; MountedArms.csproj) — NÃO referencia CE
-SourceCE/                C# só-CE (botão Descarregar, efeitos de lançamento no CE, RailgunCE.cs: dardo que atravessa; MuzzleCE.cs: projétil, clarão, chama e fumaça na boca do cano; referencia o MountedArms.csproj; MountedArmsCE.csproj)
+Source/                  C# (MountedArms.cs, BarrelHeat.cs, SlewArc.cs, Railgun.cs: baterias, capacitor e dardo; Microwave.cs: cone de EMP; Laser.cs: feixe; MountedArms.csproj) — NÃO referencia CE
+SourceCE/                C# só-CE (botão Descarregar, efeitos de lançamento no CE, RailgunCE.cs: dardo que atravessa; MuzzleCE.cs: projétil, clarão, chama e fumaça na boca de cada cano, canos convergindo no alvo; LaserCE.cs: feixe contra solo e projéteis; referencia o MountedArms.csproj; MountedArmsCE.csproj)
 SourceFx/                C# (efeitos de lançamento, LaunchFxExtension; MountedArmsFx.csproj), carregada com e sem CE
 build.ps1, Directory.Build.props   build das duas versões (SDK .NET 10; ver Docs/TOOLING.md)
 Docs/                    regras, decisões, notas CE, status, ferramentas
