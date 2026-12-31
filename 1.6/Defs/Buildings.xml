@@ -692,6 +692,7 @@
     <description>An automated mount for a six-barrel 20 mm rotary cannon with a radar-driven, very fast traverse. It unloads an enormous burst in a short time, at the cost of high power use, a lot of steel and quick barrel heating. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/CIWS_Base</texPath>
+      <drawSize>(2.35,2.35)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/CIWS_Icon</uiIconPath>
     <statBases>
@@ -751,11 +752,11 @@
       <turretGunDef>MA_Gun_CIWS_Vulcan</turretGunDef>
       <turretBurstWarmupTime>0.8</turretBurstWarmupTime>
       <turretBurstCooldownTime>3.0</turretBurstCooldownTime>
-      <turretTopDrawSize>2.06</turretTopDrawSize>
+      <turretTopDrawSize>3.05</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>1.42</distance>
         <flashScale>9</flashScale>
       </li>
     </modExtensions>
@@ -928,9 +929,10 @@
   <ThingDef ParentName="MA_MannedTurretBase">
     <defName>MA_Turret_Bofors_Twin</defName>
     <label>Bofors 40mm L/60 twin</label>
-    <description>A manned twin mount for 40 mm Bofors L/60 automatic guns, the classic naval anti-aircraft weapon. The gunner sits between the guns and the mount traverses a full circle. Fires steady bursts of heavy shells at long range and needs no power. Its barrels must be refurbished with steel after use. May explode when damaged.</description>
+    <description>A manned twin mount for 40 mm Bofors L/60 automatic guns, the classic naval anti-aircraft weapon. Its operators sit on either side of the guns and the mount traverses a full circle. Fires steady bursts of heavy shells at long range and needs no power. Its barrels must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/BoforsTwin_Base</texPath>
+      <drawSize>(2.35,2.35)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/BoforsTwin_Icon</uiIconPath>
     <statBases>
@@ -984,11 +986,11 @@
       <turretGunDef>MA_Gun_Bofors_Twin</turretGunDef>
       <turretBurstWarmupTime>1.4</turretBurstWarmupTime>
       <turretBurstCooldownTime>3.5</turretBurstCooldownTime>
-      <turretTopDrawSize>2.24</turretTopDrawSize>
+      <turretTopDrawSize>4.00</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>1.91</distance>
         <flashScale>13</flashScale>
       </li>
     </modExtensions>
@@ -1003,7 +1005,7 @@
     <description>A manned quadruple mount for 40 mm Bofors L/60 automatic guns, as fitted to battleships and cruisers. Twice the barrels of the twin mount for a much heavier volume of fire, but large and expensive. Needs no power. Its barrels must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/BoforsQuad_Base</texPath>
-      <drawSize>(3,3)</drawSize>
+      <drawSize>(3.35,3.35)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/BoforsQuad_Icon</uiIconPath>
     <size>(3,3)</size>
@@ -1060,11 +1062,11 @@
       <turretGunDef>MA_Gun_Bofors_Quad</turretGunDef>
       <turretBurstWarmupTime>1.6</turretBurstWarmupTime>
       <turretBurstCooldownTime>3.5</turretBurstCooldownTime>
-      <turretTopDrawSize>2.19</turretTopDrawSize>
+      <turretTopDrawSize>4.00</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>1.89</distance>
         <flashScale>13</flashScale>
       </li>
     </modExtensions>
@@ -1082,6 +1084,7 @@
     <description>A light manned mount with two 23 mm autocannons, the classic cheap anti-aircraft gun. Very fast to traverse by hand, it pours out long bursts of medium-caliber shells. Needs no power. Its barrels must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/ZU23_Base</texPath>
+      <drawSize>(2.55,2.55)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/ZU23_Icon</uiIconPath>
     <statBases>
@@ -1135,11 +1138,11 @@
       <turretGunDef>MA_Gun_ZU23_AA</turretGunDef>
       <turretBurstWarmupTime>1.0</turretBurstWarmupTime>
       <turretBurstCooldownTime>3.0</turretBurstCooldownTime>
-      <turretTopDrawSize>2.43</turretTopDrawSize>
+      <turretTopDrawSize>4.25</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>2.02</distance>
         <flashScale>10</flashScale>
       </li>
     </modExtensions>
@@ -1154,6 +1157,7 @@
     <description>A powered turret with two pods of four Stinger heat-seeking missiles. Fires pairs of light guided missiles at long range. Missiles cost steel to rearm. Needs power. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Avenger_Base</texPath>
+      <drawSize>(2.45,2.45)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/Avenger_Icon</uiIconPath>
     <statBases>
@@ -1203,11 +1207,11 @@
       <turretGunDef>MA_Gun_Avenger</turretGunDef>
       <turretBurstWarmupTime>2.0</turretBurstWarmupTime>
       <turretBurstCooldownTime>8.0</turretBurstCooldownTime>
-      <turretTopDrawSize>2.4</turretTopDrawSize>
+      <turretTopDrawSize>2.55</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>0.91</distance>
         <flashScale>10</flashScale>
       </li>
     </modExtensions>
@@ -1222,6 +1226,7 @@
     <description>A powered close-in weapon system with a seven-barrel 30 mm rotary cannon and its own radars. Heavier and harder-hitting than the 20 mm CIWS, with a very fast traverse and enormous power draw. Its barrels must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Goalkeeper_Base</texPath>
+      <drawSize>(2.7,2.7)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/Goalkeeper_Icon</uiIconPath>
     <statBases>
@@ -1281,11 +1286,11 @@
       <turretGunDef>MA_Gun_Goalkeeper</turretGunDef>
       <turretBurstWarmupTime>0.6</turretBurstWarmupTime>
       <turretBurstCooldownTime>3.5</turretBurstCooldownTime>
-      <turretTopDrawSize>2.06</turretTopDrawSize>
+      <turretTopDrawSize>4.35</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>2.08</distance>
         <flashScale>10</flashScale>
       </li>
     </modExtensions>
@@ -1300,6 +1305,7 @@
     <description>A powered high-energy laser turret. It needs no ammunition at all, but draws a huge amount of power and must pause when its optics overheat. Very accurate at long range. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/LaserCIWS_Base</texPath>
+      <drawSize>(2.35,2.35)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/LaserCIWS_Icon</uiIconPath>
     <statBases>
@@ -1345,11 +1351,11 @@
       <turretGunDef>MA_Gun_LaserCIWS</turretGunDef>
       <turretBurstWarmupTime>1.5</turretBurstWarmupTime>
       <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
-      <turretTopDrawSize>2.38</turretTopDrawSize>
+      <turretTopDrawSize>1.95</turretTopDrawSize>
     </building>
     <modExtensions>
       <li Class="MountedArms.MuzzleExtension">
-        <distance>0.6</distance>
+        <distance>0.87</distance>
         <flashScale>10</flashScale>
       </li>
     </modExtensions>
@@ -1526,6 +1532,7 @@
     <description>A powered high-power microwave weapon. Instead of shooting it sends an electromagnetic pulse over a wide cone: hostile mechanoids and turrets are stunned and shields collapse if their generator or wearer is inside it. People are unharmed, and it never picks them as targets. Walls block it and your own electronics are not affected. Each pulse drains energy from the batteries of its power net, never below 10% of their charge: without batteries it cannot fire. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Microwave_Base</texPath>
+      <drawSize>(2.45,2.45)</drawSize>
     </graphicData>
     <uiIconPath>MountedArms/Microwave_Icon</uiIconPath>
     <placeWorkers Inherit="False">
@@ -1570,7 +1577,7 @@
       <turretGunDef>MA_Gun_Microwave</turretGunDef>
       <turretBurstWarmupTime>2.0</turretBurstWarmupTime>
       <turretBurstCooldownTime>35</turretBurstCooldownTime>      <!-- cycle 37 s: just over the 36.7 s a mechanoid stays adapted to EMP -->
-      <turretTopDrawSize>2.62</turretTopDrawSize>
+      <turretTopDrawSize>2.35</turretTopDrawSize>
     </building>
     <researchPrerequisites>
       <li>MA_Research_Microwave</li>

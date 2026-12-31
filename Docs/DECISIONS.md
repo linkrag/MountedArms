@@ -82,4 +82,6 @@
 - Avenger e Stinger são pedidos na conversa do Iron Beam, depois de imagens já aceitas, porque o TOW só passou junto com outra imagem. Fundo transparente é testado só no topo do Leonidas, com a versão magenta garantida.
 
 - **Altura de tiro 0,85 no CE para todas as torretas de `MA_TurretBase`** (30/dez/2026): o usuário relatou os sacos de areia bloqueando os tiros. É o valor das torretas do CE; parede cheia segue bloqueando. O M252 (tiro indireto) fica como está.
+- **Escala do lote 2 (31/dez/2026):** Bofors e ZU-23-2 em 0,75x (em 1x a plataforma do Bofors cobriria a posição do operador); Avenger 0,95x; o resto 1 célula = 1 m. O domo do Phalanx (1 célula) e o Leonidas (2,1) não têm medida publicada: escolhidos para caber em 2x2.
+- **Posição lateral dos canos no CE** (`MultiBarrelExtension`): o CE soma o deslocamento sem corrigir o ângulo, então cano mais afastado erra mais. Duplo e ZU foram para o lugar desenhado (0,12 e 0,11, mais juntos que antes); o quádruplo fica em 0,2/0,4, embora o desenho tenha ~0,45/0,70. O Avenger segue sem deslocamento.
 - **Prompt de sprite no formato do ZU-23-2** (31/dez/2026): o usuário comparou no Bofors e achou bem melhor que a ficha técnica longa. O Gemini pesquisa e lista as proporções; o prompt só diz as peças, a vista, o eixo e o estilo.

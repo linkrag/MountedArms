@@ -1036,7 +1036,7 @@
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>MA_Gun_Microwave</defName>
     <label>microwave emitter array</label>
-    <description>A flat array of high-power microwave amplifiers that burns out electronics in a wide cone. Designed to attach to a turret.</description>
+    <description>A flat array of high-power microwave amplifiers that disables electronics in a wide cone. Designed to attach to a turret.</description>
     <graphicData>
       <texPath>MountedArms/Microwave_Top</texPath>
       <graphicClass>Graphic_Single</graphicClass>

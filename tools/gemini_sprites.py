@@ -13,7 +13,8 @@ N = 796 * U
 INK = np.array([24, 26, 29])
 
 # (raw file, length in cells of `span` units, span in units measured BEFORE `ops`, pivot BEFORE ops, ops)
-# ops: ('x'|'y', from, to, factor) stretches a strip; ('erase', x0, y0, x1, y1); ('gain', brightness)
+# ops: ('x'|'y', from, to, factor) stretches a strip; ('erase', x0, y0, x1, y1); ('gain', brightness[, x0, y0, x1, y1])
+#      ('fill', x0, y0, x1, y1, r, g, b): paints what is transparent inside the box
 #      ('scale', x0, y0, x1, y1, factor, cx, cy): resizes a loose part and moves it (keep it last)
 GUNS = {
  'Gatling': dict(k=1.05, top=('colt_top', 1.321, (40, 756), (352, 398), []),
@@ -38,7 +39,30 @@ GUNS = {
                base=('b8v20_base', 1.8, (80, 716), (398, 398), [('erase', 165, 330, 243, 462), ('erase', 554, 330, 630, 464)])),
  'APKWS': dict(k=1.0, top=('mlhs_top', 1.892, (40, 756), (398, 398), []),
                base=('mlhs_base', 1.85, (81, 715), (398, 398), [('gain', .78)])),       # darker than the launcher, so it reads
+ # radome = 1 cell (no sourced size): the deck frame then fills the 2x2 footprint; bare barrels 1.13 -> 0.9 radomes ahead
+ 'CIWS': dict(k=1.0, top=('phalanx_top', 1.0, (75, 395), (235, 398), [('x', 556, 674, .45)]),
+              base=('phalanx_base', 2.0, (105, 689), (398, 398), [])),
+ # scale from the 1 m tracking dish; search radar enlarged towards its real 2 m
+ 'Goalkeeper': dict(k=1.0, top=('goalkeeper_top', 1.0, (278, 520), (264, 398), [('scale', 23, 78, 318, 148, 1.3, 170, 103)]),
+                    base=('goalkeeper_base', 2.2, (61, 734), (398, 398), [('fill', 425, 292, 492, 356, 45, 48, 54)])),
+ # manned anti-aircraft guns share k, so the same Bofors has the same size on both mounts; barrels brought together
+ 'BoforsTwin': dict(k=.75, top=('bofors_twin_top', 3.78, (115, 753), (323, 398), [('y', 385, 417, .15)]),
+                    base=('bofors_twin_base', 2 / .75, (132, 663), (398, 398), [])),
+ 'BoforsQuad': dict(k=.75, top=('bofors_quad_top', 3.78, (166, 756), (362, 398), [('y', 532, 546, .1), ('y', 360, 440, .65), ('y', 257, 272, .1)]),
+                    base=('bofors_quad_base', 3 / .75, (36, 760), (398, 398), [])),
+ # 2A14 gun 2.55 m; the base is matched to the top by the turntable ring
+ 'ZU23': dict(k=.75, top=('ZU-23-2_top', 2.55, (295, 754), (270, 398), []),
+              base=('ZU-23-2_base', 2.92, (44, 755), (398, 398), [])),
+ 'Avenger': dict(k=.95, top=('avenger_top', 2.2, (54, 741), (358, 398), [('gain', .4, 640, 40, 662, 200), ('gain', .4, 640, 600, 662, 760)]),
+                 base=('avenger_base', 2.1 / .95, (55, 740), (398, 398), [('gain', .78)])),
+ # scale from the 450 mm optic (rim about 0.53 m)
+ 'LaserCIWS': dict(k=1.0, top=('rafael_top', .535, (288, 512), (373, 398), [('erase', 0, 470, 82, 560)]),
+                   base=('rafael_base', 2.0, (56, 739), (398, 398), [])),
+ # same pixel scale in both, so the turntable rings match; panel 1.7 -> 1.4 times the frame; darker base
+ 'Microwave': dict(k=1.0, top=('leonidas_top', 2.1, (63, 733), (398, 399), [('y', 552, 632, .5), ('y', 164, 244, .5)]),
+                   base=('leonidas_base', 2.1, (63, 733), (398, 398), [('gain', .78)])),
 }
+ITEMS = {'Stinger_Item': 'stinger'}      # no base or pivot: one loose object, drawn diagonally with its front up
 
 
 def key(path):
@@ -65,7 +89,10 @@ def build(raw, spec, k):
     a = key(f'{raw}/{f}.jpeg'); px, py = px * U, py * U
     for o in ops:
         if o[0] == 'gain':
-            a[..., :3] *= o[1]
+            x0, y0, x1, y1 = (v * U for v in (o[2:] or (0, 0, 796, 796))); a[y0:y1, x0:x1, :3] *= o[1]
+        elif o[0] == 'fill':
+            x0, y0, x1, y1 = (v * U for v in o[1:5]); b = a[y0:y1, x0:x1]; m = b[..., 3:] / 255
+            b[..., :3] = b[..., :3] * m + np.array(o[5:]) * (1 - m); b[..., 3] = 255
         elif o[0] == 'erase':
             x0, y0, x1, y1 = (v * U for v in o[1:]); a[y0:y1, x0:x1, 3] = 0
         elif o[0] == 'scale':
@@ -110,6 +137,15 @@ def compose(base, bc, top, tc, ppc=128, angle=0):
     return im
 
 
+def item(raw, f, out=256):
+    a = key(f'{raw}/{f}.jpeg'); ys, xs = np.nonzero(a[..., 3] > 30)
+    im = Image.fromarray(a[ys.min():ys.max() + 1, xs.min():xs.max() + 1].astype('uint8'))
+    pad = Image.new('RGBA', (N, N)); pad.alpha_composite(im, ((N - im.width) // 2, (N - im.height) // 2))
+    a = np.asarray(pad.rotate(45, Image.BICUBIC)).astype(float); ys, xs = np.nonzero(a[..., 3] > 30)
+    r = max(N / 2 - xs.min(), xs.max() - N / 2, N / 2 - ys.min(), ys.max() - N / 2)
+    return finish(a, N / 2, N / 2, r / .8, True)[0].resize((out, out), Image.LANCZOS)
+
+
 def icon(im, size=128):
     im = im.crop(im.getbbox()); s = max(im.size) + 8; o = Image.new('RGBA', (s, s)); o.alpha_composite(im, ((s - im.width) // 2, (s - im.height) // 2))
     return o.resize((size, size), Image.LANCZOS)
@@ -117,7 +153,9 @@ def icon(im, size=128):
 
 if __name__ == '__main__':
     raw, out = sys.argv[1:3]; os.makedirs(out, exist_ok=True)
-    for n in sys.argv[3:] or GUNS:
+    for n in sys.argv[3:] or [*GUNS, *ITEMS]:
+        if n in ITEMS:
+            item(raw, ITEMS[n]).save(f'{out}/{n}.png'); print(n, flush=True); continue
         g = GUNS[n]; b = GUNS[g['base']] if isinstance(g['base'], str) else g
         top, tc, muzzle = finish(*build(raw, g['top'], g['k']), True); base, bc, _ = finish(*build(raw, b['base'], b['k']), False)
         top.save(f'{out}/{n}_Top.png'); base.save(f'{out}/{n}_Base.png')

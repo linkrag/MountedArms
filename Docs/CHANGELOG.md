@@ -2,6 +2,11 @@
 
 Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR = new feature, PATCH = fixes/tweaks. Before each Workshop upload, bump `<modVersion>` in `About/About.xml`, this file and the Changelog section of `Docs/WORKSHOP_DESCRIPTION.txt` together (player-facing text, English).
 
+## 1.1.3 (2026-12-31)
+- New sprites for the air-defense turrets, redrawn from the real weapons at real proportions: Phalanx, Goalkeeper, Bofors twin and quad, ZU-23-2, Avenger, Iron Beam and Leonidas, plus the Stinger missile item. Long barrels may reach past the base; the space a turret takes up is unchanged.
+- Shots and muzzle flashes of these turrets now appear at the tip of the new barrels.
+- Corrected descriptions: the Bofors twin's operators sit on either side of the guns, and the Leonidas emitter disables electronics instead of burning them out.
+
 ## 1.1.2 (2026-12-30)
 - The railguns now carry their real names: ATLA 40mm railgun (light) and GA Blitzer railgun (medium).
 - New sprites for ten turrets, redrawn from the real weapons at real proportions: Gatling, M240, M134, M2, Mk 19, Mk44, TOW, M252, B-8 and APKWS. Long barrels may reach past the base; the space a turret takes up is unchanged.

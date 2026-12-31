@@ -1018,8 +1018,8 @@
 		<value>
 			<li Class="CombatExtended.MultiBarrelExtension">
 				<offsets>
-					<li>(-0.2,0.6)</li>
-					<li>(0.2,0.6)</li>
+					<li>(-0.12,0.6)</li>
+					<li>(0.12,0.6)</li>
 				</offsets>
 			</li>
 		</value>
@@ -1055,7 +1055,7 @@
 	</Operation>
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="MA_Turret_Bofors_Twin"]/description</xpath>
-		<value><description>A manned twin mount for 40 mm Bofors L/60 automatic guns, the classic naval anti-aircraft weapon. The gunner sits between the guns and the mount traverses a full circle. Besides ground targets, it shoots down incoming artillery shells, missiles and drop pods. Needs no power, but needs 40 mm ammunition loaded. May explode when damaged.</description></value>
+		<value><description>A manned twin mount for 40 mm Bofors L/60 automatic guns, the classic naval anti-aircraft weapon. Its operators sit on either side of the guns and the mount traverses a full circle. Besides ground targets, it shoots down incoming artillery shells, missiles and drop pods. Needs no power, but needs 40 mm ammunition loaded. May explode when damaged.</description></value>
 	</Operation>
 
 	<!-- Quad Bofors (CE): ground fire like CE's flak/sniper turret (40x311mmR, range 86) plus CIWS
@@ -1382,8 +1382,8 @@
 		<value>
 			<li Class="CombatExtended.MultiBarrelExtension">
 				<offsets>
-					<li>(-0.15,0.6)</li>
-					<li>(0.15,0.6)</li>
+					<li>(-0.11,0.6)</li>
+					<li>(0.11,0.6)</li>
 				</offsets>
 			</li>
 		</value>

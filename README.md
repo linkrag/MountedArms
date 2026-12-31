@@ -21,7 +21,7 @@ Mod de RimWorld 1.6 e 1.7 que adiciona **torretas baseadas em armas montadas mod
 | Morteiro M252 | tripulada, **portátil** | 81 mm, minifiável, montagem rápida |
 | Bateria de foguetes guiados | automática | fogo indireto em arco, como morteiro |
 | ZU-23-2 | tripulada | 23 mm duplo leve e barato; no CE intercepta projéteis e drop pods |
-| Avenger (Stinger) | automática | vanilla: mísseis leves contra o chão; CE: só abate drop pods |
+| Avenger (Stinger) | automática | vanilla: mísseis leves contra o chão; CE: abate mísseis, granadas de artilharia e drop pods |
 | Goalkeeper 30 mm | automática | CIWS pesado de 7 canos; no CE intercepta projéteis |
 | Sistema laser | automática (2000 W) | sem munição; no CE intercepta projéteis |
 | ATLA 40mm railgun (leve) | automática (200 W + 60 Wd por tiro) | dardo de alcance e perfuração extremos; atravessa até 2 alvos em linha, inclusive aliados |
