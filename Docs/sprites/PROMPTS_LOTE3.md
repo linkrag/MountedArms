@@ -5,6 +5,21 @@ Escrito em 31/dez/2026, na estrutura do ZU-23-2 (`PROMPTS_LOTE2_ZU.md`). Fichas:
 ## Imagens completas (31/dez)
 Todas estão em `_dev/gemini_pics`; os estados foram salvos como `_fill`/`_empty` (HIMARS, Patriot, M270), `_vazio`/`_carregado` (silos) e `mk41_top_open`. Os prompts abaixo ficam para refazer alguma.
 
+## Correções (31/dez, `tools/lote3_fix.py`, saída em `gemini_pics/lote3`)
+Quatro revisores compararam as imagens com `research.json` e fotos reais. Originais intactos.
+- HIMARS: painéis laterais mais largos (comprimento/largura 2,19 -> 1,93). Casulo GMLRS 3,3 -> 3,85.
+- Foguete GMLRS: nariz oliva com ponta preta (o vermelho não existe nas fotos); aletas da frente levadas para o nariz.
+- Patriot: 13 nervuras -> 7 por contêiner; carga 1,77 -> 2,1. Contêiner PAC-3 mais fino (medida externa sem fonte, estimada pela foto).
+- PAC-3 MSE: aletas fixas mais curtas, com vão até a cauda.
+- ATACMS: cauda em perspectiva refeita de perfil; envergadura 1,8 -> 2,2 diâmetros; corpo 7,0 -> 6,5.
+- Mk 41: cinza naval claro (a tampa escura se confundia com célula vazia); exaustão com placa lisa, não grade.
+- Tomahawk: envergadura 67% -> 48%, asas sem enflechamento, corpo 9,4 -> 10,7.
+- Minuteman: míssil 7,1 -> 10,9; porta mais larga que os trilhos (tamanho estimado pelo peso). Tubos dos dois silos com luz igual em toda volta, porque o topo gira.
+- Sarmat: 9,4 -> 11,8, sem os tocos de aleta. **Cor em aberto:** a figura do fabricante (missilethreat.csis.org/missile/rs-28-sarmat) mostra corpo quase preto com nariz cinza-claro; a ficha dizia corpo branco com nariz preto.
+- M777: furo do anel da base fechado.
+- Estados: cheio e vazio agora só diferem nas bocas.
+- Sem mudança: `m777_top`, `himars_base`, `patriot_base`, M270, `tomahawk_canister` (encurtado de propósito), `sarmat_base` (tampa aberta vista inclinada).
+
 ## Como usar
 1. **Uma conversa nova por arma**, na ordem deste arquivo (da menos para a mais sujeita ao filtro). Não anexe nada.
 2. Dentro da conversa, siga a ordem dos blocos: topo, estado vazio, base e, só depois de imagens aceitas, os mísseis.
@@ -173,7 +188,7 @@ Style: detailed, slightly painterly top-down game asset (RimWorld-like), clean d
 
 O míssil real nunca aparece: fica dentro do casulo, sob o teto blindado.
 
-**Topo resolvido (31/dez):** a vista de cima do `m270_top` está certa; faltava a faixa com as bocas. `tools/m270_pods.py` desenha uma boca por baia (um ATACMS por casulo, 2 no total; pedido do usuário) e grava `m270_top_fill` e `m270_top_empty`. Não gere o `m270_top_vazio`.
+**Topo resolvido (31/dez):** a vista de cima do `m270_top` está certa; faltava a faixa com as bocas. o usuário refez o topo com uma abertura por baia (`m270_top_v2`, 2 no total); `tools/m270_pods.py` grava dela o vazio e o cheio (tampas por script). Não gere o `m270_top_vazio`.
 
 ### `m270_top.jpeg` (conversa nova)
 

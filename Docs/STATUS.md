@@ -36,10 +36,10 @@ Números e defNames: `Docs/TURRETS.md`.
 - O verbo só dispara se a posição prevista do projétil entra no alcance no próximo segundo e o tiro chega a tempo. Diagnóstico: modo de depuração do CE + "Draw intercept checks".
 
 ## Aberto
-- **Sprites do lote 3 (Strategic):** as 28 imagens do usuário estão em `_dev/gemini_pics` (31/dez), mais o topo do M270 cheio e vazio, montado por `tools/m270_pods.py`. Cheio e vazio alinham (medido em HIMARS, Patriot, Mk 41 e silos). Corrigir na integração: envergadura do Tomahawk (67% do comprimento; real 48%) o vão da base do Mk 41, menor que o bloco de tampas; o pivô da base do Sarmat (o furo não está no centro) e o comprimento do míssil dele (9,7:1; real 11,8:1). Próximo passo: adaptar `tools/gemini_sprites.py` (lista no fim do arquivo de prompts) e integrar.
+- **Sprites do lote 3 (Strategic):** 29 imagens conferidas com fichas e fotos reais e corrigidas por `tools/lote3_fix.py` em `_dev/gemini_pics/lote3` (31/dez; lista em `Docs/sprites/PROMPTS_LOTE3.md`). **Usar essa pasta na integração**, não os originais. Falta: adaptar `tools/gemini_sprites.py`, escala, pivô (furo da base do Sarmat fora do centro; vão da base do Mk 41 menor que o bloco) e integrar.
 - A regra 8 do `AGENTS.md` diz que o `BarrelHeat` fica inerte no CE, mas `Source/BarrelHeat.cs` atua em qualquer `Building_Turret`. Rever.
 - O calor da Gatling (rajada 1) talvez não conte os tiros no `BarrelHeat`: verificar.
 
 ## Pendente com o usuário
-- Aprovar o topo do M270 (uma boca por míssil) para começar a integração do lote 3.
+- Aprovar as imagens corrigidas do lote 3 e escolher a cor do Sarmat (branco e preto como está, ou escuro com nariz cinza-claro).
 - "Atualizar na Oficina" e colar a `Docs/WORKSHOP_DESCRIPTION.txt`; confirmar que a cópia limpa de `Mods/` carrega sem erro.
