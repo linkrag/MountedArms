@@ -36,10 +36,10 @@ Números e defNames: `Docs/TURRETS.md`.
 - O verbo só dispara se a posição prevista do projétil entra no alcance no próximo segundo e o tiro chega a tempo. Diagnóstico: modo de depuração do CE + "Draw intercept checks".
 
 ## Aberto
-- **Sprites do lote 3 (Strategic):** prompts escritos em 31/dez (`Docs/sprites/PROMPTS_LOTE3.md`), nenhum testado no Gemini. Depois das imagens: adaptar `tools/gemini_sprites.py` (lista no fim do arquivo de prompts) e integrar.
+- **Sprites do lote 3 (Strategic):** 23 imagens do usuário em `_dev/gemini_pics` (31/dez), mais o topo do M270 cheio e vazio, montado por `tools/m270_pods.py`. Cheio e vazio alinham (medido em HIMARS, Patriot, Mk 41 e silos). Corrigir na integração: envergadura do Tomahawk (67% do comprimento; real 48%) e o vão da base do Mk 41, menor que o bloco de tampas. Depois das imagens que faltam: adaptar `tools/gemini_sprites.py` (lista no fim do arquivo de prompts) e integrar.
 - A regra 8 do `AGENTS.md` diz que o `BarrelHeat` fica inerte no CE, mas `Source/BarrelHeat.cs` atua em qualquer `Building_Turret`. Rever.
 - O calor da Gatling (rajada 1) talvez não conte os tiros no `BarrelHeat`: verificar.
 
 ## Pendente com o usuário
-- Gerar as imagens do lote 3 no Gemini Web e salvar em `_dev/gemini_pics`; decidir se o silo do Sarmat (opcional) entra.
+- Gerar as 5 imagens que faltam do lote 3 (lista no topo de `Docs/sprites/PROMPTS_LOTE3.md`) e aprovar o topo do M270.
 - "Atualizar na Oficina" e colar a `Docs/WORKSHOP_DESCRIPTION.txt`; confirmar que a cópia limpa de `Mods/` carrega sem erro.
