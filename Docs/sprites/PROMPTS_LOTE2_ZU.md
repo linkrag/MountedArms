@@ -1,6 +1,6 @@
 # Lote 2 na estrutura do ZU-23-2 (Bofors 2 e 4, Stinger, Leonidas)
 
-Pedido do usuário em 31/dez/2026: ele achou que o Gemini entendeu melhor o formato do ZU (o Gemini pesquisa e lista as proporções; sem ficha técnica longa). Compara com os itens 5 a 8 de `PROMPTS_LOTE2.md`. **Resultado (31/dez): "ficou bem melhor", relato do usuário.** Esta estrutura passa a ser o padrão. Falta gerar só o Leonidas (fim do arquivo); conferência das outras em `Docs/STATUS.md`.
+Pedido do usuário em 31/dez/2026: ele achou que o Gemini entendeu melhor o formato do ZU (o Gemini pesquisa e lista as proporções; sem ficha técnica longa). Compara com os itens 5 a 8 de `PROMPTS_LOTE2.md`. **Resultado (31/dez): "ficou bem melhor", relato do usuário.** Esta estrutura passa a ser o padrão. Imagens todas geradas; falta só o retoque do `leonidas_top` (fim do arquivo). Conferência e medidas em `Docs/STATUS.md`.
 
 **Como usar:** uma conversa **nova** por arma (não reaproveite a do teste anterior), sem anexar nada; topo, depois base na mesma conversa. Salve em `_dev/gemini_pics` com os nomes abaixo, sem apagar os antigos, e guarde o texto com fontes e proporções que ele listar.
 
@@ -81,3 +81,18 @@ Now search for reference photos of the platform, turntable and outrigger jacks o
 ```
 
 **Conferir:** painel à direita como faixa estreita e lisa, sem ranhuras nem brilho (se aparecer a face inteira, saiu de frente); dois trilhos furados com caixas no meio; base sem rodas, com anel central e quatro sapatas redondas.
+
+### Retoque do `leonidas_top.jpeg` (31/dez)
+
+Motivo: o painel veio dividido em duas folhas em V, com emenda no meio, e 2,3 vezes mais largo que o quadro. O real é uma placa única e reta, pouco mais larga que o quadro. Mande na mesma conversa (ou anexe a imagem numa nova) e salve por cima, com o mesmo nome. A base está aprovada.
+
+```text
+Edit the image of the rotating part of the Leonidas system (the one with the antenna panel at the right end). Change only the antenna panel:
+- Replace the two angled panel halves with ONE single straight rigid panel, with no fold, no center seam and no V shape. Seen from directly above it is one straight narrow bar running from top to bottom, perfectly vertical in the image, at the right end of the frame, with the same thickness (left to right) as now.
+- Make the panel shorter from top to bottom: only slightly wider than the equipment frame, about 1.2 times the distance between the outer edges of the two perforated side rails, centered on the frame. Remove everything that sticks out beyond that.
+- Its front face points RIGHT: show it only as one continuous, smooth, narrow dark strip along the right edge of the panel, without slots, lines or lights.
+- The two side rail arms and the center hinge hold the straight panel from behind.
+Keep everything else exactly the same: the frame, side rails, electronics boxes, cables, round turntable ring, their sizes and positions, the art style, colors, dark outline, soft light and the flat uniform magenta (#FF00FF) background. Strict view from directly above. No text, no logo, no ground, no cast shadow. Square image, same resolution.
+```
+
+**Conferir:** uma barra reta só, sem emenda, pouco mais larga que os trilhos; quadro, caixas e anel iguais aos de antes.
