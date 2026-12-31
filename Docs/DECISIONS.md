@@ -89,3 +89,7 @@
 - No CE, a interceptação do laser tem 60% de chance por pulso (3 por rajada, ~94%): sem isso o acerto instantâneo seria certo.
 - O feixe para em escudo de projétil também no CE (os lasers do próprio CE o ignoram): era assim com o pulso antigo. Limite aceito: só confere escudos até o alvo; feixe que erra e segue adiante atravessa escudo atrás dele.
 - **Prompt de sprite no formato do ZU-23-2** (31/dez/2026): o usuário comparou no Bofors e achou bem melhor que a ficha técnica longa. O Gemini pesquisa e lista as proporções; o prompt só diz as peças, a vista, o eixo e o estilo.
+- **Lote 3, estados Top0..N (31/dez/2026, escolha técnica):** o Gemini gera um topo e, por edição, o estado oposto; o script copia da edição só as bocas e monta os intermediários. Pedir cada estado mudaria o desenho entre eles.
+- **Lote 3, munição visível:** faixa fina na ponta do lançador (uns 5% do comprimento), porque de cima as bocas não aparecem. Concessão de leitura.
+- **Lote 3, fora:** `RailgunHeavy` e HVP, já refeitas e aprovadas pelo usuário. Sarmat com silo próprio é proposta opcional: a porta hexagonal do novo silo é do Minuteman.
+- **Lote 3, variantes de ogiva:** uma imagem por míssil, faixa de cor por script; a mesma imagem serve de item e projétil no ATACMS e no Minuteman.
