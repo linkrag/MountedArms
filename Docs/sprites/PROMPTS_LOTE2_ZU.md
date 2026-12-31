@@ -1,6 +1,6 @@
-# Lote 2 na estrutura do ZU-23-2 (Bofors 2 e 4, Stinger)
+# Lote 2 na estrutura do ZU-23-2 (Bofors 2 e 4, Stinger, Leonidas)
 
-Pedido do usuário em 31/dez/2026: ele achou que o Gemini entendeu melhor o formato do ZU (o Gemini pesquisa e lista as proporções; sem ficha técnica longa). Compara com os itens 5 a 8 de `PROMPTS_LOTE2.md`. **Resultado (31/dez): "ficou bem melhor", relato do usuário.** Esta estrutura passa a ser o padrão; as imagens ainda não foram conferidas com as medidas.
+Pedido do usuário em 31/dez/2026: ele achou que o Gemini entendeu melhor o formato do ZU (o Gemini pesquisa e lista as proporções; sem ficha técnica longa). Compara com os itens 5 a 8 de `PROMPTS_LOTE2.md`. **Resultado (31/dez): "ficou bem melhor", relato do usuário.** Esta estrutura passa a ser o padrão. Falta gerar só o Leonidas (fim do arquivo); conferência das outras em `Docs/STATUS.md`.
 
 **Como usar:** uma conversa **nova** por arma (não reaproveite a do teste anterior), sem anexar nada; topo, depois base na mesma conversa. Salve em `_dev/gemini_pics` com os nomes abaixo, sem apagar os antigos, e guarde o texto com fontes e proporções que ele listar.
 
@@ -59,3 +59,25 @@ Style: detailed, slightly painterly top-down game asset (RimWorld-like), clean d
 ```
 
 **Conferir:** tubo fino e comprido (1,52 m; o míssil tem 7 cm de diâmetro), verde-oliva escuro; tampas mais largas que o tubo, a da frente (direita) maior; mira preta na metade da frente; sem punho, gatilho nem antena.
+
+## Leonidas (micro-ondas)
+
+Conversa **nova**. Substitui os itens 14 e 15 de `PROMPTS_LOTE2.md`. O painel fica quase em pé: de cima ele é uma faixa estreita, e é aí que o Gemini tende a errar. Sem reboque (regra do módulo no chão).
+
+### `leonidas_top.jpeg`
+
+```text
+First, search the web for real reference photos, walkarounds and technical drawings of the Epirus Leonidas high-power microwave counter-drone system (ground version), including its real dimensions. Briefly list the sources and the key proportions you found (width, height and thickness of the antenna panel, how far it leans back, length and width of the equipment frame behind it, side rails, electronics boxes, rotation axis). Then generate the image.
+
+Image: a 2D game sprite of ONLY the rotating part (the large flat antenna panel at the front, and behind it the low equipment frame with two long perforated side rails and dark electronics boxes between them), without the trailer, wheels, outriggers or ground platform. Strict orthographic view from directly above, like a technical plan view: no perspective, no side faces visible. The panel faces RIGHT and stands almost upright, leaning slightly back, so from above it is only a narrow smooth dark strip across the right end, as wide as the frame; its full front face is not visible. The side rails are perfectly horizontal. The vertical rotation axis must be at the exact center of the image. Real proportions. Everything must fit in the image with a margin.
+
+Style: detailed, slightly painterly top-down game asset (RimWorld-like), clean dark outline, light wear, no heavy rust, soft light from above. Colors: very dark green-grey with clearly lighter edges, no glowing parts. Background: perfectly flat uniform magenta (#FF00FF). No ground, no cast shadow, no people, no text, no logo, no watermark. Square image, highest resolution available.
+```
+
+### `leonidas_base.jpeg` (mesma conversa)
+
+```text
+Now search for reference photos of the platform, turntable and outrigger jacks of the Epirus Leonidas system, list the key proportions, and generate a second image: ONLY the static part (a flat rectangular dark platform standing on the ground, a round bolted turntable ring in its center, and four outrigger jacks with round foot pads, one at each corner), without the antenna panel, equipment frame, wheels, tow bar or vehicle. Same scale and same style as the previous image, strict orthographic view from directly above. The front points UP. The rotation axis must be at the exact center of the image. Same flat uniform magenta background (#FF00FF), no ground, no cast shadow, no text, no watermark. Square image, same resolution.
+```
+
+**Conferir:** painel à direita como faixa estreita e lisa, sem ranhuras nem brilho (se aparecer a face inteira, saiu de frente); dois trilhos furados com caixas no meio; base sem rodas, com anel central e quatro sapatas redondas.
