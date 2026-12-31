@@ -1,6 +1,6 @@
 # Lote 2 na estrutura do ZU-23-2 (Bofors 2 e 4, Stinger, Leonidas)
 
-Pedido do usuário em 31/dez/2026: ele achou que o Gemini entendeu melhor o formato do ZU (o Gemini pesquisa e lista as proporções; sem ficha técnica longa). Compara com os itens 5 a 8 de `PROMPTS_LOTE2.md`. **Resultado (31/dez): "ficou bem melhor", relato do usuário.** Esta estrutura passa a ser o padrão. Imagens todas geradas; falta só o retoque do `leonidas_top` (fim do arquivo). Conferência e medidas em `Docs/STATUS.md`.
+Pedido do usuário em 31/dez/2026: ele achou que o Gemini entendeu melhor o formato do ZU (o Gemini pesquisa e lista as proporções; sem ficha técnica longa). Compara com os itens 5 a 8 de `PROMPTS_LOTE2.md`. **Resultado (31/dez): "ficou bem melhor", relato do usuário.** Esta estrutura passa a ser o padrão. Imagens todas geradas e aprovadas, inclusive o retoque do `leonidas_top`. Conferência e medidas em `Docs/STATUS.md`.
 
 **Como usar:** uma conversa **nova** por arma (não reaproveite a do teste anterior), sem anexar nada; topo, depois base na mesma conversa. Salve em `_dev/gemini_pics` com os nomes abaixo, sem apagar os antigos, e guarde o texto com fontes e proporções que ele listar.
 
