@@ -7,16 +7,16 @@
 [*]M240 turret and M134 minigun turret
 [*]Mk44 Bushmaster II 30 mm autocannon
 [*]B-8 rocket pod: seven-rocket 80 mm salvos
-[*]Mk 15 Phalanx CIWS and Goalkeeper CIWS
+[*]Mk 15 Phalanx CIWS and SGE-30 Goalkeeper CIWS
 [*]AN/TWQ-1 Avenger with Stinger missiles
-[*]Iron Beam laser: no ammunition, but a 2000 W power draw
+[*]Rafael Iron Beam laser: no ammunition, but a 2000 W power draw
 [*][b]ATLA 40mm and GA Blitzer railguns[/b]: extreme range and penetration, fed by your batteries (60 and 120 Wd per shot) through a conduit touching the gun. The dart goes through targets in a line (up to two for the ATLA, four for the Blitzer), your own people included
-[*][b]Leonidas microwave emitter[/b]: a wide electromagnetic pulse that stuns mechanoids and turrets and collapses shields, but never harms people
-[*]APKWS rocket battery: long-range indirect fire, like a mortar
+[*][b]Epirus Leonidas microwave emitter[/b]: a wide electromagnetic pulse that stuns mechanoids and turrets and collapses shields, but never harms people
+[*]AGR-20 APKWS rocket battery: long-range indirect fire, like a mortar
 [/list]
 [b]Manned (no power needed)[/b]
 [list]
-[*]Gatling gun: an early-game turret that only needs Gunsmithing
+[*]Colt M1883 Gatling gun: an early-game turret that only needs Gunsmithing
 [*]M2 Browning .50 and Mk 19 grenade launcher
 [*]BGM-71 TOW anti-tank launcher
 [*]Bofors 40mm L/60 twin and quad mounts, ZU-23-2 twin 23 mm
@@ -59,6 +59,7 @@
 [*]The Iron Beam fires a real beam: instant hit, burns.
 [*]CE: every barrel of a multi-barrel gun is aimed at the target.
 [*]Corrected descriptions of the Bofors twin and the Leonidas emitter.
+[*]Real names everywhere, research and ammunition included: Rafael Iron Beam, Epirus Leonidas, Colt M1883 Gatling, SGE-30 Goalkeeper, AGR-20 APKWS, FIM-92 Stinger.
 [/list]
 [b]1.1.2[/b] (2026-12-30)
 [list]

@@ -9,24 +9,24 @@ Mod de RimWorld 1.6 e 1.7 que adiciona **torretas baseadas em armas montadas mod
 ## Torretas
 | Torreta | Tipo | Resumo |
 |---|---|---|
-| Gatling | tripulada, sem energia | 10 canos na manivela, .45-70; a primeira torreta (só Gunsmithing) |
+| Gatling Colt M1883 | tripulada, sem energia | 10 canos na manivela, .45-70; a primeira torreta (só Gunsmithing) |
 | M240 | automática (energia) | metralhadora de uso geral 7,62 mm |
 | M134 Minigun | automática | rotativa 7,62 mm, rajada longa |
 | M2 Browning | tripulada | .50 BMG, longo alcance |
-| Mk19 | tripulada | lançador de granadas 40 mm |
-| Mk44 Bushmaster | automática | canhão 30 mm |
-| TOW | tripulada | míssil anti-blindado, 1 tiro, alcance longo |
-| Foguetes 80 mm | automática | salva de 7 foguetes diretos |
-| CIWS 20 mm | automática | rotativa 20 mm, rajada de 60 |
-| Morteiro M252 | tripulada, **portátil** | 81 mm, minifiável, montagem rápida |
-| Bateria de foguetes guiados | automática | fogo indireto em arco, como morteiro |
+| Mk 19 | tripulada | lançador de granadas 40 mm |
+| Mk44 Bushmaster II | automática | canhão 30 mm |
+| BGM-71 TOW | tripulada | míssil anti-blindado, 1 tiro, alcance longo |
+| B-8 (foguetes S-8 80 mm) | automática | salva de 7 foguetes diretos |
+| Mk 15 Phalanx CIWS | automática | rotativa 20 mm, rajada de 60 |
+| M252 (morteiro) | tripulada, **portátil** | 81 mm, minifiável, montagem rápida |
+| AGR-20 APKWS (bateria) | automática | fogo indireto em arco, como morteiro |
 | ZU-23-2 | tripulada | 23 mm duplo leve e barato; no CE intercepta projéteis e drop pods |
-| Avenger (Stinger) | automática | vanilla: mísseis leves contra o chão; CE: abate mísseis, granadas de artilharia e drop pods |
-| Goalkeeper 30 mm | automática | CIWS pesado de 7 canos; no CE intercepta projéteis |
-| Sistema laser | automática (2000 W) | sem munição; no CE intercepta projéteis |
+| AN/TWQ-1 Avenger (Stinger) | automática | vanilla: mísseis leves contra o chão; CE: abate mísseis, granadas de artilharia e drop pods |
+| SGE-30 Goalkeeper | automática | CIWS pesado de 7 canos; no CE intercepta projéteis |
+| Rafael Iron Beam (laser) | automática (2000 W) | sem munição; no CE intercepta projéteis |
 | ATLA 40mm railgun (leve) | automática (200 W + 60 Wd por tiro) | dardo de alcance e perfuração extremos; atravessa até 2 alvos em linha, inclusive aliados |
 | GA Blitzer railgun (média, 10 MJ) | automática (300 W + 120 Wd por tiro) | atravessa até 4 alvos em linha, inclusive aliados |
-| Emissor de micro-ondas Leonidas | automática (800 W + bateria por pulso) | pulso EMP em cone: atordoa mecanoides e torretas, derruba escudos, poupa pessoas |
+| Epirus Leonidas (micro-ondas) | automática (800 W + bateria por pulso) | pulso EMP em cone: atordoa mecanoides e torretas, derruba escudos, poupa pessoas |
 | Bofors 40 mm duplo / quádruplo | tripulada, 360° | antiaéreo naval L/60; no CE intercepta projéteis e drop pods |
 
 Detalhes e números: `Docs/TURRETS.md`.

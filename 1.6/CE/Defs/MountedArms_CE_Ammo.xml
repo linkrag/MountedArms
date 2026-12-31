@@ -14,7 +14,7 @@
 
 	<CombatExtended.AmmoSetDef>
 		<defName>MA_AmmoSet_APKWS_Indirect</defName>
-		<label>70mm APKWS Rockets (indirect)</label>
+		<label>AGR-20 APKWS rockets (indirect)</label>
 		<ammoTypes>
 			<Ammo_70mmAPKWS_HEAT>MA_Bullet_APKWS_Indirect_HE</Ammo_70mmAPKWS_HEAT>
 		</ammoTypes>
@@ -23,7 +23,7 @@
 	<ThingDef ParentName="Base70mmAPKWS">
 		<defName>MA_Bullet_APKWS_Indirect_HE</defName>
 		<thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
-		<label>APKWS rocket (HE)</label>
+		<label>AGR-20 APKWS rocket (HE)</label>
 		<graphicData>
 			<texPath>Things/Projectile/Rocket/70mmAPKWS</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -64,14 +64,14 @@
 
 	<CombatExtended.AmmoCategoryDef>
 		<defName>MA_FIM92</defName>
-		<label>Stinger missile</label>
+		<label>FIM-92 Stinger missile</label>
 		<labelShort>Stinger</labelShort>
 		<description>Infrared-homing surface-to-air missile.</description>
 	</CombatExtended.AmmoCategoryDef>
 
 	<CombatExtended.AmmoSetDef>
 		<defName>MA_AmmoSet_FIM92</defName>
-		<label>Stinger missiles</label>
+		<label>FIM-92 Stinger missiles</label>
 		<ammoTypes>
 			<MA_Ammo_FIM92_Stinger>MA_Bullet_FIM92_Stinger</MA_Ammo_FIM92_Stinger>
 		</ammoTypes>
@@ -79,8 +79,8 @@
 
 	<ThingDef Class="CombatExtended.AmmoDef" ParentName="HeavyAmmoBase">
 		<defName>MA_Ammo_FIM92_Stinger</defName>
-		<label>Stinger missile</label>
-		<description>An infrared-homing surface-to-air missile in its launch tube, for the Avenger missile turret.</description>
+		<label>FIM-92 Stinger missile</label>
+		<description>An infrared-homing surface-to-air missile in its launch tube, for the AN/TWQ-1 Avenger.</description>
 		<graphicData>
 			<texPath>MountedArms/Stinger_Item</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -103,7 +103,7 @@
 
 	<ThingDef ParentName="BaseBulletCE">
 		<defName>MA_Bullet_FIM92_Stinger</defName>
-		<label>Stinger missile</label>
+		<label>FIM-92 Stinger missile</label>
 		<graphicData>
 			<texPath>Things/Projectile/Rocket_Big</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -125,9 +125,9 @@
 	<RecipeDef ParentName="AmmoRecipeBase">
 		<defName>MakeMA_Ammo_FIM92_Stinger</defName>
 		<targetCountAdjustment>4</targetCountAdjustment> <!-- "until X" step = items per craft (CE AmmoRecipeBase says 20) -->
-		<label>make Stinger missiles x4</label>
-		<description>Assemble four Stinger missiles.</description>
-		<jobString>Assembling Stinger missiles.</jobString>
+		<label>make FIM-92 Stinger missiles x4</label>
+		<description>Assemble four FIM-92 Stinger missiles.</description>
+		<jobString>Assembling FIM-92 Stinger missiles.</jobString>
 		<researchPrerequisite>MA_Research_Stinger</researchPrerequisite>
 		<workAmount>12000</workAmount>
 		<skillRequirements>
@@ -146,7 +146,7 @@
 	     Ground: CE's own laser ray; no falloff, no shield penalty (LaserBeamDefCE halves it by default). -->
 	<ThingDef Class="CombatExtended.Lasers.LaserBeamDefCE" ParentName="BaseBulletCE">
 		<defName>MA_Bullet_LaserPulse</defName>
-		<label>laser beam</label>
+		<label>Iron Beam laser beam</label>
 		<thingClass>MountedArms.CE.ProjectileCE_Laser</thingClass>
 		<graphicData>
 			<texPath>Things/Projectile/ChargeLanceShot</texPath>
@@ -170,7 +170,7 @@
 	<!-- Against shells and missiles: one pulse that connects destroys the target; impactChance is per pulse, three per burst -->
 	<ThingDef ParentName="BaseBulletCE">
 		<defName>MA_Bullet_LaserIntercept</defName>
-		<label>laser beam</label>
+		<label>Iron Beam laser beam</label>
 		<thingClass>MountedArms.CE.ProjectileCE_LaserCIWS</thingClass>
 		<graphicData>
 			<texPath>Things/Projectile/ChargeLanceShot</texPath>
@@ -281,8 +281,8 @@
 
 	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerMediumAmmoBase">
 		<defName>MA_Ammo_RailSabot</defName>
-		<label>railgun dart</label>
-		<description>A finned tungsten and uranium dart in a discarding sabot, for turret railguns. It has no propellant and no explosive, so it is safe to store.</description>
+		<label>ATLA/Blitzer railgun dart</label>
+		<description>A finned tungsten and uranium dart in a discarding sabot, for the ATLA 40mm and GA Blitzer railguns. It has no propellant and no explosive, so it is safe to store.</description>
 		<graphicData>
 			<texPath>Things/Ammo/Railgun/HighCaliber</texPath>
 			<graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
@@ -363,8 +363,8 @@
 	<RecipeDef ParentName="AmmoRecipeBase">
 		<defName>MakeMA_Ammo_RailSabot</defName>
 		<targetCountAdjustment>10</targetCountAdjustment>
-		<label>make railgun darts x10</label>
-		<description>Machine ten railgun darts.</description>
+		<label>make ATLA/Blitzer railgun darts x10</label>
+		<description>Machine ten darts for the ATLA 40mm and GA Blitzer railguns.</description>
 		<jobString>Machining railgun darts.</jobString>
 		<researchPrerequisite>MA_Research_RailgunLight</researchPrerequisite>
 		<workAmount>4000</workAmount>

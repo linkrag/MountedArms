@@ -35,7 +35,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Bullet_Rotary</defName>
-    <label>minigun bullet</label>
+    <label>7.62x51mm bullet</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -190,7 +190,7 @@
 
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>MA_Gun_Gatling</defName>
-    <label>Gatling gun</label>
+    <label>Colt M1883 Gatling gun</label>
     <description>A ten-barrel, hand-cranked machine gun firing black-powder .45-70 rounds from a 104-round drum, designed to be fired from a wheeled carriage.</description>
     <graphicData>
       <texPath>MountedArms/Gatling_Top</texPath>
@@ -268,7 +268,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Bullet_30x173mm</defName>
-    <label>30mm autocannon shell</label>
+    <label>30x173mm shell</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -446,7 +446,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Bullet_20mm</defName>
-    <label>20mm cannon bullet</label>
+    <label>20x102mm shell</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -554,7 +554,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Missile_APKWS</defName>
-    <label>APKWS rocket</label>
+    <label>AGR-20 APKWS rocket</label>
     <graphicData>
       <texPath>Things/Projectile/Rocket_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -578,7 +578,7 @@
 
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>MA_Gun_APKWS_Battery</defName>
-    <label>APKWS rocket launcher</label>
+    <label>AGR-20 APKWS rocket launcher</label>
     <description>A launcher for laser-guided 70 mm rockets fired in a high arc over walls and obstacles at targets far away.</description>
     <graphicData>
       <texPath>MountedArms/APKWS_Top</texPath>
@@ -718,7 +718,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Bullet_23mm</defName>
-    <label>23mm shell</label>
+    <label>23x152mm shell</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -735,7 +735,7 @@
        with Combat Extended it becomes a pure anti-drop-pod weapon -->
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Missile_Stinger</defName>
-    <label>Stinger missile</label>
+    <label>FIM-92 Stinger missile</label>
     <graphicData>
       <texPath>Things/Projectile/Rocket_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -753,7 +753,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>MA_Bullet_LaserBolt</defName>
-    <label>laser beam</label>
+    <label>Iron Beam laser beam</label>
     <thingClass>MountedArms.Bullet_Laser</thingClass>
     <graphicData>
       <texPath>Things/Projectile/ChargeLanceShot</texPath>
@@ -884,7 +884,7 @@
 
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>MA_Gun_LaserCIWS</defName>
-    <label>Iron Beam beam director</label>
+    <label>Rafael Iron Beam beam director</label>
     <description>A high-energy laser beam director. Needs no ammunition, only a lot of power.</description>
     <graphicData>
       <texPath>MountedArms/LaserCIWS_Top</texPath>
@@ -1036,7 +1036,7 @@
 
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>MA_Gun_Microwave</defName>
-    <label>microwave emitter array</label>
+    <label>Epirus Leonidas emitter array</label>
     <description>A flat array of high-power microwave amplifiers that disables electronics in a wide cone. Designed to attach to a turret.</description>
     <graphicData>
       <texPath>MountedArms/Microwave_Top</texPath>

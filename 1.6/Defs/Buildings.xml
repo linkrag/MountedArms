@@ -237,7 +237,7 @@
 
   <ThingDef ParentName="MA_MannedTurretBase">
     <defName>MA_Turret_Gatling</defName>
-    <label>Gatling gun</label>
+    <label>Colt M1883 Gatling gun</label>
     <description>A ten-barrel Gatling gun on a wooden field carriage. A colonist turns the crank and it fires without pause, spraying inaccurate black-powder .45-70 rounds and thick smoke until the barrels overheat. Deadly up close, wasteful at range. Needs no power and is cheap enough to build early on. Its barrels must be refurbished with steel after use. The powder in its ready ammunition may explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Gatling_Base</texPath>
@@ -849,7 +849,7 @@
 
   <ThingDef ParentName="MA_AutoTurretBase">
     <defName>MA_Turret_APKWS_Battery</defName>
-    <label>APKWS rocket battery</label>
+    <label>AGR-20 APKWS rocket battery</label>
     <description>An automated battery that lobs laser-guided 70 mm rockets in a high arc over walls, with the reach of a mortar but better accuracy. It cannot hit close targets and is slow between salvos. Rockets cost steel to rearm. Needs power. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/APKWS_Base</texPath>
@@ -1240,7 +1240,7 @@
 
   <ThingDef ParentName="MA_AutoTurretBase">
     <defName>MA_Turret_Goalkeeper</defName>
-    <label>Goalkeeper CIWS</label>
+    <label>SGE-30 Goalkeeper CIWS</label>
     <description>A powered close-in weapon system with a seven-barrel 30 mm rotary cannon and its own radars. Heavier and harder-hitting than the 20 mm CIWS, with a very fast traverse and enormous power draw. Its barrels must be refurbished with steel after use. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Goalkeeper_Base</texPath>
@@ -1319,7 +1319,7 @@
 
   <ThingDef ParentName="MA_AutoTurretBase">
     <defName>MA_Turret_LaserCIWS</defName>
-    <label>Iron Beam laser</label>
+    <label>Rafael Iron Beam laser</label>
     <description>A powered high-energy laser turret. It needs no ammunition at all, but draws a huge amount of power and must pause when its optics overheat. Very accurate at long range. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/LaserCIWS_Base</texPath>
@@ -1546,7 +1546,7 @@
     <!-- Declared here on purpose: with Combat Extended the base becomes Building_TurretGunCE, which reads the gun's
          projectile and throws with a gun that has none. This turret stays vanilla in both cases. -->
     <thingClass>Building_TurretGun</thingClass>
-    <label>Leonidas microwave emitter</label>
+    <label>Epirus Leonidas microwave emitter</label>
     <description>A powered high-power microwave weapon. Instead of shooting it sends an electromagnetic pulse over a wide cone: hostile mechanoids and turrets are stunned and shields collapse if their generator or wearer is inside it. People are unharmed, and it never picks them as targets. Walls block it and your own electronics are not affected. Each pulse drains energy from the batteries of its power net, never below 10% of their charge: without batteries it cannot fire. May explode when damaged.</description>
     <graphicData>
       <texPath>MountedArms/Microwave_Base</texPath>

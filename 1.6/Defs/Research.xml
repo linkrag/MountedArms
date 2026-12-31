@@ -10,7 +10,7 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_GPMG</defName>
-    <label>general-purpose machine guns</label>
+    <label>M240 machine gun</label>
     <description>Belt-fed machine guns on automated mounts. Unlocks the M240 turret.</description>
     <baseCost>900</baseCost>
     <techLevel>Industrial</techLevel>
@@ -28,8 +28,8 @@
   <!-- Earliest mount: no power and no turret research, only gunsmithing -->
   <ResearchProjectDef>
     <defName>MA_Research_Gatling</defName>
-    <label>hand-cranked machine guns</label>
-    <description>Multi-barrel guns turned by a hand crank, mounted on a wheeled field carriage. Unlocks the Gatling gun.</description>
+    <label>Colt M1883 Gatling gun</label>
+    <description>Multi-barrel guns turned by a hand crank, mounted on a wheeled field carriage. Unlocks the Colt M1883 Gatling gun.</description>
     <baseCost>600</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -45,7 +45,7 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_HMG</defName>
-    <label>heavy machine guns</label>
+    <label>M2 Browning</label>
     <description>Large-caliber .50 machine guns on manned mounts. Unlocks the M2 Browning turret.</description>
     <baseCost>1500</baseCost>
     <techLevel>Industrial</techLevel>
@@ -62,8 +62,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_AGL</defName>
-    <label>automatic grenade launchers</label>
-    <description>Belt-fed 40 mm grenade launchers on manned mounts. Unlocks the Mk19 turret.</description>
+    <label>Mk 19 grenade launcher</label>
+    <description>Belt-fed 40 mm grenade launchers on manned mounts. Unlocks the Mk 19 grenade launcher.</description>
     <baseCost>3200</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -81,7 +81,7 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Rotary</defName>
-    <label>mounted rotary guns</label>
+    <label>M134 minigun</label>
     <description>Power-driven multi-barrel guns on automated mounts. Unlocks the M134 minigun turret.</description>
     <baseCost>2800</baseCost>
     <techLevel>Industrial</techLevel>
@@ -102,8 +102,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Autocannon</defName>
-    <label>mounted autocannons</label>
-    <description>Chain-driven 30 mm cannons on automated mounts. Unlocks the Mk44 turret.</description>
+    <label>Mk44 Bushmaster II</label>
+    <description>Chain-driven 30 mm cannons on automated mounts. Unlocks the Mk44 Bushmaster II turret.</description>
     <baseCost>3600</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -122,7 +122,7 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Mortar</defName>
-    <label>light mortars</label>
+    <label>M252 mortar</label>
     <description>Portable 81 mm mortars that can be packed up and moved. Unlocks the M252 mortar.</description>
     <baseCost>1200</baseCost>
     <techLevel>Industrial</techLevel>
@@ -139,8 +139,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_ATGM</defName>
-    <label>mounted anti-tank missiles</label>
-    <description>Wire-guided missiles on manned mounts. Unlocks the TOW turret.</description>
+    <label>BGM-71 TOW</label>
+    <description>Wire-guided missiles on manned mounts. Unlocks the BGM-71 TOW launcher.</description>
     <baseCost>4200</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -157,8 +157,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Rockets</defName>
-    <label>mounted rocket pods</label>
-    <description>Unguided 80 mm rocket pods on automated mounts. Unlocks the 80mm rocket turret.</description>
+    <label>B-8 rocket pod</label>
+    <description>Unguided 80 mm rocket pods on automated mounts. Unlocks the B-8 rocket pod.</description>
     <baseCost>3000</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -176,8 +176,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_CIWS</defName>
-    <label>close-in weapon systems</label>
-    <description>Radar-driven 20 mm rotary cannons. Unlocks the CIWS turret.</description>
+    <label>Mk 15 Phalanx CIWS</label>
+    <description>Radar-driven 20 mm rotary cannons. Unlocks the Mk 15 Phalanx CIWS.</description>
     <baseCost>4800</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -196,8 +196,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Missiles</defName>
-    <label>guided rocket batteries</label>
-    <description>Laser-guided 70 mm rockets lobbed in a high arc. Unlocks the guided rocket battery.</description>
+    <label>AGR-20 APKWS</label>
+    <description>Laser-guided 70 mm rockets lobbed in a high arc. Unlocks the AGR-20 APKWS rocket battery.</description>
     <baseCost>4500</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -216,8 +216,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Bofors</defName>
-    <label>Bofors 40mm guns</label>
-    <description>Clip-fed 40 mm automatic guns on manned naval-style mounts. Unlocks the twin Bofors 40mm.</description>
+    <label>Bofors 40mm L/60 twin</label>
+    <description>Clip-fed 40 mm automatic guns on manned naval-style mounts. Unlocks the Bofors 40mm L/60 twin.</description>
     <baseCost>2400</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -233,8 +233,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_BoforsQuad</defName>
-    <label>quad Bofors mounts</label>
-    <description>Heavier four-gun Bofors mounts. Unlocks the quad Bofors 40mm.</description>
+    <label>Bofors 40mm L/60 quad</label>
+    <description>Heavier four-gun Bofors mounts. Unlocks the Bofors 40mm L/60 quad.</description>
     <baseCost>3600</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -253,7 +253,7 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_ZU23</defName>
-    <label>light anti-aircraft guns</label>
+    <label>ZU-23-2</label>
     <description>Twin 23 mm autocannons on a light manned mount. Unlocks the ZU-23-2.</description>
     <baseCost>1800</baseCost>
     <techLevel>Industrial</techLevel>
@@ -270,8 +270,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Stinger</defName>
-    <label>short-range air defense missiles</label>
-    <description>Heat-seeking Stinger missiles on a powered turret. Unlocks the Avenger missile turret.</description>
+    <label>AN/TWQ-1 Avenger</label>
+    <description>Heat-seeking FIM-92 Stinger missiles on a powered turret. Unlocks the AN/TWQ-1 Avenger.</description>
     <baseCost>3000</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -288,8 +288,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Goalkeeper</defName>
-    <label>30mm close-in weapon systems</label>
-    <description>Heavier 30 mm close-in weapon systems. Unlocks the Goalkeeper CIWS.</description>
+    <label>SGE-30 Goalkeeper CIWS</label>
+    <description>Heavier 30 mm close-in weapon systems. Unlocks the SGE-30 Goalkeeper CIWS.</description>
     <baseCost>5600</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>MA_Tab</tab>
@@ -306,8 +306,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_LaserCIWS</defName>
-    <label>laser weapon systems</label>
-    <description>High-energy laser turrets that need no ammunition. Unlocks the laser weapon system.</description>
+    <label>Rafael Iron Beam laser</label>
+    <description>High-energy laser turrets that need no ammunition. Unlocks the Rafael Iron Beam laser.</description>
     <baseCost>7000</baseCost>
     <techLevel>Spacer</techLevel>
     <tab>MA_Tab</tab>
@@ -325,8 +325,8 @@
 
   <ResearchProjectDef>
     <defName>MA_Research_Microwave</defName>
-    <label>microwave weapons</label>
-    <description>High-power microwave turrets that stun machines in a wide cone and leave people unharmed. Unlocks the Leonidas microwave emitter.</description>
+    <label>Epirus Leonidas</label>
+    <description>High-power microwave turrets that stun machines in a wide cone and leave people unharmed. Unlocks the Epirus Leonidas microwave emitter.</description>
     <baseCost>6000</baseCost>
     <techLevel>Spacer</techLevel>
     <tab>MA_Tab</tab>

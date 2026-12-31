@@ -9,6 +9,7 @@ Versioning: SemVer. 1.0.0 = first Steam Workshop publication (2026-11-07). MINOR
 - The Iron Beam now fires an actual laser beam: it hits instantly and leaves burns.
 - Combat Extended: guns with several barrels aim each one at the target, so the outer barrels no longer shoot to the side of it.
 - Corrected descriptions: the Bofors twin's operators sit on either side of the guns, and the Leonidas emitter disables electronics instead of burning them out.
+- Every weapon now carries its real name, in the research tab and on ammunition too: Rafael Iron Beam laser, Epirus Leonidas, Colt M1883 Gatling gun, SGE-30 Goalkeeper, AGR-20 APKWS, FIM-92 Stinger. Research projects are named after the weapon they unlock.
 
 ## 1.1.2 (2026-12-30)
 - The railguns now carry their real names: ATLA 40mm railgun (light) and GA Blitzer railgun (medium).

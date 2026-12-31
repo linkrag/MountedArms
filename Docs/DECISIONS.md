@@ -68,6 +68,7 @@
 
 ## Nomes reais das railguns (30/dez/2026, pedido do usuário)
 - Leve = "ATLA 40mm railgun"; média = "GA Blitzer railgun" (o Blitzer de 10 MJ da General Atomics); pesada (Strategic) = "BAE 32 MJ railgun". Mesmo padrão das outras torretas: designação real no rótulo.
+- **Todo o resto (31/dez/2026, pedido do usuário):** nada de nome genérico em torreta, arma, pesquisa, munição ou receita, nos dois mods. Pesquisa leva o nome da arma que libera. Iron Beam e Leonidas ganham o fabricante (Rafael, Epirus). Só rótulos: defNames iguais. Ficam de propósito: "special warheads" (várias armas), tipos de ogiva, calibres e o tipo de dano "laser". O dardo comum às duas railguns é "ATLA/Blitzer".
 - São protótipos sem designação militar: valem fabricante/órgão + calibre, nome ou energia. Só os rótulos mudaram; os defNames (`RailgunLight`/`Medium`/`Heavy`) ficam, por causa dos saves. Nos docs, "leve/média/pesada" segue valendo.
 
 ## Sprites refeitos a partir das armas reais (30/dez/2026, pedidos do usuário; vale para os dois mods)
