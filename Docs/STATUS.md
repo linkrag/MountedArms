@@ -34,7 +34,7 @@ Números e defNames: `Docs/TURRETS.md`.
 
 ## Aberto
 - **Sprites do lote 2 (defesa aérea):** 15 prompts e um teste de fundo transparente prontos em `Docs/sprites/PROMPTS_LOTE2.md`; nenhuma imagem gerada. ZU-23-2: usa as imagens já em `_dev/gemini_pics`, sem retoque. Quando chegarem: conferir, processar com `tools/gemini_sprites.py` (acrescentar as armas em `GUNS`). Depois, lote 3 (Strategic).
-- **Teste de estrutura de prompt (31/dez):** Bofors duplo e quádruplo no formato do ZU-23-2, em `Docs/sprites/PROMPTS_LOTE2_BOFORS_ZU.md` (arquivos `*_zu.jpeg`), para comparar com a versão de ficha técnica. O formato que vencer vale para o resto do lote 2 e o lote 3.
+- **Estrutura de prompt decidida (31/dez): a do ZU-23-2** (`Docs/sprites/PROMPTS_LOTE2_ZU.md`: Bofors 2 e 4, Stinger; arquivos `*_zu.jpeg`). Falta reescrever nela Phalanx, Goalkeeper, Iron Beam, Avenger e Leonidas do `PROMPTS_LOTE2.md`, e usar no lote 3.
 - **Descrições que contradizem a arma real** (achadas em 30/dez, não alteradas): Bofors duplo "The gunner sits between the guns" (vanilla e CE; os operadores ficam fora) e emissor do Leonidas "burns out electronics" (só atordoa). Texto sugerido no fim do `PROMPTS_LOTE2.md`. O `README.md` também diz que o Avenger no CE só abate drop pods.
 - A regra 8 do `AGENTS.md` diz que o `BarrelHeat` fica inerte no CE, mas `Source/BarrelHeat.cs` atua em qualquer `Building_Turret`. Rever.
 - O calor da Gatling (rajada 1) talvez não conte os tiros no `BarrelHeat`: verificar.

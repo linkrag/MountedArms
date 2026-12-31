@@ -82,3 +82,4 @@
 - Avenger e Stinger são pedidos na conversa do Iron Beam, depois de imagens já aceitas, porque o TOW só passou junto com outra imagem. Fundo transparente é testado só no topo do Leonidas, com a versão magenta garantida.
 
 - **Altura de tiro 0,85 no CE para todas as torretas de `MA_TurretBase`** (30/dez/2026): o usuário relatou os sacos de areia bloqueando os tiros. É o valor das torretas do CE; parede cheia segue bloqueando. O M252 (tiro indireto) fica como está.
+- **Prompt de sprite no formato do ZU-23-2** (31/dez/2026): o usuário comparou no Bofors e achou bem melhor que a ficha técnica longa. O Gemini pesquisa e lista as proporções; o prompt só diz as peças, a vista, o eixo e o estilo.

@@ -2,6 +2,8 @@
 
 Escrito em 30/dez/2026 a partir de `research.json` (`corrections` vale por cima de `weapons`), com as lições do lote 1. **Nada gerado ainda.**
 
+> **Bofors 2 e 4 e Stinger: use `PROMPTS_LOTE2_ZU.md`** (estrutura preferida pelo usuário em 31/dez).
+
 ## Como usar
 1. Siga a ordem do arquivo: topo, depois base **na mesma conversa**. Uma conversa por arma, com uma exceção: Avenger e Stinger entram na do Iron Beam. Não anexe nada.
 2. Salve em `_dev/gemini_pics` com o nome do título (tamanho cheio).
