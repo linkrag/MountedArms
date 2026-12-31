@@ -2,8 +2,8 @@
 
 Escrito em 31/dez/2026, na estrutura do ZU-23-2 (`PROMPTS_LOTE2_ZU.md`). Fichas: `research.json`. Andamento: `Docs/STATUS.md`.
 
-## Falta gerar (31/dez)
-`m270_base` e `atacms_missile` (seção 4), `minuteman_base` (seção 6), `sarmat_base` e `sarmat_missile` (seção 7). Use a mesma conversa do topo de cada arma. O resto já está em `_dev/gemini_pics`; os estados foram salvos como `_fill`/`_empty` (HIMARS, Patriot, M270) e `mk41_top_open`.
+## Imagens completas (31/dez)
+Todas estão em `_dev/gemini_pics`; os estados foram salvos como `_fill`/`_empty` (HIMARS, Patriot, M270), `_vazio`/`_carregado` (silos) e `mk41_top_open`. Os prompts abaixo ficam para refazer alguma.
 
 ## Como usar
 1. **Uma conversa nova por arma**, na ordem deste arquivo (da menos para a mais sujeita ao filtro). Não anexe nada.
@@ -173,7 +173,7 @@ Style: detailed, slightly painterly top-down game asset (RimWorld-like), clean d
 
 O míssil real nunca aparece: fica dentro do casulo, sob o teto blindado.
 
-**Topo resolvido (31/dez):** a vista de cima do `m270_top` está certa; faltava a faixa com as bocas. `tools/m270_pods.py` copia as do HIMARS (casulo da mesma família) e grava `m270_top_fill` e `m270_top_empty`. Não gere o `m270_top_vazio`.
+**Topo resolvido (31/dez):** a vista de cima do `m270_top` está certa; faltava a faixa com as bocas. `tools/m270_pods.py` desenha uma boca por baia (um ATACMS por casulo, 2 no total; pedido do usuário) e grava `m270_top_fill` e `m270_top_empty`. Não gere o `m270_top_vazio`.
 
 ### `m270_top.jpeg` (conversa nova)
 

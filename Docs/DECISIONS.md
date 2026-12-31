@@ -93,3 +93,5 @@
 - **Lote 3, munição visível:** faixa fina na ponta do lançador (uns 5% do comprimento), porque de cima as bocas não aparecem. Concessão de leitura.
 - **Lote 3, fora:** `RailgunHeavy` e HVP, já refeitas e aprovadas pelo usuário. Sarmat com silo próprio é proposta opcional: a porta hexagonal do novo silo é do Minuteman.
 - **Lote 3, variantes de ogiva:** uma imagem por míssil, faixa de cor por script; a mesma imagem serve de item e projétil no ATACMS e no Minuteman.
+- **M270 com uma boca por baia (31/dez/2026, apontado pelo usuário):** são 2 mísseis, um por casulo. A tampa real imita seis tubos, mas isso confunde a contagem de munição.
+- **Sarmat com arte própria** (31/dez/2026): o usuário gerou topo, base e míssil.
