@@ -1,6 +1,6 @@
 # Prompts do lote 2: defesa aérea (Gemini Web)
 
-Escrito em 30/dez/2026 a partir de `research.json` (`corrections` vale por cima de `weapons`), com as lições do lote 1. Imagens geradas em 31/dez, menos as do Leonidas.
+Escrito em 30/dez/2026 a partir de `research.json` (`corrections` vale por cima de `weapons`), com as lições do lote 1. Imagens geradas e integradas em 31/dez.
 
 > **Bofors 2 e 4, Stinger e Leonidas: use `PROMPTS_LOTE2_ZU.md`** (estrutura preferida pelo usuário em 31/dez).
 

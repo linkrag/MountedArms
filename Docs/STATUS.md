@@ -36,6 +36,7 @@ Números e defNames: `Docs/TURRETS.md`.
 - O verbo só dispara se a posição prevista do projétil entra no alcance no próximo segundo e o tiro chega a tempo. Diagnóstico: modo de depuração do CE + "Draw intercept checks".
 
 ## Aberto
+- **Lote 4 de sprites (proposta, 31/dez):** as armas dos lotes 1 a 3 estão prontas. Restam em desenho chapado as railguns leve e média (e, no Strategic, a pesada e a HVP). Opcional: projéteis próprios para Stinger, TOW, Hydra e APKWS, que usam foguete genérico do jogo/CE.
 - A regra 8 do `AGENTS.md` diz que o `BarrelHeat` fica inerte no CE, mas `Source/BarrelHeat.cs` atua em qualquer `Building_Turret`. Rever.
 - O calor da Gatling (rajada 1) talvez não conte os tiros no `BarrelHeat`: verificar.
 
