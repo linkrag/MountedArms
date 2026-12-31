@@ -95,3 +95,6 @@ Ambiente: RimWorld 1.6 ou 1.7 (o jogo local está no 1.7.4985 desde 25/out/2026)
 
 ## Confirmado em 31/dez/2026: clarão por cano, casulos do Avenger e feixe do Iron Beam (1.1.3)
 - Evidência: relato do usuário ("Testei no jogo, ficou bom") e print do feixe turquesa saindo da lente; sem erro nosso no log da sessão. Os itens não foram relatados um a um.
+
+## Nomes reais em torretas, pesquisa, munição e receitas (1.1.3, confirmado em 31/dez/2026)
+- Evidência: relato do usuário, "Testei no jogo, ficou bom".

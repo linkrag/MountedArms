@@ -28,7 +28,6 @@ Já confirmados em jogo: M240, M134, M2, Mk 19, Mk44, Gatling, bateria APKWS (CE
 7. **Sprites do lote 2** (1.1.3): com CE, prints de 31/dez mostram Bofors, ZU, Phalanx, Goalkeeper, Iron Beam e Avenger encaixados, com tiro na boca. Faltam:
    - Leonidas e item Stinger; os ícones; tudo sem CE.
 8. **Clarão por cano, casulos do Avenger e feixe do Iron Beam** (1.1.3): confirmados em 31/dez no geral. Não relatados: sem CE; interceptação do Iron Beam (CE) e feixe parando em escudo de mecanoide.
-9. **Nomes reais em tudo** (1.1.3, 31/dez): conferir na aba de pesquisa se os nomes cabem na caixa, e no menu Architect, nas munições e nas receitas (com CE).
 
 Números e defNames: `Docs/TURRETS.md`.
 
