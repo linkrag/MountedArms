@@ -84,15 +84,10 @@ Now search for reference photos of the platform, turntable and outrigger jacks o
 
 ### Retoque do `leonidas_top.jpeg` (31/dez)
 
-Motivo: o painel veio dividido em duas folhas em V, com emenda no meio, e 2,3 vezes mais largo que o quadro. O real é uma placa única e reta, pouco mais larga que o quadro. Mande na mesma conversa (ou anexe a imagem numa nova) e salve por cima, com o mesmo nome. A base está aprovada.
+Motivo: o painel veio dividido em duas folhas em V, com emenda no meio, e 2,3 vezes mais largo que o quadro. O real é uma placa única e reta, pouco mais larga que o quadro. Envie como comando de edição na própria imagem gerada (por isso é texto corrido, sem lista) e salve por cima, com o mesmo nome. A base está aprovada.
 
 ```text
-Edit the image of the rotating part of the Leonidas system (the one with the antenna panel at the right end). Change only the antenna panel:
-- Replace the two angled panel halves with ONE single straight rigid panel, with no fold, no center seam and no V shape. Seen from directly above it is one straight narrow bar running from top to bottom, perfectly vertical in the image, at the right end of the frame, with the same thickness (left to right) as now.
-- Make the panel shorter from top to bottom: only slightly wider than the equipment frame, about 1.2 times the distance between the outer edges of the two perforated side rails, centered on the frame. Remove everything that sticks out beyond that.
-- Its front face points RIGHT: show it only as one continuous, smooth, narrow dark strip along the right edge of the panel, without slots, lines or lights.
-- The two side rail arms and the center hinge hold the straight panel from behind.
-Keep everything else exactly the same: the frame, side rails, electronics boxes, cables, round turntable ring, their sizes and positions, the art style, colors, dark outline, soft light and the flat uniform magenta (#FF00FF) background. Strict view from directly above. No text, no logo, no ground, no cast shadow. Square image, same resolution.
+Replace the V-shaped antenna panel at the right end with one single straight, flat, rigid panel, with no fold and no center seam. Seen from directly above, it is one narrow straight bar, perfectly vertical in the image, as thick as the current panel but much shorter from top to bottom: only slightly wider than the equipment frame behind it and centered on it, with nothing sticking out beyond that. Its front faces right and shows only as a smooth, narrow dark strip along the right edge, and the existing arms and center hinge hold it from behind. Keep everything else in the image exactly the same, including the frame, side rails, electronics boxes, cables, round turntable ring, positions, sizes, colors, art style, view from directly above and flat magenta background.
 ```
 
 **Conferir:** uma barra reta só, sem emenda, pouco mais larga que os trilhos; quadro, caixas e anel iguais aos de antes.

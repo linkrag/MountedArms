@@ -50,6 +50,7 @@ Marcas: **[O]** oficial do Google · **[T]** teste de terceiro · **[N]** visto 
 **Edição [O]:** `[mudança] + [alvo] + [material/cor] + [cláusula de manter]`. Modelo oficial:
 > Using the provided image, change only the [element] to [new element]. Keep everything else in the image exactly the same, preserving the original style, lighting, and composition.
 
+- O usuário envia a edição como comando na própria imagem: escreva em **texto corrido, um parágrafo, sem lista** (pedido dele, 31/dez/2026).
 - Prefira o positivo: "show only the flat lid" rende mais que "do not show the front". Exclusão curta serve ("no text, no cast shadow"). **[O]**
 - Aponte pela **borda da imagem** ("toward the TOP edge"): o modelo às vezes troca esquerda e direita. **[O]** a falha, **[I]** a solução
 - Várias referências: numere e dê papel a cada uma ("image 1 = object to edit; image 2 = line style only, do not copy its shape"). **[O]**
