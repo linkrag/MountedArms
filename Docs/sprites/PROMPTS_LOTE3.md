@@ -15,7 +15,7 @@ Quatro revisores compararam as imagens com `research.json` e fotos reais. Origin
 - Mk 41: cinza naval claro (a tampa escura se confundia com célula vazia); exaustão com placa lisa, não grade.
 - Tomahawk: envergadura 67% -> 48%, asas sem enflechamento, corpo 9,4 -> 10,7.
 - Minuteman: míssil 7,1 -> 10,9; porta mais larga que os trilhos (tamanho estimado pelo peso). Tubos dos dois silos com luz igual em toda volta, porque o topo gira.
-- Sarmat: 9,4 -> 11,8, sem os tocos de aleta. **Cor em aberto:** a figura do fabricante (missilethreat.csis.org/missile/rs-28-sarmat) mostra corpo quase preto com nariz cinza-claro; a ficha dizia corpo branco com nariz preto.
+- Sarmat: 9,4 -> 11,8, sem os tocos de aleta. **Cor decidida pelo usuário (31/dez): fica branco com nariz preto.** A figura do fabricante (missilethreat.csis.org/missile/rs-28-sarmat) mostra corpo quase preto com nariz cinza-claro; a ficha dizia corpo branco com nariz preto.
 - M777: furo do anel da base fechado.
 - Estados: cheio e vazio agora só diferem nas bocas.
 - Sem mudança: `m777_top`, `himars_base`, `patriot_base`, M270, `tomahawk_canister` (encurtado de propósito), `sarmat_base` (tampa aberta vista inclinada).
@@ -348,10 +348,5 @@ Style: detailed, slightly painterly top-down game asset (RimWorld-like), clean d
 
 **Conferir:** tubo redondo sem luz lateral; tampa sem cobrir o buraco; nariz preto e rombudo. A ogiva solta (`MAS_Bullet_Sarmat_Warhead`) é um cone escuro liso: sai por script.
 
-## Para a integração (depois das imagens)
-- `gemini_sprites.py` precisa ganhar: estados (cheio + vazio + retângulos por posição), modo projétil (nariz para cima), faixas de cor das variantes e a pasta de texturas do Strategic.
-- **Variantes por script:** uma imagem por míssil, faixa colorida por cima (cluster amarela, termobárica laranja, EMP azul, grafite cinza-escura, CHAMP roxa; ICBM comum vermelha). Assim o desenho é o mesmo em todas.
-- **Projétil:** o jogo estica a textura quadrada para o `drawSize` (ex.: 1x2, 2x4). Comprimir a largura no script para manter a proporção real.
-- **Escala a propor** (fechar com prévia): HIMARS, M270 e Patriot em 0,7x (uns 3,1, 3,5 e 3,7 células de comprimento), com a mesma escala entre eles; M777 em 0,5x (uns 5,3 células, com o cano passando da base); Mk 41 em 1x (2 células); silos reduzidos para caber em 3x3 e 4x4.
-- **Mk 41:** a imagem do topo aparece girada 90° no jogo (direita vira cima). Girar por script se a luz ou a faixa central destoar da base.
-- Conferir se o operador (2 células ao sul do centro) não fica coberto no M270, HIMARS e M777.
+## Integração (feita em 31/dez, Strategic 1.1.3)
+Script `MountedArmsStrategic/tools/gemini_tex.py`; escala, pivô e retângulos das bocas no topo do arquivo, motivos em `MountedArmsStrategic/Docs/DECISIONS.md`.
